@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Номын Тэмдэглэл — 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+
+:root{
+  --cream:#FAF7F2;
+  --b1:#F0E8D8;
+  --b2:#E2D4BF;
+  --b3:#CAB79A;
+  --white:#FDFCF9;
+  --br1:#C4956A;
+  --br2:#9A6840;
+  --br3:#704A28;
+  --br4:#4E3018;
+  --br5:#301A08;
+  --t1:#2E1E0E;
+  --t2:#5A4030;
+  --t3:#9A8070;
+  --gold:#B8944A;
+}
+
+body{
+  font-family:'Cormorant Garamond',Georgia,serif;
+  background:var(--cream);
+  color:var(--t1);
+  min-height:100vh;
+  font-size:17px;
+  line-height:1.75;
+}
+
+/* ---- HEADER ---- */
+.hdr{
+  background:var(--white);
+  border-bottom:1.5px solid var(--b2);
+  text-align:center;
+  padding:48px 24px 32px;
+  position:relative;
+  overflow:hidden;
+}
+.hdr-leaf{position:absolute;opacity:.11;}
+.hdr-leaf.l{left:-30px;top:0;transform:rotate(-20deg);}
+.hdr-leaf.r{right:-30px;top:0;transform:rotate(160deg);}
+.hdr-eyebrow{font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--br2);margin-bottom:10px;}
+.hdr-title{font-family:'Playfair Display',serif;font-size:40px;font-weight:700;color:var(--br4);line-height:1.15;}
+.hdr-sub{font-family:'Playfair Display',serif;font-size:14px;font-weight:400;font-style:italic;color:var(--t3);letter-spacing:.18em;margin-top:6px;}
+.hdr-deco{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:14px;}
+.hdr-line{width:60px;height:1px;background:var(--b3);}
+.hdr-dot{font-size:13px;color:var(--br1);}
+
+/* ---- QUOTE BANNER ---- */
+.qbanner{
+  background:var(--br4);
+  color:#F0E8D8;
+  padding:18px 52px;
+  text-align:center;
+  font-style:italic;
+  font-size:15.5px;
+  line-height:1.65;
+  position:relative;
+}
+.qbanner::before,.qbanner::after{
+  content:'"';
+  font-family:'Playfair Display',serif;
+  font-size:52px;
+  line-height:0;
+  opacity:.25;
+  position:absolute;
+  top:28px;
+}
+.qbanner::before{left:16px;}
+.qbanner::after{right:16px;content:'"';}
+.qlabel{display:block;font-size:9.5px;letter-spacing:.28em;text-transform:uppercase;opacity:.55;margin-top:7px;font-style:normal;}
+
+/* ---- TABS ---- */
+.tabs{
+  background:var(--white);
+  border-bottom:1.5px solid var(--b2);
+  display:flex;
+  overflow-x:auto;
+  padding:0 20px;
+  scrollbar-width:none;
+}
+.tabs::-webkit-scrollbar{display:none;}
+.tbtn{
+  flex:none;
+  padding:15px 22px;
+  border:none;background:none;
+  cursor:pointer;
+  font-family:'Cormorant Garamond',serif;
+  font-size:15.5px;
+  color:var(--t3);
+  letter-spacing:.04em;
+  border-bottom:2.5px solid transparent;
+  transition:all .2s;
+  white-space:nowrap;
+}
+.tbtn:hover{color:var(--br2);}
+.tbtn.active{color:var(--br3);font-weight:600;border-bottom-color:var(--br2);}
+
+/* ---- MAIN ---- */
+.main{max-width:880px;margin:0 auto;padding:36px 20px 80px;}
+.sec{display:none;}
+.sec.active{display:block;animation:fade .3s ease;}
+@keyframes fade{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+
+/* ---- CARD ---- */
+.card{
+  background:var(--white);
+  border:1px solid var(--b2);
+  border-radius:14px;
+  padding:28px 30px;
+  margin-bottom:22px;
+}
+.ctitle{
+  font-family:'Playfair Display',serif;
+  font-size:18.5px;
+  font-weight:600;
+  color:var(--br4);
+  margin-bottom:22px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.cicon{
+  width:30px;height:30px;
+  background:var(--b1);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:14px;flex-shrink:0;
+}
+
+/* ---- BOOK PREVIEW ---- */
+.bprev{
+  display:flex;align-items:center;gap:28px;
+  padding:24px 28px;
+  background:var(--b1);
+  border-radius:14px;
+  margin-bottom:24px;
+}
+.bcov{
+  width:88px;height:128px;
+  background:var(--br3);
+  border-radius:3px 10px 10px 3px;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:-5px 5px 16px rgba(0,0,0,.22);
+  flex-shrink:0;
+  font-family:'Playfair Display',serif;
+  color:#F0E8D8;
+  font-size:11px;
+  text-align:center;
+  padding:10px;
+  line-height:1.45;
+  position:relative;
+}
+.bspine{
+  position:absolute;left:0;top:0;bottom:0;width:11px;
+  background:rgba(0,0,0,.22);
+  border-radius:3px 0 0 3px;
+}
+.btitle-p{
+  font-family:'Playfair Display',serif;
+  font-size:22px;font-weight:700;
+  color:var(--br4);line-height:1.3;margin-bottom:4px;
+}
+.bauthor-p{font-size:15.5px;color:var(--t2);font-style:italic;margin-bottom:14px;}
+.bstats{display:flex;gap:18px;flex-wrap:wrap;}
+.bstat{font-size:13px;color:var(--t3);display:flex;align-items:center;gap:5px;}
+.bdot{width:4px;height:4px;background:var(--br1);border-radius:50%;flex-shrink:0;}
+
+/* ---- FORM ---- */
+label{
+  display:block;
+  font-size:11px;letter-spacing:.17em;text-transform:uppercase;
+  color:var(--t3);margin-bottom:6px;
+}
+input[type=text],input[type=number],input[type=date],select,textarea{
+  width:100%;padding:10px 15px;
+  border:1px solid var(--b2);border-radius:9px;
+  background:var(--cream);
+  font-family:'Cormorant Garamond',serif;font-size:16.5px;
+  color:var(--t1);outline:none;
+  transition:border-color .2s,background .2s;
+  margin-bottom:18px;
+}
+input[type=text]:focus,input[type=number]:focus,input[type=date]:focus,select:focus,textarea:focus{
+  border-color:var(--br1);background:var(--white);
+}
+textarea{resize:vertical;min-height:110px;line-height:1.65;}
+select{appearance:none;cursor:pointer;}
+.fgrid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+.ffield{margin-bottom:2px;}
+
+/* ---- PROGRESS ---- */
+.prog-wrap{margin-bottom:24px;}
+.prog-row{display:flex;justify-content:space-between;font-size:13px;color:var(--t3);margin-bottom:7px;}
+.prog-bg{width:100%;height:7px;background:var(--b2);border-radius:4px;overflow:hidden;}
+.prog-fill{height:100%;background:linear-gradient(to right,var(--br2),var(--br1));border-radius:4px;transition:width .5s ease;}
+
+/* ---- COLOR SWATCHES ---- */
+.swatches{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:18px;}
+.sw{
+  width:30px;height:30px;border-radius:50%;cursor:pointer;
+  border:2.5px solid transparent;
+  transition:transform .15s,border-color .15s;
+}
+.sw:hover{transform:scale(1.18);}
+.sw.sel{border-color:var(--br4);transform:scale(1.1);}
+
+/* ---- CALENDAR ---- */
+.cal-h{font-family:'Playfair Display',serif;font-size:26px;font-weight:600;color:var(--br4);text-align:center;margin-bottom:6px;}
+.cal-stat{text-align:center;font-size:14px;color:var(--t3);margin-bottom:26px;}
+.cal-stat strong{color:var(--br2);}
+.cal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.cal-month{background:var(--white);border:1px solid var(--b2);border-radius:12px;padding:14px 12px;}
+.cal-mname{
+  font-family:'Playfair Display',serif;font-size:12.5px;font-weight:600;
+  color:var(--br3);text-align:center;margin-bottom:10px;letter-spacing:.05em;
+}
+.cal-dnames,.cal-days{display:grid;grid-template-columns:repeat(7,1fr);}
+.cal-dname{text-align:center;font-size:8.5px;letter-spacing:.04em;color:var(--t3);padding:2px 0;}
+.cal-day{
+  aspect-ratio:1;display:flex;align-items:center;justify-content:center;
+  font-size:9.5px;border-radius:50%;cursor:pointer;
+  transition:all .15s;color:var(--t1);
+}
+.cal-day:hover:not(.empty){background:var(--b1);}
+.cal-day.read{background:var(--br3);color:#F0E8D8;font-weight:700;}
+.cal-day.today{box-shadow:0 0 0 1.5px var(--br1);}
+.cal-day.empty{cursor:default;}
+
+/* ---- STAT BOXES ---- */
+.stat3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;text-align:center;}
+.sbox{background:var(--b1);padding:18px 10px;border-radius:12px;}
+.snum{font-family:'Playfair Display',serif;font-size:30px;font-weight:700;color:var(--br3);}
+.slbl{font-size:11.5px;color:var(--t3);margin-top:5px;letter-spacing:.04em;}
+
+/* ---- NOTES ---- */
+.note-row{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px;}
+.nbullet{
+  width:26px;height:26px;flex-shrink:0;
+  background:var(--b1);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:11px;color:var(--br2);font-weight:600;
+  margin-top:5px;
+}
+.ninput{
+  flex:1;padding:8px 13px;
+  border:1px solid var(--b2);border-radius:9px;
+  background:var(--cream);
+  font-family:'Cormorant Garamond',serif;font-size:16px;color:var(--t1);
+  outline:none;transition:border-color .2s;
+}
+.ninput:focus{border-color:var(--br1);background:var(--white);}
+.addbtn{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:8px 18px;background:none;
+  border:1px dashed var(--b3);border-radius:22px;
+  color:var(--t3);
+  font-family:'Cormorant Garamond',serif;font-size:14.5px;
+  cursor:pointer;transition:all .2s;margin-top:6px;
+}
+.addbtn:hover{border-color:var(--br1);color:var(--br2);}
+
+/* ---- QUOTE ENTRY ---- */
+.qentry{
+  border:1px solid var(--b2);border-radius:12px;
+  padding:18px 18px 14px;margin-bottom:14px;
+  background:var(--cream);position:relative;
+}
+.qmark{
+  position:absolute;left:16px;top:-14px;
+  background:var(--white);padding:0 8px;
+  font-family:'Playfair Display',serif;font-size:34px;
+  color:var(--br1);line-height:1;
+}
+.qentry textarea{
+  border:none;background:transparent;
+  padding:4px 0;margin-bottom:8px;
+  font-style:italic;color:var(--t2);min-height:64px;
+}
+.qprow{display:flex;align-items:center;gap:8px;}
+.qplabel{font-size:10.5px;letter-spacing:.12em;color:var(--t3);text-transform:uppercase;margin:0;white-space:nowrap;}
+.qpinput{width:68px;padding:4px 9px;font-size:14px;margin-bottom:0;}
+
+/* ---- EXAMPLE BOX ---- */
+.example-box{
+  border-left:3px solid var(--br1);
+  background:var(--b1);
+  padding:14px 18px;
+  border-radius:0 10px 10px 0;
+  margin-bottom:18px;
+  font-size:14.5px;
+  color:var(--t2);
+  font-style:italic;
+}
+.example-label{
+  font-size:10px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--br2);font-style:normal;font-weight:600;
+  margin-bottom:6px;display:block;
+}
+
+/* ---- STARS ---- */
+.stars{display:flex;gap:7px;margin-bottom:14px;}
+.star{font-size:32px;cursor:pointer;transition:transform .12s;color:var(--b3);}
+.star:hover,.star.act{color:var(--gold);}
+.star:hover{transform:scale(1.18);}
+.rlabel{font-size:15.5px;color:var(--t2);font-style:italic;min-height:24px;}
+
+/* ---- PILLS ---- */
+.pills{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:16px;}
+.pill{
+  padding:7px 18px;border-radius:22px;
+  border:1px solid var(--b2);background:none;
+  font-family:'Cormorant Garamond',serif;font-size:15.5px;color:var(--t2);
+  cursor:pointer;transition:all .2s;
+}
+.pill:hover{border-color:var(--br1);color:var(--br2);}
+.pill.sel{background:var(--br3);border-color:var(--br3);color:#F0E8D8;}
+
+/* ---- BADGES ---- */
+.badges{display:flex;gap:10px;flex-wrap:wrap;}
+.badge{
+  padding:8px 15px;border-radius:22px;
+  border:1px solid var(--b2);font-size:13px;color:var(--t3);
+  display:flex;align-items:center;gap:6px;cursor:default;
+  transition:all .25s;
+}
+.badge.on{background:var(--b1);border-color:var(--br1);color:var(--br3);}
+
+/* ---- FOOTER ---- */
+.ftr{
+  text-align:center;padding:28px 20px;
+  border-top:1px solid var(--b2);background:var(--white);
+  font-size:12px;color:var(--t3);letter-spacing:.1em;
+}
+.ftr-brand{font-family:'Playfair Display',serif;font-size:17px;color:var(--br3);margin-bottom:4px;}
+
+/* ---- DIVIDER ---- */
+.divider{
+  display:flex;align-items:center;gap:14px;
+  margin:22px 0;color:var(--t3);
+  font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+}
+.divider::before,.divider::after{content:'';flex:1;height:1px;background:var(--b2);}
+
+/* ---- FINISH CARD ---- */
+.finish-card{
+  text-align:center;background:var(--b1);
+  border:1px solid var(--b3);border-radius:14px;
+  padding:32px 28px;margin-bottom:22px;
+}
+.finish-card h3{font-family:'Playfair Display',serif;font-size:22px;color:var(--br4);margin-bottom:8px;}
+.finish-card p{color:var(--t2);font-style:italic;font-size:16px;margin-bottom:22px;}
+.printbtn{
+  padding:13px 32px;background:var(--br3);color:#F0E8D8;
+  border:none;border-radius:26px;
+  font-family:'Cormorant Garamond',serif;font-size:16px;
+  cursor:pointer;letter-spacing:.05em;transition:background .2s;
+}
+.printbtn:hover{background:var(--br4);}
+
+/* ---- RESPONSIVE ---- */
+@media(max-width:640px){
+  .cal-grid{grid-template-columns:repeat(2,1fr);}
+  .fgrid2{grid-template-columns:1fr;}
+  .bprev{flex-direction:column;text-align:center;}
+  .bstats{justify-content:center;}
+  .hdr-title{font-size:30px;}
+  .stat3{grid-template-columns:repeat(3,1fr);}
+}
+@media(max-width:400px){
+  .cal-grid{grid-template-columns:1fr;}
+  .stat3{grid-template-columns:1fr 1fr;}
+}
+
+@media print{
+  .tabs,.addbtn,.printbtn{display:none!important;}
+  .sec{display:block!important;}
+  .card{break-inside:avoid;margin-bottom:14px;}
+  .hdr{padding:24px;}
+  body{background:white;}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="hdr">
+  <svg class="hdr-leaf l" width="180" height="200" viewBox="0 0 180 200">
+    <path d="M90 185 C40 160 5 120 18 72 C32 24 82 8 118 34 C154 60 162 108 140 145 C127 162 110 176 90 185Z" fill="#704A28"/>
+    <line x1="90" y1="185" x2="75" y2="95" stroke="#EDE0CC" stroke-width="1.5" opacity=".4"/>
+    <line x1="75" y1="95" x2="50" y2="76" stroke="#EDE0CC" stroke-width="1" opacity=".3"/>
+    <line x1="75" y1="95" x2="100" y2="80" stroke="#EDE0CC" stroke-width="1" opacity=".3"/>
+    <line x1="85" y1="130" x2="60" y2="114" stroke="#EDE0CC" stroke-width="1" opacity=".3"/>
+    <line x1="85" y1="130" x2="108" y2="118" stroke="#EDE0CC" stroke-width="1" opacity=".3"/>
+  </svg>
+  <svg class="hdr-leaf r" width="180" height="200" viewBox="0 0 180 200">
+    <path d="M90 185 C40 160 5 120 18 72 C32 24 82 8 118 34 C154 60 162 108 140 145 C127 162 110 176 90 185Z" fill="#704A28"/>
+    <line x1="90" y1="185" x2="75" y2="95" stroke="#EDE0CC" stroke-width="1.5" opacity=".4"/>
+    <line x1="75" y1="95" x2="50" y2="76" stroke="#EDE0CC" stroke-width="1" opacity=".3"/>
+    <line x1="75" y1="95" x2="100" y2="80" stroke="#EDE0CC" stroke-width="1" opacity=".3"/>
+  </svg>
+  <p class="hdr-eyebrow">2026 · Уншилтын дэвтэр</p>
+  <h1 class="hdr-title">Номын Тэмдэглэл</h1>
+  <p class="hdr-sub">Reading Journal</p>
+  <div class="hdr-deco">
+    <span class="hdr-line"></span>
+    <span class="hdr-dot">✦</span>
+    <span class="hdr-line"></span>
+  </div>
+</header>
+
+<!-- DAILY QUOTE -->
+<div class="qbanner">
+  <span id="qtext"></span>
+  <span class="qlabel">Өдрийн урам зориг</span>
+</div>
+
+<!-- TABS -->
+<nav class="tabs">
+  <button class="tbtn active" onclick="showTab('book',this)">📖 Номын мэдээлэл</button>
+  <button class="tbtn" onclick="showTab('cal',this)">📅 Уншилтын календарь</button>
+  <button class="tbtn" onclick="showTab('notes',this)">✍️ Тэмдэглэл</button>
+  <button class="tbtn" onclick="showTab('refl',this)">💭 Эргэцүүлэл</button>
+  <button class="tbtn" onclick="showTab('rate',this)">⭐ Үнэлгээ</button>
+</nav>
+
+<main class="main">
+
+<!-- ======== TAB 1: НОМ ======== -->
+<section id="tab-book" class="sec active">
+
+  <!-- Book visual preview -->
+  <div class="bprev">
+    <div class="bcov" id="bcov">
+      <div class="bspine"></div>
+      <span id="cov-txt" style="position:relative;z-index:1;">📖</span>
+    </div>
+    <div style="flex:1;">
+      <div class="btitle-p" id="p-title">Номын нэрийг оруулна уу...</div>
+      <div class="bauthor-p" id="p-author">Зохиолч</div>
+      <div class="bstats">
+        <span class="bstat"><span class="bdot"></span><span id="p-genre">Төрөл</span></span>
+        <span class="bstat"><span class="bdot"></span><span id="p-pages">— хуудас</span></span>
+        <span class="bstat"><span class="bdot"></span><span id="p-pct">0% уншсан</span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Progress -->
+  <div class="prog-wrap">
+    <div class="prog-row">
+      <span>Уншилтын явц</span>
+      <span id="prog-txt">0 / 0 хуудас</span>
+    </div>
+    <div class="prog-bg"><div class="prog-fill" id="prog-fill" style="width:0%"></div></div>
+  </div>
+
+  <!-- Form -->
+  <div class="card">
+    <h3 class="ctitle"><span class="cicon">📚</span>Номын мэдээлэл</h3>
+
+    <div class="example-box">
+      <span class="example-label">📌 Жишээ</span>
+      Atomic Habits · James Clear · Өөрийгөө хөгжүүлэх · 320 хуудас
+    </div>
+
+    <div class="ffield">
+      <label>Номын нэр</label>
+      <input type="text" id="f-title" placeholder="Жишээ нь: Atomic Habits" oninput="upPrev()">
+    </div>
+    <div class="ffield">
+      <label>Зохиолч</label>
+      <input type="text" id="f-author" placeholder="Жишээ нь: James Clear" oninput="upPrev()">
+    </div>
+    <div class="fgrid2">
+      <div class="ffield">
+        <label>Төрөл</label>
+        <select id="f-genre" onchange="upPrev()">
+          <option value="">Сонгох...</option>
+          <option>Уран зохиол</option>
+          <option>Бизнес</option>
+          <option>Сэтгэл судлал</option>
+          <option>Өөрийгөө хөгжүүлэх</option>
+          <option>Философи</option>
+          <option>Түүх</option>
+          <option>Шинжлэх ухаан</option>
+          <option>Намтар</option>
+          <option>Хүүхдийн</option>
+          <option>Романтик</option>
+          <option>Детектив</option>
+          <option>Фантастик</option>
+          <option>Бусад</option>
+        </select>
+      </div>
+      <div class="ffield">
+        <label>Нийт хуудас</label>
+        <input type="number" id="f-total" placeholder="320" min="1" oninput="upProg()">
+      </div>
+    </div>
+    <div class="fgrid2">
+      <div class="ffield">
+        <label>Уншиж эхэлсэн огноо</label>
+        <input type="date" id="f-start">
+      </div>
+      <div class="ffield">
+        <label>Уншиж дуусгасан огноо</label>
+        <input type="date" id="f-end">
+      </div>
+    </div>
+    <div class="ffield">
+      <label>Одоогоор уншсан хуудас</label>
+      <input type="number" id="f-cur" placeholder="0" min="0" oninput="upProg()">
+    </div>
+
+    <div class="ffield">
+      <label>Номын нүүрний өнгө сонгох</label>
+      <div class="swatches" id="swatches">
+        <div class="sw sel" style="background:#704A28" data-c="#704A28" onclick="pickColor(this)"></div>
+        <div class="sw" style="background:#3D6B41" data-c="#3D6B41" onclick="pickColor(this)"></div>
+        <div class="sw" style="background:#2B4D7A" data-c="#2B4D7A" onclick="pickColor(this)"></div>
+        <div class="sw" style="background:#6B2D52" data-c="#6B2D52" onclick="pickColor(this)"></div>
+        <div class="sw" style="background:#1E3E52" data-c="#1E3E52" onclick="pickColor(this)"></div>
+        <div class="sw" style="background:#5A4A28" data-c="#5A4A28" onclick="pickColor(this)"></div>
+        <div class="sw" style="background:#2E2E5A" data-c="#2E2E5A" onclick="pickColor(this)"></div>
+        <div class="sw" style="background:#7A3320" data-c="#7A3320" onclick="pickColor(this)"></div>
+        <div class="sw" style="background:#2A5248" data-c="#2A5248" onclick="pickColor(this)"></div>
+      </div>
+    </div>
+
+    <div class="ffield">
+      <label>Хаанаас олсон / Хэн санал болгосон</label>
+      <input type="text" id="f-src" placeholder="Жишээ нь: найзаас санал болгосон, онлайн дэлгүүрээс">
+    </div>
+  </div>
+
+  <!-- Illustration card -->
+  <div class="card" style="background:var(--b1);border-color:var(--b3);">
+    <h3 class="ctitle"><span class="cicon">💡</span>Яагаад номын тэмдэглэл хөтлөх вэ?</h3>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+      <div style="background:var(--white);padding:16px;border-radius:10px;border:1px solid var(--b2);">
+        <div style="font-size:22px;margin-bottom:8px;">🧠</div>
+        <div style="font-size:14px;font-weight:600;color:var(--br3);margin-bottom:4px;">Санах чадвар нэмэгдэнэ</div>
+        <div style="font-size:13.5px;color:var(--t2);">Уншсан зүйлээ бичиж тэмдэглэвэл удаан хадгалагдана.</div>
+      </div>
+      <div style="background:var(--white);padding:16px;border-radius:10px;border:1px solid var(--b2);">
+        <div style="font-size:22px;margin-bottom:8px;">🎯</div>
+        <div style="font-size:14px;font-weight:600;color:var(--br3);margin-bottom:4px;">Хэрэгжүүлэхэд хялбар болно</div>
+        <div style="font-size:13.5px;color:var(--t2);">Зорилготойгоор уншвал амьдралд хэрэглэхэд хялбар.</div>
+      </div>
+      <div style="background:var(--white);padding:16px;border-radius:10px;border:1px solid var(--b2);">
+        <div style="font-size:22px;margin-bottom:8px;">📈</div>
+        <div style="font-size:14px;font-weight:600;color:var(--br3);margin-bottom:4px;">Хөгжлийг нь харна</div>
+        <div style="font-size:13.5px;color:var(--t2);">Жилийн туршид хичнээн хөгжсөнөө харж болно.</div>
+      </div>
+      <div style="background:var(--white);padding:16px;border-radius:10px;border:1px solid var(--b2);">
+        <div style="font-size:22px;margin-bottom:8px;">✨</div>
+        <div style="font-size:14px;font-weight:600;color:var(--br3);margin-bottom:4px;">Урам зориг нэмэгдэнэ</div>
+        <div style="font-size:13.5px;color:var(--t2);">Номыг дуусгах тусам дараагийнхыг уншмаар болно.</div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ======== TAB 2: КАЛЕНДАРЬ ======== -->
+<section id="tab-cal" class="sec">
+
+  <div class="card">
+    <h2 class="cal-h">2026 он</h2>
+    <p class="cal-stat">Нийт уншсан өдрийн тоо: <strong id="tot-days">0</strong> өдөр</p>
+    <div class="cal-grid" id="cal-grid"></div>
+  </div>
+
+  <div class="card">
+    <h3 class="ctitle"><span class="cicon">📊</span>Уншилтын статистик</h3>
+    <div class="stat3">
+      <div class="sbox"><div class="snum" id="s-h1">0</div><div class="slbl">1–6-р сар</div></div>
+      <div class="sbox"><div class="snum" id="s-h2">0</div><div class="slbl">7–12-р сар</div></div>
+      <div class="sbox"><div class="snum" id="s-tot">0</div><div class="slbl">Нийт өдөр</div></div>
+    </div>
+  </div>
+
+  <div class="card" style="background:var(--b1);border-color:var(--b3);">
+    <h3 class="ctitle"><span class="cicon">📖</span>Хэрхэн ашиглах вэ?</h3>
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <div style="display:flex;align-items:flex-start;gap:14px;">
+        <div style="width:32px;height:32px;background:var(--br3);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#F0E8D8;font-size:13px;font-weight:700;flex-shrink:0;">1</div>
+        <div style="font-size:15px;color:var(--t2);padding-top:4px;">Тухайн өдөр ном уншсан бол тэр өдрийг дарна уу. Хүрэн өнгөтэй болно.</div>
+      </div>
+      <div style="display:flex;align-items:flex-start;gap:14px;">
+        <div style="width:32px;height:32px;background:var(--br3);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#F0E8D8;font-size:13px;font-weight:700;flex-shrink:0;">2</div>
+        <div style="font-size:15px;color:var(--t2);padding-top:4px;">Жилийн туршид хичнээн өдөр уншсанаа дор харна. Зорилгоо тавиарай!</div>
+      </div>
+      <div style="display:flex;align-items:flex-start;gap:14px;">
+        <div style="width:32px;height:32px;background:var(--br3);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#F0E8D8;font-size:13px;font-weight:700;flex-shrink:0;">3</div>
+        <div style="font-size:15px;color:var(--t2);padding-top:4px;">Зорилт: жилдээ 100+ өдөр уншиж чадах уу? 💪</div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ======== TAB 3: ТЭМДЭГЛЭЛ ======== -->
+<section id="tab-notes" class="sec">
+
+  <!-- Main Ideas -->
+  <div class="card">
+    <h3 class="ctitle"><span class="cicon">💡</span>Гол санаанууд</h3>
+    <div class="example-box">
+      <span class="example-label">📌 Жишээ (Atomic Habits)</span>
+      Жижиг зуршлыг 1% сайжруулах нь жилийн дараа 37 дахин илүү үр дүнтэй болно.
+    </div>
+    <div id="ideas-box">
+      <div class="note-row">
+        <div class="nbullet">1</div>
+        <input class="ninput" type="text" placeholder="Хамгийн чухал санаа...">
+      </div>
+      <div class="note-row">
+        <div class="nbullet">2</div>
+        <input class="ninput" type="text" placeholder="Хоёр дахь гол санаа...">
+      </div>
+      <div class="note-row">
+        <div class="nbullet">3</div>
+        <input class="ninput" type="text" placeholder="Гурав дахь гол санаа...">
+      </div>
+    </div>
+    <button class="addbtn" onclick="addIdea()">+ Санаа нэмэх</button>
+  </div>
+
+  <!-- Favorite Quotes -->
+  <div class="card">
+    <h3 class="ctitle"><span class="cicon">💬</span>Дуртай ишлэлүүд</h3>
+    <div class="example-box">
+      <span class="example-label">📌 Жишээ ишлэл</span>
+      "You do not rise to the level of your goals. You fall to the level of your systems." — 27-р хуудас
+    </div>
+    <div id="quotes-box">
+      <div class="qentry">
+        <span class="qmark">"</span>
+        <textarea class="ninput" style="width:100%;border:none;background:transparent;font-style:italic;" placeholder="Сэтгэлд хоногшсон үг..."></textarea>
+        <div class="qprow">
+          <label class="qplabel">Хуудас:</label>
+          <input class="ninput qpinput" type="number" placeholder="—">
+        </div>
+      </div>
+    </div>
+    <button class="addbtn" onclick="addQuote()">+ Ишлэл нэмэх</button>
+  </div>
+
+  <!-- Chapter Notes -->
+  <div class="card">
+    <h3 class="ctitle"><span class="cicon">📑</span>Бүлэг тус бүрийн тэмдэглэл</h3>
+    <div class="example-box">
+      <span class="example-label">📌 Жишээ</span>
+      1-р бүлэг: Зуршлын хүч — жижиг өөрчлөлтүүд хэрхэн том үр дүнд хүргэдэг талаар.
+    </div>
+    <div id="chaps-box">
+      <div style="margin-bottom:18px;">
+        <input type="text" placeholder="Бүлгийн гарчиг эсвэл хуудас дугаар..." style="width:100%;padding:9px 13px;border:1px solid var(--b2);border-radius:9px;background:var(--cream);font-family:'Cormorant Garamond',serif;font-size:16px;color:var(--t1);outline:none;margin-bottom:10px;">
+        <textarea placeholder="Энэ бүлгийн гол агуулга, тэмдэглэл..." style="width:100%;padding:9px 13px;border:1px solid var(--b2);border-radius:9px;background:var(--cream);font-family:'Cormorant Garamond',serif;font-size:16px;color:var(--t1);outline:none;resize:vertical;min-height:80px;line-height:1.6;"></textarea>
+      </div>
+    </div>
+    <button class="addbtn" onclick="addChap()">+ Бүлэг нэмэх</button>
+  </div>
+
+  <!-- Vocabulary -->
+  <div class="card">
+    <h3 class="ctitle"><span class="cicon">🔤</span>Шинэ үг, ойлголт</h3>
+    <div class="example-box">
+      <span class="example-label">📌 Жишээ</span>
+      Habit loop (зуршлын давталт) → Дохио → Хэв маяг → Шагнал гэсэн гурван үе шаттай.
+    </div>
+    <div id="vocab-box">
+      <div class="note-row">
+        <div class="nbullet">•</div>
+        <input class="ninput" type="text" placeholder="Шинэ үг / ойлголт → утга...">
+      </div>
+    </div>
+    <button class="addbtn" onclick="addVocab()">+ Үг нэмэх</button>
+  </div>
+
+</section>
+
+<!-- ======== TAB 4: ЭРГЭЦҮҮЛЭЛ ======== -->
+<section id="tab-refl" class="sec">
+
+  <div class="card">
+    <h3 class="ctitle"><span class="cicon">🌱</span>Энэ номноос юу сурсан бэ?</h3>
+    <div class="example-box">
+      <span class="example-label">📌 Жишээ</span>
+      Зуршлаа өөрчлөхийн тулд шагналд биш, дохиог нь өөрчлөх хэрэгтэй. 
+      Жижиг алхмуудаар эхлэх нь хамгийн үр дүнтэй.
+    </div>
+    <textarea id="r-learned" placeholder="Энэ номыг уншсанаар хамгийн чухал ойлгосон зүйл...&#10;&#10;Жишээ нь: Амьдралын ямар ч чиглэлд жижиг зуршлаас эхлэх нь чухал гэдгийг ойллоо."></textarea>
+  </div>
+
+  <div class="card">
+    <h3 class="ctitle"><span class="cicon">🚀</span>Амьдралдаа хэрхэн хэрэгжүүлэх вэ?</h3>
+    <div class="example-box">
+      <span class="example-label">📌 Жишээ</span>
+      1. Өглөө босмогц 10 минут ном уншдаг зуршил тогтоох<br>
+      2. Утасны дэлгэцийн цагаа 30 минут бууруулах<br>
+      3. Долоо хоног бүр шинэ дадал туршиж үзэх
+    </div>
+    <textarea id="r-apply" placeholder="Тодорхой, хэрэгжүүлж болох алхмуудаа бич:&#10;&#10;1. ...&#10;2. ...&#10;3. ..."></textarea>
+  </div>
+
+  <div class="card">
+    <h3 class="ctitle"><span class="cicon">👥</span>Хэнд санал болгох вэ?</h3>
+    <textarea id="r-who" placeholder="Энэ номыг ямар хүнд санал болгох вэ?&#10;&#10;Жишээ нь: Өөрийгөө хөгжүүлэхийг хүссэн бүх хүнд, ялангуяа залуу мэргэжилтнүүдэд."></textarea>
+  </div>
+
+  <div class="card">
+    <h3 class="ctitle"><span class="cicon">💭</span>Ерөнхий сэтгэгдэл</h3>
+    <textarea id="r-impr" placeholder="Номын талаар ерөнхий дүгнэлт...&#10;&#10;Уншихад хялбар байсан уу? Хамгийн сонирхолтой хэсэг нь юу байв? Дараа дахин уншмаар байна уу?"></textarea>
+  </div>
+
+  <div class="card">
+    <h3 class="ctitle"><span class="cicon">🔮</span>Дараа уншихаар төлөвлөсөн номнууд</h3>
+    <div id="next-box">
+      <div class="note-row">
+        <div class="nbullet">→</div>
+        <input class="ninput" type="text" placeholder="Дараагийн ном...">
+      </div>
+    </div>
+    <button class="addbtn" onclick="addNext()">+ Ном нэмэх</button>
+  </div>
+
+</section>
+
+<!-- ======== TAB 5: ҮНЭЛГЭЭ ======== -->
+<section id="tab-rate" class="sec">
+
+  <div class="card">
+    <h3 class="ctitle"><span class="cicon">⭐</span>Ерөнхий үнэлгээ</h3>
+    <div class="stars" id="stars">
+      <span class="star" onclick="setRating(1)">★</span>
+      <span class="star" onclick="setRating(2)">★</span>
+      <span class="star" onclick="setRating(3)">★</span>
+      <span class="star" onclick="setRating(4)">★</span>
+      <span class="star" onclick="setRating(5)">★</span>
+    </div>
+    <p class="rlabel" id="rlabel">Одоор дарж үнэлнэ үү</p>
+    <div style="margin-top:14px;">
+      <label>Нэмэлт тайлбар</label>
+      <textarea id="r-note" placeholder="Үнэлгээнийхээ тайлбар..."></textarea>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3 class="ctitle"><span class="cicon">⚡</span>Уншилтын хурд</h3>
+    <div class="pills">
+      <button class="pill" onclick="pickPill(this,'spd')">🐇 Хурдан</button>
+      <button class="pill" onclick="pickPill(this,'spd')">🚶 Дунд зэрэг</button>
+      <button class="pill" onclick="pickPill(this,'spd')">🐢 Удаан</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3 class="ctitle"><span class="cicon">🧠</span>Хэцүү байдлын түвшин</h3>
+    <div class="pills">
+      <button class="pill" onclick="pickPill(this,'dif')">✨ Хялбар</button>
+      <button class="pill" onclick="pickPill(this,'dif')">📚 Дунд зэрэг</button>
+      <button class="pill" onclick="pickPill(this,'dif')">🔥 Хэцүү</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3 class="ctitle"><span class="cicon">🤝</span>Санал болгох эсэх</h3>
+    <div class="pills">
+      <button class="pill" onclick="pickPill(this,'rec')">💚 Байнга санал болгоно</button>
+      <button class="pill" onclick="pickPill(this,'rec')">💛 Зарим хүнд санал болгоно</button>
+      <button class="pill" onclick="pickPill(this,'rec')">❤️ Санал болгохгүй</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3 class="ctitle"><span class="cicon">🏆</span>Уншилтын амжилтууд</h3>
+    <div class="badges">
+      <div class="badge on">📖 Ном нээсэн</div>
+      <div class="badge" id="b-half">🌓 Хагас замд хүрсэн</div>
+      <div class="badge" id="b-done">🎉 Ном дуусгасан</div>
+      <div class="badge" id="b-noted">✍️ Тэмдэглэл хөтөлсөн</div>
+      <div class="badge" id="b-refl">💭 Эргэцүүлэл хийсэн</div>
+      <div class="badge" id="b-fast">⚡ Хурдан уншигч</div>
+      <div class="badge" id="b-star5">🌟 5 одтой ном</div>
+    </div>
+  </div>
+
+  <div class="finish-card">
+    <h3>Баяр хүргье! 🎊</h3>
+    <p>Та энэ номыг амжилттай дуусгалаа.<br>Мэдлэг бол хэзээ ч дуусдаггүй хамгийн үнэт баялаг.</p>
+    <button class="printbtn" onclick="window.print()">🖨️ Хэвлэх / PDF хадгалах</button>
+  </div>
+
+</section>
+
+</main>
+
+<footer class="ftr">
+  <div class="ftr-brand">Номын Тэмдэглэл · 2026</div>
+  <div>Мэдлэгт хайртай бүх уншигчдад зориулан бүтээсэн ✦</div>
+</footer>
+
+<script>
+// ---- QUOTES ----
+const QUOTES=[
+  "Ном уншина гэдэг мянган амьдралыг туулна гэсэн үг.",
+  "Өнөөдөр уншсан зүйл чинь маргааш чиний хүч болно.",
+  "Мэдлэг бол хэзээ ч дуусдаггүй цорын ганц баялаг.",
+  "Уншдаг хүн хөгждөг, хөгждөг хүн амждаг.",
+  "Нэг ном уншсан хүн нэг шинэ дэлхийг нээнэ.",
+  "Номын хуудас бүр шинэ боломжийн эхлэл.",
+  "Ном уншдаг хүн хэзээ ч ганцаардахгүй.",
+  "Зохиолчийн сэтгэл уншигчийн зүрхэнд мөнхөрдөг.",
+  "Уншина гэдэг шинэ дэлхийд нислэг хийнэ гэсэн үг.",
+  "Хамгийн үнэт хөрөнгө оруулалт бол өөрийгөө хөгжүүлэх.",
+  "Ном нь хүнийг дэлхийн эзэн болгоно.",
+  "Өдөр бүр нэг хуудас уншвал жилд 365 алхам урагшилна.",
+  "Мэдлэгтэй хүн мэдлэггүй хүнтэй харьцуулахад илүү чөлөөтэй.",
+  "Номонд байгаа нэг үг таны амьдралыг өөрчилж чадна.",
+  "Уншихаа зогсоосон хүн суралцахаа зогсоосон хүн.",
+  "Сайн ном сайн найзтай адил — та хэдийд ч буцаж очиж болно.",
+  "Өдрийн хамгийн сайн хөрөнгө оруулалт бол уншихад зориулсан цаг.",
+  "Ном чиний оюуны гэрэл, замчин нь чи өөрөө.",
+  "Ном чинь чамайг хаашаа ч авч явах чадвартай.",
+  "Таны уншдаг ном таны боддог зүйлийг тодорхойлдог.",
+  "Номын дуугай хуудснаас хамгийн гүн яриа гардаг.",
+  "Өнөөдрийн уншилт маргааш чиний амьдралын тулгуур болно.",
+  "Нэг агуу ном мянган хурлаас илүү их өгдөг.",
+  "Уншиж, эргэцүүлж, хэрэгжүүл — энэ бол мэдлэгийн гурван алхам.",
+  "Номын хуудас бүр дээр шинэ нүд нээгдэнэ.",
+  "Уншигч хүн хэзээ ч нэг газраас зүг чиглэл хардаггүй.",
+  "Ном уншихыг хайрлавал амьдрал чамд хариулт өгнө.",
+  "Зүүдлэнэ гэвэл эхлээд уншиж эхэл.",
+  "Мэдлэг бол далай — уншах тусам гүн нь нэмэгдэнэ.",
+  "Чиний хамгийн сайн найз бол тавиур дээрх ном.",
+  "Ном уншина гэдэг мянган хүний нүдээр харна гэсэн үг."
+];
+const today=new Date();
+document.getElementById('qtext').textContent=QUOTES[today.getDate()%QUOTES.length];
+
+// ---- TABS ----
+function showTab(id,btn){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.tbtn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('tab-'+id).classList.add('active');
+  btn.classList.add('active');
+}
+
+// ---- BOOK PREVIEW ----
+function upPrev(){
+  const t=document.getElementById('f-title').value;
+  const a=document.getElementById('f-author').value;
+  const g=document.getElementById('f-genre').value;
+  document.getElementById('p-title').textContent=t||'Номын нэрийг оруулна уу...';
+  document.getElementById('p-author').textContent=a||'Зохиолч';
+  document.getElementById('p-genre').textContent=g||'Төрөл';
+  const ct=document.getElementById('cov-txt');
+  ct.textContent=t?(t.length>18?t.slice(0,18)+'...':t):'📖';
+}
+function upProg(){
+  const tot=parseInt(document.getElementById('f-total').value)||0;
+  const cur=parseInt(document.getElementById('f-cur').value)||0;
+  const pct=tot>0?Math.min(100,Math.round(cur/tot*100)):0;
+  document.getElementById('prog-fill').style.width=pct+'%';
+  document.getElementById('prog-txt').textContent=cur+' / '+tot+' хуудас';
+  document.getElementById('p-pages').textContent=(tot||'—')+' хуудас';
+  document.getElementById('p-pct').textContent=pct+'% уншсан';
+  document.getElementById('p-pages').textContent=(tot||'—')+' хуудас';
+  if(pct>=50)document.getElementById('b-half').classList.add('on');
+  if(pct>=100)document.getElementById('b-done').classList.add('on');
+}
+function pickColor(el){
+  document.querySelectorAll('.sw').forEach(s=>s.classList.remove('sel'));
+  el.classList.add('sel');
+  document.getElementById('bcov').style.background=el.dataset.c;
+}
+
+// ---- CALENDAR ----
+const MONTHS=["Нэгдүгээр сар","Хоёрдугаар сар","Гуравдугаар сар",
+  "Дөрөвдүгээр сар","Тавдугаар сар","Зургадугаар сар",
+  "Долдугаар сар","Наймдугаар сар","Есдүгээр сар",
+  "Аравдугаар сар","Арван нэгдүгээр сар","Арван хоёрдугаар сар"];
+const DNAMES=["Да","Мя","Лх","Пү","Ба","Бя","Ня"];
+let readDays={};
+
+function buildCal(){
+  const grid=document.getElementById('cal-grid');
+  let html='';
+  for(let m=0;m<12;m++){
+    const dim=new Date(2026,m+1,0).getDate();
+    const fd=(new Date(2026,m,1).getDay()+6)%7;
+    html+=`<div class="cal-month">
+      <div class="cal-mname">${MONTHS[m]}</div>
+      <div class="cal-dnames">${DNAMES.map(d=>`<div class="cal-dname">${d}</div>`).join('')}</div>
+      <div class="cal-days">`;
+    for(let e=0;e<fd;e++) html+='<div class="cal-day empty"></div>';
+    for(let d=1;d<=dim;d++){
+      const k=`${m}-${d}`;
+      const isToday=(today.getFullYear()===2026&&today.getMonth()===m&&today.getDate()===d);
+      html+=`<div class="cal-day${readDays[k]?' read':''}${isToday?' today':''}" data-k="${k}" onclick="togDay('${k}')" title="${MONTHS[m].replace(' сар','')} сарын ${d}-нд уншсан">${d}</div>`;
+    }
+    html+='</div></div>';
+  }
+  grid.innerHTML=html;
+}
+
+function togDay(k){
+  readDays[k]=!readDays[k];
+  const el=document.querySelector(`.cal-day[data-k="${k}"]`);
+  if(el) el.classList.toggle('read',readDays[k]);
+  updStats();
+}
+
+function updStats(){
+  let tot=0,h1=0,h2=0;
+  for(const[k,v]of Object.entries(readDays)){
+    if(!v)continue;tot++;
+    const m=parseInt(k.split('-')[0]);
+    if(m<6)h1++;else h2++;
+  }
+  document.getElementById('tot-days').textContent=tot;
+  document.getElementById('s-h1').textContent=h1;
+  document.getElementById('s-h2').textContent=h2;
+  document.getElementById('s-tot').textContent=tot;
+}
+
+buildCal();
+
+// ---- NOTE ADDERS ----
+let ideaN=3;
+function addIdea(){
+  ideaN++;
+  const b=document.getElementById('ideas-box');
+  const d=document.createElement('div');
+  d.className='note-row';
+  d.innerHTML=`<div class="nbullet">${ideaN}</div><input class="ninput" type="text" placeholder="${ideaN}-р санаа...">`;
+  b.appendChild(d);
+}
+function addQuote(){
+  const b=document.getElementById('quotes-box');
+  const d=document.createElement('div');
+  d.className='qentry';
+  d.innerHTML=`<span class="qmark">"</span>
+    <textarea class="ninput" style="width:100%;border:none;background:transparent;font-style:italic;" placeholder="Дараагийн дуртай ишлэл..."></textarea>
+    <div class="qprow"><label class="qplabel">Хуудас:</label><input class="ninput qpinput" type="number" placeholder="—"></div>`;
+  b.appendChild(d);
+  document.getElementById('b-noted').classList.add('on');
+}
+function addChap(){
+  const b=document.getElementById('chaps-box');
+  const d=document.createElement('div');
+  d.style.marginBottom='18px';
+  d.innerHTML=`<input type="text" placeholder="Бүлгийн гарчиг..." style="width:100%;padding:9px 13px;border:1px solid var(--b2);border-radius:9px;background:var(--cream);font-family:'Cormorant Garamond',serif;font-size:16px;color:var(--t1);outline:none;margin-bottom:10px;">
+    <textarea placeholder="Тэмдэглэл..." style="width:100%;padding:9px 13px;border:1px solid var(--b2);border-radius:9px;background:var(--cream);font-family:'Cormorant Garamond',serif;font-size:16px;color:var(--t1);outline:none;resize:vertical;min-height:80px;line-height:1.6;"></textarea>`;
+  b.appendChild(d);
+}
+function addVocab(){
+  const b=document.getElementById('vocab-box');
+  const d=document.createElement('div');
+  d.className='note-row';
+  d.innerHTML=`<div class="nbullet">•</div><input class="ninput" type="text" placeholder="Шинэ үг → утга...">`;
+  b.appendChild(d);
+}
+function addNext(){
+  const b=document.getElementById('next-box');
+  const d=document.createElement('div');
+  d.className='note-row';
+  d.innerHTML=`<div class="nbullet">→</div><input class="ninput" type="text" placeholder="Дараагийн ном...">`;
+  b.appendChild(d);
+}
+
+// Badge triggers
+document.getElementById('tab-notes').addEventListener('input',()=>document.getElementById('b-noted').classList.add('on'));
+document.getElementById('tab-refl').addEventListener('input',()=>document.getElementById('b-refl').classList.add('on'));
+
+// ---- RATING ----
+let rating=0;
+const RLABELS=['','Муу байлаа 😞','Дунд зэрэг 😐','Сайн байлаа 😊','Маш сайн байлаа 😄','Гайхалтай байлаа! 🌟'];
+function setRating(n){
+  rating=n;
+  document.querySelectorAll('.star').forEach((s,i)=>s.classList.toggle('act',i<n));
+  document.getElementById('rlabel').textContent=RLABELS[n];
+  if(n===5) document.getElementById('b-star5').classList.add('on');
+}
+function pickPill(el,grp){
+  document.querySelectorAll(`[onclick*="'${grp}'"]`).forEach(p=>p.classList.remove('sel'));
+  el.classList.add('sel');
+  if(grp==='spd'&&el.textContent.includes('Хурдан'))document.getElementById('b-fast').classList.add('on');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1127 @@
+<!DOCTYPE html>
+<!-- saved from url=(0090)file:///C:/Users/User/Desktop/TuduKidsacademy/digitalmom-site/wedding-planner-2026-v3.html -->
+<html lang="mn"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Гэрлэлтийн Төлөвлөгч 2026</title>
+<link href="./Гэрлэлтийн Төлөвлөгч 2026_files/css2" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#FBF7F0;
+  --gold:#C49010;--gold-lt:#F4E4A0;--gold-med:#E8C458;
+  --rose:#C8486A;--rose-lt:#FAE0E8;--rose-med:#E8789A;
+  --sage:#3E8058;--sage-lt:#C0E8CC;--sage-med:#78B890;
+  --lav:#7848C0;--lav-lt:#E4D8F8;--lav-med:#B098E0;
+  --sky:#2878C0;--sky-lt:#C8E4F8;
+  --terra:#C84828;--terra-lt:#FAD8C8;
+  --brown:#5A3820;--dark:#180C04;
+  --text:#301808;--mid:#604030;--light:#988070;
+  --border:rgba(196,144,16,.22);
+  --sh:0 8px 40px rgba(90,56,32,.12);
+  --sh2:0 2px 12px rgba(90,56,32,.08);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.7;min-height:100vh;overflow-x:hidden}
+
+/* ── ANIMATED ORBS BACKGROUND ── */
+.orbs{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(100px)}
+.o1{width:560px;height:560px;background:rgba(200,72,106,.13);top:-180px;left:-120px;animation:orb1 22s ease-in-out infinite}
+.o2{width:420px;height:420px;background:rgba(196,144,16,.11);bottom:-80px;right:-100px;animation:orb2 27s ease-in-out infinite}
+.o3{width:340px;height:340px;background:rgba(62,128,88,.09);top:35%;left:45%;animation:orb3 19s ease-in-out infinite}
+.o4{width:280px;height:280px;background:rgba(120,72,192,.07);top:20%;right:10%;animation:orb4 24s ease-in-out infinite}
+@keyframes orb1{0%,100%{transform:translate(0,0)}33%{transform:translate(70px,50px)}66%{transform:translate(-40px,70px)}}
+@keyframes orb2{0%,100%{transform:translate(0,0)}33%{transform:translate(-60px,-50px)}66%{transform:translate(40px,-70px)}}
+@keyframes orb3{0%,100%{transform:translate(-50%,-50%)}50%{transform:translate(-50%,-40%)}}
+@keyframes orb4{0%,100%{transform:translate(0,0)}50%{transform:translate(-50px,30px)}}
+
+/* ── NAV ── */
+.nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(251,247,240,.94);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:3px;padding:9px 16px}
+.nb{background:none;border:none;padding:7px 14px;font-family:'Jost',sans-serif;font-size:12px;font-weight:500;color:var(--mid);cursor:pointer;border-radius:24px;transition:all .2s;white-space:nowrap;letter-spacing:.02em}
+.nb:hover{color:var(--brown);background:var(--gold-lt)}
+.nb.on{color:#fff;background:linear-gradient(135deg,var(--brown),#8A5030)}
+
+/* ── SECTIONS ── */
+.sec{display:none;min-height:100vh;padding:86px 24px 64px;max-width:940px;margin:0 auto;position:relative;z-index:1}
+.sec.on{display:block;animation:fadeUp .45s cubic-bezier(.22,.8,.36,1)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── TYPE ── */
+.serif{font-family:'Cormorant Garamond',serif;font-style:italic}
+.sec-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,5vw,2.9rem);font-style:italic;font-weight:300;color:var(--brown);margin-bottom:4px;line-height:1.15}
+.sec-sub{font-size:13px;color:var(--light);margin-bottom:36px;letter-spacing:.02em}
+.label{font-size:10.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--light)}
+
+/* ── CARDS ── */
+.card{background:rgba(255,255,255,.85);backdrop-filter:blur(12px);border-radius:18px;padding:24px;box-shadow:var(--sh);border:1px solid rgba(255,255,255,.9);position:relative;overflow:hidden}
+.card::after{content:'';position:absolute;inset:-1px;border-radius:19px;background:linear-gradient(135deg,rgba(196,144,16,.18),rgba(200,72,106,.12),rgba(62,128,88,.10));z-index:-1;pointer-events:none}
+.card-sm{border-radius:13px;padding:16px}
+
+/* ── DECORATIVE BAND ── */
+.band{height:3px;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--rose),var(--lav),var(--sage));margin-bottom:32px}
+
+/* ────────── HOME ────────── */
+#home{display:none;flex-direction:column;align-items:center;text-align:center;padding-top:96px;max-width:100%}
+#home.on{display:flex}
+
+/* Hero SVG floral */
+.hero-floral{position:absolute;top:60px;left:50%;transform:translateX(-50%);width:340px;height:340px;opacity:.12;pointer-events:none;z-index:0}
+.hero-content{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;width:100%}
+
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--rose-lt),#FFF0F4);color:var(--rose);padding:6px 22px;border-radius:24px;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;margin-bottom:28px;border:1px solid rgba(200,72,106,.2)}
+.hero-title{font-family:'Cormorant Garamond',serif;font-size:clamp(4rem,12vw,8rem);font-weight:300;font-style:italic;line-height:.9;color:var(--dark);margin-bottom:8px;position:relative}
+.hero-title span{background:linear-gradient(135deg,var(--brown),var(--rose));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-year{font-family:'Cormorant Garamond',serif;font-size:clamp(1rem,3vw,1.5rem);color:var(--gold);letter-spacing:.5em;font-weight:400;margin-bottom:44px;display:block}
+
+/* PHOTO GRID */
+.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;width:100%;max-width:720px;margin-bottom:40px}
+.photo-ph{height:165px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;cursor:pointer;transition:transform .2s,box-shadow .2s;position:relative;overflow:hidden;background-size:cover;background-position:center;background-repeat:no-repeat}
+.photo-ph:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.22)}
+.photo-ph::before{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.28),rgba(0,0,0,.05));transition:opacity .2s}
+.photo-ph:hover::before{opacity:.7}
+.photo-ph .pico{font-size:1.9rem;position:relative;z-index:1;transition:transform .2s}
+.photo-ph:hover .pico{transform:scale(1.15)}
+.photo-ph .ptxt{font-family:'Cormorant Garamond',serif;font-style:italic;position:relative;z-index:1;font-size:.9rem;color:rgba(255,255,255,.92);letter-spacing:.04em}
+.photo-ph .phint{font-size:10px;color:rgba(255,255,255,.6);position:relative;z-index:1;letter-spacing:.06em;text-transform:uppercase}
+.photo-ph .pdel{position:absolute;top:8px;right:8px;z-index:2;background:rgba(0,0,0,.45);border:none;color:#fff;border-radius:50%;width:26px;height:26px;font-size:13px;cursor:pointer;display:none;align-items:center;justify-content:center;transition:background .2s}
+.photo-ph:hover .pdel{display:flex}
+.photo-ph .pdel:hover{background:rgba(200,72,106,.8)}
+.ph1{background:linear-gradient(135deg,#C8486A 0%,#E898B0 60%,#F4C8D8 100%)}
+.ph2{background:linear-gradient(135deg,#3E8058 0%,#78B890 60%,#B8E0C8 100%)}
+.ph3{background:linear-gradient(135deg,#C49010 0%,#E8C040 60%,#F4E090 100%)}
+
+/* NAMES */
+.names-row{display:flex;align-items:center;gap:14px;margin-bottom:32px;flex-wrap:wrap;justify-content:center}
+.ni{background:rgba(255,255,255,.9);border:1.5px solid var(--border);border-radius:13px;padding:12px 22px;font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-style:italic;color:var(--text);text-align:center;outline:none;transition:all .2s;width:185px;box-shadow:var(--sh2)}
+.ni:focus{border-color:var(--rose);box-shadow:0 0 0 3px rgba(200,72,106,.12)}
+.ni::placeholder{color:var(--light)}
+.heart{color:var(--rose);font-size:24px;filter:drop-shadow(0 2px 8px rgba(200,72,106,.3))}
+.date-row{display:flex;align-items:center;gap:12px;margin-bottom:36px;flex-wrap:wrap;justify-content:center}
+.date-row label{font-size:11.5px;color:var(--light);letter-spacing:.12em;text-transform:uppercase}
+.di{border:1.5px solid var(--border);border-radius:11px;padding:10px 16px;font-family:'Jost',sans-serif;font-size:14px;color:var(--text);background:rgba(255,255,255,.9);outline:none;box-shadow:var(--sh2)}
+
+/* COUNTDOWN */
+.cdown{background:linear-gradient(135deg,var(--dark) 0%,#2A1408 100%);border-radius:22px;padding:30px 48px;display:inline-flex;gap:30px;margin-bottom:40px;position:relative;overflow:hidden;box-shadow:0 20px 60px rgba(24,12,4,.4)}
+.cdown::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(196,144,16,.12),transparent 65%)}
+.cdown::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 70% 50%,rgba(200,72,106,.08),transparent 65%)}
+.cu{text-align:center;position:relative;z-index:1}
+.cn{font-family:'Cormorant Garamond',serif;font-size:3.8rem;font-weight:300;background:linear-gradient(180deg,#F4E4A0,#C49010);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;display:block;min-width:68px}
+.cl{font-size:9px;color:rgba(255,255,255,.4);letter-spacing:.2em;text-transform:uppercase;margin-top:4px}
+.csep{font-family:'Cormorant Garamond',serif;font-size:3rem;color:rgba(196,144,16,.3);align-self:flex-start;padding-top:6px;position:relative;z-index:1}
+
+/* QUICK STATS */
+.qs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;width:100%;max-width:700px}
+.qs{background:rgba(255,255,255,.85);border:1px solid rgba(255,255,255,.9);border-radius:16px;padding:20px;text-align:center;box-shadow:var(--sh2);position:relative;overflow:hidden}
+.qs::before{content:'';position:absolute;bottom:0;left:0;right:0;height:3px}
+.qs:nth-child(1)::before{background:linear-gradient(90deg,var(--gold),var(--gold-med))}
+.qs:nth-child(2)::before{background:linear-gradient(90deg,var(--rose),var(--rose-med))}
+.qs:nth-child(3)::before{background:linear-gradient(90deg,var(--sage),var(--sage-med))}
+.qs-n{font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:400;color:var(--brown)}
+.qs-d{font-size:11px;color:var(--light);margin-top:2px;letter-spacing:.02em}
+
+/* ────────── CALENDAR ────────── */
+.cal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:16px}
+.mc{background:rgba(255,255,255,.85);border:1px solid rgba(255,255,255,.9);border-radius:15px;padding:16px;box-shadow:var(--sh2);transition:all .25s;position:relative;overflow:hidden}
+.mc::before{content:'';position:absolute;top:0;left:0;right:0;height:2.5px;background:linear-gradient(90deg,var(--gold),var(--rose),var(--sage))}
+.mc:hover{transform:translateY(-3px);box-shadow:var(--sh)}
+.mn{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-style:italic;color:var(--brown);text-align:center;margin-bottom:11px;font-weight:500;padding-top:8px}
+.wds{display:grid;grid-template-columns:repeat(7,1fr);margin-bottom:4px}
+.wd{text-align:center;font-size:9px;font-weight:600;color:var(--light);letter-spacing:.04em;padding:3px 0}
+.cdays{display:grid;grid-template-columns:repeat(7,1fr);gap:1px}
+.cd{text-align:center;padding:5px 1px;font-size:11px;border-radius:6px;cursor:pointer;transition:all .15s;color:var(--text);position:relative}
+.cd:hover:not(.emp):not(.we){background:var(--gold-lt);color:var(--brown)}
+.cd.we{color:var(--rose)}
+.cd.emp{cursor:default}
+.cd.today{background:var(--sage-lt);color:var(--sage);font-weight:700;border-radius:50%}
+.cd.marked{background:linear-gradient(135deg,var(--rose),var(--rose-med))!important;color:#fff!important;border-radius:50%;font-weight:700;box-shadow:0 2px 8px rgba(200,72,106,.4)}
+
+/* ────────── CHECKLIST ────────── */
+.prog-wrap{background:rgba(0,0,0,.06);border-radius:20px;height:9px;margin-bottom:8px;overflow:hidden}
+.prog-bar{height:100%;background:linear-gradient(90deg,var(--sage),var(--gold),var(--rose));border-radius:20px;transition:width .5s cubic-bezier(.22,.8,.36,1)}
+.prog-txt{font-size:12px;color:var(--light);margin-bottom:36px;text-align:right}
+.tl{position:relative;padding-left:42px}
+.tl::before{content:'';position:absolute;left:13px;top:8px;bottom:8px;width:2px;background:linear-gradient(to bottom,var(--gold-lt),var(--rose-lt),var(--lav-lt),var(--sage-lt))}
+.tl-item{position:relative;margin-bottom:30px}
+.tl-dot{position:absolute;left:-34px;top:5px;width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--rose));border:3px solid var(--bg);box-shadow:0 0 0 3px rgba(196,144,16,.25),0 2px 8px rgba(196,144,16,.3)}
+.tl-phase{font-family:'Cormorant Garamond',serif;font-size:1.28rem;font-style:italic;color:var(--brown);margin-bottom:11px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.ph-badge{font-family:'Jost',sans-serif;font-size:9.5px;font-style:normal;background:linear-gradient(135deg,var(--gold-lt),#FFF4D0);color:var(--gold);padding:3px 10px;border-radius:12px;font-weight:700;border:1px solid rgba(196,144,16,.25);letter-spacing:.05em}
+.ci{display:flex;align-items:flex-start;gap:12px;padding:10px 14px;border-radius:10px;cursor:pointer;transition:all .15s;margin-bottom:4px;user-select:none;border:1px solid transparent}
+.ci:hover{background:rgba(255,255,255,.8);border-color:var(--border);box-shadow:var(--sh2)}
+.cb{width:21px;height:21px;border:2px solid rgba(0,0,0,.12);border-radius:7px;flex-shrink:0;margin-top:2px;transition:all .2s;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:700}
+.ci.done .cb{background:linear-gradient(135deg,var(--sage),#60A878);border-color:transparent;box-shadow:0 2px 8px rgba(62,128,88,.35)}
+.ci.done .ct{text-decoration:line-through;color:var(--light)}
+.ct{font-size:14px;color:var(--text);transition:color .2s;line-height:1.5}
+
+/* ────────── BUDGET ────────── */
+.bud-top{display:flex;align-items:flex-end;gap:24px;margin-bottom:32px;flex-wrap:wrap}
+.bud-label-group{display:flex;flex-direction:column;gap:5px}
+.big-input{font-family:'Cormorant Garamond',serif;font-size:2.8rem;font-weight:300;border:none;border-bottom:2px solid var(--gold);background:none;color:var(--dark);outline:none;width:240px;padding:6px 0;text-align:left;transition:border-color .2s}
+.big-input:focus{border-color:var(--rose)}
+.bud-hint{font-size:11.5px;color:var(--light)}
+.bud-cats{display:flex;flex-direction:column;gap:10px;margin-bottom:28px}
+.bcat{display:grid;grid-template-columns:1fr 120px 80px;align-items:center;gap:12px;padding:13px 16px;background:rgba(255,255,255,.8);border:1px solid rgba(255,255,255,.9);border-radius:12px;box-shadow:var(--sh2);transition:all .2s}
+.bcat:hover{border-color:var(--border);transform:translateX(3px)}
+.bcat-name{font-size:13.5px;display:flex;align-items:center;gap:4px}
+.bbar{height:5px;background:rgba(0,0,0,.07);border-radius:3px;overflow:hidden}
+.bfill{height:100%;border-radius:3px;transition:width .4s cubic-bezier(.22,.8,.36,1)}
+.bamount{border:none;background:rgba(0,0,0,.04);border-radius:8px;padding:7px 10px;font-family:'Jost',sans-serif;font-size:13px;color:var(--text);width:100%;text-align:right;outline:none;transition:background .2s}
+.bamount:focus{background:var(--gold-lt)}
+.bud-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.bs{text-align:center;padding:20px;border-radius:16px;background:rgba(255,255,255,.85);border:1px solid rgba(255,255,255,.9);box-shadow:var(--sh2);position:relative;overflow:hidden}
+.bs::before{content:'';position:absolute;bottom:0;left:0;right:0;height:3px}
+.bs:nth-child(1)::before{background:linear-gradient(90deg,var(--lav),var(--lav-med))}
+.bs.over{border-color:rgba(200,72,106,.3);background:rgba(250,224,232,.5)}
+.bs.over::before,.bs.ok-red::before{background:linear-gradient(90deg,var(--rose),var(--rose-med))}
+.bs.ok{border-color:rgba(62,128,88,.3);background:rgba(192,232,204,.3)}
+.bs.ok::before{background:linear-gradient(90deg,var(--sage),var(--sage-med))}
+.bs-n{font-family:'Cormorant Garamond',serif;font-size:1.85rem;font-weight:400;color:var(--brown)}
+.bs-l{font-size:11px;color:var(--light);margin-top:3px}
+
+/* ────────── GUESTS ────────── */
+.gf{display:grid;grid-template-columns:1fr 1fr auto auto;gap:10px;margin-bottom:20px;align-items:center}
+.ifield{border:1.5px solid var(--border);border-radius:11px;padding:10px 14px;font-family:'Jost',sans-serif;font-size:13.5px;color:var(--text);background:rgba(255,255,255,.9);outline:none;transition:all .2s;box-shadow:var(--sh2)}
+.ifield:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(196,144,16,.12)}
+.isel{border:1.5px solid var(--border);border-radius:11px;padding:10px 14px;font-family:'Jost',sans-serif;font-size:13.5px;color:var(--text);background:rgba(255,255,255,.9);outline:none;cursor:pointer;box-shadow:var(--sh2)}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 20px;border-radius:11px;font-family:'Jost',sans-serif;font-size:13px;font-weight:600;cursor:pointer;border:none;transition:all .2s;letter-spacing:.03em}
+.btn-p{background:linear-gradient(135deg,var(--brown),#8A5030);color:#fff;box-shadow:0 4px 16px rgba(90,56,32,.3)}
+.btn-p:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(90,56,32,.4)}
+.btn-sm{padding:5px 11px;font-size:11.5px;border-radius:7px;background:rgba(0,0,0,.05);color:var(--mid);border:1px solid var(--border)}
+.btn-sm:hover{background:var(--rose-lt);color:var(--rose);border-color:rgba(200,72,106,.3)}
+.gfilters{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.flt{padding:5px 15px;border-radius:20px;border:1.5px solid var(--border);background:rgba(255,255,255,.7);font-family:'Jost',sans-serif;font-size:12px;color:var(--mid);cursor:pointer;transition:all .2s}
+.flt.on{background:linear-gradient(135deg,var(--brown),#8A5030);color:#fff;border-color:transparent;box-shadow:0 2px 10px rgba(90,56,32,.25)}
+.gstats{display:flex;gap:18px;margin-bottom:18px;flex-wrap:wrap}
+.gstat{font-size:13px;display:flex;align-items:center;gap:7px;color:var(--mid)}
+.gdot{width:9px;height:9px;border-radius:50%;display:inline-block;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.gtable{width:100%;border-collapse:separate;border-spacing:0 6px}
+.gtable th{text-align:left;font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--light);padding:6px 14px}
+.gr{background:rgba(255,255,255,.85);box-shadow:var(--sh2)}
+.gr:hover{background:rgba(255,255,255,.95)}
+.gr td{padding:12px 14px;font-size:13.5px;border-top:1px solid rgba(255,255,255,.9);border-bottom:1px solid rgba(255,255,255,.9)}
+.gr td:first-child{border-left:1px solid rgba(255,255,255,.9);border-radius:11px 0 0 11px}
+.gr td:last-child{border-right:1px solid rgba(255,255,255,.9);border-radius:0 11px 11px 0}
+.sbadge{display:inline-flex;align-items:center;padding:3px 12px;border-radius:20px;font-size:11px;font-weight:600}
+.sc{background:rgba(62,128,88,.12);color:var(--sage)}
+.sp{background:rgba(196,144,16,.12);color:var(--gold)}
+.sd{background:rgba(200,72,106,.1);color:var(--rose)}
+
+/* ────────── TRADITIONS TABS ────────── */
+.trad-tabs{display:flex;gap:8px;margin-bottom:28px}
+.trad-tab{padding:9px 22px;border-radius:24px;border:1.5px solid var(--border);background:rgba(255,255,255,.7);font-family:'Jost',sans-serif;font-size:13px;font-weight:500;color:var(--mid);cursor:pointer;transition:all .22s}
+.trad-tab:hover{border-color:var(--gold);color:var(--brown)}
+.trad-tab.on{background:linear-gradient(135deg,var(--brown),#8A5030);color:#fff;border-color:transparent;box-shadow:0 4px 18px rgba(90,56,32,.28)}
+
+/* ────────── TRADITIONS MN ────────── */
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:18px}
+.tcard{background:rgba(255,255,255,.85);border:1px solid rgba(255,255,255,.9);border-radius:18px;padding:24px;position:relative;overflow:hidden;box-shadow:var(--sh2);transition:all .28s;cursor:default}
+.tcard:hover{transform:translateY(-5px);box-shadow:var(--sh)}
+.tcard::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--rose),var(--sage),var(--lav))}
+.tcard-bg{position:absolute;top:-20px;right:-20px;font-size:6rem;opacity:.05;pointer-events:none;transform:rotate(15deg)}
+.tico{font-size:2.1rem;margin-bottom:11px;display:block}
+.ttitle{font-family:'Cormorant Garamond',serif;font-size:1.22rem;font-style:italic;color:var(--brown);margin-bottom:5px;font-weight:500}
+.tsub{font-size:10.5px;font-weight:600;color:var(--gold);letter-spacing:.1em;text-transform:uppercase;margin-bottom:9px}
+.ttext{font-size:13px;color:var(--mid);line-height:1.72}
+
+/* ────────── TRADITIONS WORLD ────────── */
+.wtabs{display:flex;gap:8px;margin-bottom:28px;flex-wrap:wrap}
+.wtab{padding:7px 18px;border-radius:20px;border:1.5px solid var(--border);background:rgba(255,255,255,.7);font-family:'Jost',sans-serif;font-size:13px;color:var(--mid);cursor:pointer;transition:all .2s}
+.wtab.on{background:linear-gradient(135deg,var(--lav),#9860D0);color:#fff;border-color:transparent;box-shadow:0 4px 16px rgba(120,72,192,.3)}
+.wcard{background:rgba(255,255,255,.85);border:1px solid rgba(255,255,255,.9);border-radius:20px;padding:32px;box-shadow:var(--sh);display:none;position:relative;overflow:hidden;animation:fadeUp .35s ease}
+.wcard.on{display:block}
+.wcard-accent{position:absolute;top:0;left:0;right:0;height:4px;border-radius:4px 4px 0 0}
+.wcard-flag{font-size:3.5rem;margin-bottom:16px;display:block}
+.wcard-title{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-style:italic;color:var(--brown);margin-bottom:6px;line-height:1.2}
+.wcard-country{font-size:11px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--light);margin-bottom:20px;display:block}
+.wcard-items{display:flex;flex-direction:column;gap:14px;margin-top:20px}
+.wi{display:flex;gap:14px;align-items:flex-start}
+.wi-icon{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;flex-shrink:0}
+.wi-text{font-size:14px;color:var(--mid);line-height:1.65}
+.wi-label{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--brown);font-size:1rem;margin-bottom:3px;display:block}
+.wcard-quote{margin-top:24px;padding:16px 20px;background:rgba(0,0,0,.03);border-left:3px solid var(--lav);border-radius:0 10px 10px 0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.1rem;color:var(--mid);line-height:1.6}
+
+/* ────────── QUOTES ────────── */
+.qhero{text-align:center;padding:60px 40px;background:linear-gradient(135deg,var(--dark) 0%,#2A1408 60%,#1A0808 100%);border-radius:24px;margin-bottom:28px;position:relative;overflow:hidden;box-shadow:0 24px 80px rgba(24,12,4,.5)}
+.qhero::before{content:'"';position:absolute;top:-40px;left:10px;font-family:'Cormorant Garamond',serif;font-size:260px;color:rgba(196,144,16,.07);line-height:1;pointer-events:none;font-style:italic}
+.qhero::after{content:'';position:absolute;bottom:-60px;right:-40px;width:240px;height:240px;border-radius:50%;background:radial-gradient(rgba(200,72,106,.08),transparent 70%)}
+.qday-lbl{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold-med);margin-bottom:18px;position:relative;z-index:1}
+.qtext{font-family:'Cormorant Garamond',serif;font-size:clamp(1.35rem,3.5vw,2.1rem);font-style:italic;font-weight:300;color:#fff;line-height:1.55;max-width:600px;margin:0 auto 24px;position:relative;z-index:1}
+.qnav{display:flex;justify-content:center;gap:12px;position:relative;z-index:1}
+.qbtn{width:38px;height:38px;border-radius:50%;border:1.5px solid rgba(255,255,255,.18);background:none;color:#fff;cursor:pointer;font-size:18px;display:flex;align-items:center;justify-content:center;transition:all .2s}
+.qbtn:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.4)}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(188px,1fr));gap:11px}
+.qcard{background:rgba(255,255,255,.8);border:1px solid rgba(255,255,255,.9);border-radius:13px;padding:15px;cursor:pointer;transition:all .2s;box-shadow:var(--sh2)}
+.qcard:hover{border-color:rgba(196,144,16,.35);transform:translateY(-2px);box-shadow:var(--sh)}
+.qcard.today{border-color:rgba(200,72,106,.35);background:linear-gradient(135deg,rgba(250,224,232,.8),rgba(255,240,245,.9))}
+.qdn{font-size:9.5px;color:var(--light);font-weight:600;letter-spacing:.12em;margin-bottom:7px;text-transform:uppercase}
+.qprev{font-family:'Cormorant Garamond',serif;font-size:.95rem;font-style:italic;color:var(--text);line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.empty-state{text-align:center;padding:48px 24px;color:var(--light);font-size:14px}
+.empty-icon{font-size:3rem;margin-bottom:12px;opacity:.5;display:block}
+@media(max-width:600px){
+  .cdown{padding:22px 24px;gap:16px}.cn{font-size:2.8rem}
+  .qs-grid{grid-template-columns:1fr 1fr}.photo-grid{grid-template-columns:1fr 1fr}
+  .gf{grid-template-columns:1fr 1fr;gap:8px}.gf .btn{grid-column:span 2}
+  .bcat{grid-template-columns:1fr 80px}.bcat .bbar{display:none}
+  .bud-sum{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- ANIMATED BACKGROUND ORBS -->
+<div class="orbs" aria-hidden="true">
+  <div class="orb o1"></div><div class="orb o2"></div>
+  <div class="orb o3"></div><div class="orb o4"></div>
+</div>
+
+<!-- ══ NAV ══ -->
+<nav class="nav">
+  <button class="nb on" onclick="show(&#39;home&#39;,this)">🏠 Нүүр</button>
+  <button class="nb" onclick="show(&#39;calendar&#39;,this)">📅 Хуанли</button>
+  <button class="nb" onclick="show(&#39;checklist&#39;,this)">✅ Жагсаалт</button>
+  <button class="nb" onclick="show(&#39;budget&#39;,this)">💰 Зардал</button>
+  <button class="nb" onclick="show(&#39;guests&#39;,this)">👥 Зочид</button>
+  <button class="nb" onclick="show(&#39;traditions&#39;,this)">🌸 Уламжлал</button>
+  <button class="nb" onclick="show(&#39;quotes&#39;,this)">✦ Ерөөл</button>
+</nav>
+
+<!-- ══════════ HOME ══════════ -->
+<div id="home" class="sec on">
+  <!-- SVG Floral Hero Decoration -->
+  <svg class="hero-floral" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+    <g transform="translate(200,200)">
+      <ellipse cx="0" cy="-75" rx="38" ry="65" fill="#C8486A" opacity=".5" transform="rotate(0)"></ellipse>
+      <ellipse cx="0" cy="-75" rx="38" ry="65" fill="#C8486A" opacity=".45" transform="rotate(45)"></ellipse>
+      <ellipse cx="0" cy="-75" rx="38" ry="65" fill="#D06080" opacity=".4" transform="rotate(90)"></ellipse>
+      <ellipse cx="0" cy="-75" rx="38" ry="65" fill="#D06080" opacity=".4" transform="rotate(135)"></ellipse>
+      <ellipse cx="0" cy="-75" rx="38" ry="65" fill="#C8486A" opacity=".35" transform="rotate(180)"></ellipse>
+      <ellipse cx="0" cy="-75" rx="38" ry="65" fill="#C8486A" opacity=".35" transform="rotate(225)"></ellipse>
+      <ellipse cx="0" cy="-75" rx="38" ry="65" fill="#D06080" opacity=".3" transform="rotate(270)"></ellipse>
+      <ellipse cx="0" cy="-75" rx="38" ry="65" fill="#D06080" opacity=".3" transform="rotate(315)"></ellipse>
+      <ellipse cx="0" cy="-50" rx="25" ry="44" fill="#E898B0" opacity=".55" transform="rotate(22)"></ellipse>
+      <ellipse cx="0" cy="-50" rx="25" ry="44" fill="#E898B0" opacity=".5" transform="rotate(82)"></ellipse>
+      <ellipse cx="0" cy="-50" rx="25" ry="44" fill="#E898B0" opacity=".45" transform="rotate(142)"></ellipse>
+      <ellipse cx="0" cy="-50" rx="25" ry="44" fill="#E898B0" opacity=".45" transform="rotate(202)"></ellipse>
+      <ellipse cx="0" cy="-50" rx="25" ry="44" fill="#E898B0" opacity=".4" transform="rotate(262)"></ellipse>
+      <ellipse cx="0" cy="-50" rx="25" ry="44" fill="#E898B0" opacity=".4" transform="rotate(322)"></ellipse>
+      <circle cx="0" cy="0" r="26" fill="#C49010" opacity=".55"></circle>
+      <circle cx="0" cy="0" r="16" fill="#E8C040" opacity=".65"></circle>
+      <circle cx="0" cy="0" r="8" fill="#F4E090" opacity=".8"></circle>
+    </g>
+    <ellipse cx="98" cy="310" rx="16" ry="38" fill="#3E8058" opacity=".35" transform="rotate(-28 98 310)"></ellipse>
+    <ellipse cx="302" cy="310" rx="16" ry="38" fill="#3E8058" opacity=".35" transform="rotate(28 302 310)"></ellipse>
+    <ellipse cx="68" cy="220" rx="12" ry="30" fill="#3E8058" opacity=".28" transform="rotate(-55 68 220)"></ellipse>
+    <ellipse cx="332" cy="220" rx="12" ry="30" fill="#3E8058" opacity=".28" transform="rotate(55 332 220)"></ellipse>
+    <ellipse cx="140" cy="330" rx="10" ry="22" fill="#78B890" opacity=".3" transform="rotate(-15 140 330)"></ellipse>
+    <ellipse cx="260" cy="330" rx="10" ry="22" fill="#78B890" opacity=".3" transform="rotate(15 260 330)"></ellipse>
+    <circle cx="50" cy="120" r="6" fill="#C49010" opacity=".4"></circle>
+    <circle cx="350" cy="120" r="6" fill="#C49010" opacity=".4"></circle>
+    <circle cx="35" cy="170" r="4" fill="#C8486A" opacity=".35"></circle>
+    <circle cx="365" cy="170" r="4" fill="#C8486A" opacity=".35"></circle>
+    <circle cx="70" cy="80" r="3" fill="#3E8058" opacity=".3"></circle>
+    <circle cx="330" cy="80" r="3" fill="#3E8058" opacity=".3"></circle>
+  </svg>
+
+  <div class="hero-content">
+    <div class="hero-badge">✦ &nbsp; 2026 оны гэрлэлтийн төлөвлөгч &nbsp; ✦</div>
+    <h1 class="hero-title"><span>Хурим</span></h1>
+    <span class="hero-year">2  0  2  6</span>
+
+    <!-- PHOTO UPLOAD GRID -->
+    <div class="photo-grid">
+      <div class="photo-ph ph1" id="photo-0" onclick="uploadPhoto(0)">
+        <button class="pdel" onclick="deletePhoto(event,0)">✕</button>
+        <span class="pico" id="pico-0">📷</span>
+        <span class="ptxt" id="ptxt-0">Хос зураг</span>
+        <span class="phint" id="phint-0">Дарж зураг нэмнэ үү</span>
+      </div>
+      <div class="photo-ph ph2" id="photo-1" onclick="uploadPhoto(1)">
+        <button class="pdel" onclick="deletePhoto(event,1)">✕</button>
+        <span class="pico" id="pico-1">💐</span>
+        <span class="ptxt" id="ptxt-1">Цэцгийн чимэглэл</span>
+        <span class="phint" id="phint-1">Дарж зураг нэмнэ үү</span>
+      </div>
+      <div class="photo-ph ph3" id="photo-2" onclick="uploadPhoto(2)">
+        <button class="pdel" onclick="deletePhoto(event,2)">✕</button>
+        <span class="pico" id="pico-2">👗</span>
+        <span class="ptxt" id="ptxt-2">Хуримын хувцас</span>
+        <span class="phint" id="phint-2">Дарж зураг нэмнэ үү</span>
+      </div>
+    </div>
+    <input type="file" id="photoFileInput" accept="image/*" style="display:none" onchange="handlePhotoFile()">
+
+    <div class="names-row">
+      <input class="ni" id="name1" type="text" placeholder="Хүргэний нэр" oninput="saveNames()">
+      <span class="heart">♡</span>
+      <input class="ni" id="name2" type="text" placeholder="Бэрийн нэр" oninput="saveNames()">
+    </div>
+    <div class="date-row">
+      <label>Хуримын огноо</label>
+      <input class="di" id="weddingDate" type="date" onchange="startCountdown()">
+    </div>
+    <div class="cdown" id="cdown">
+      <div class="cu"><span class="cn" id="cd-d">—</span><span class="cl">Өдөр</span></div>
+      <span class="csep">·</span>
+      <div class="cu"><span class="cn" id="cd-h">—</span><span class="cl">Цаг</span></div>
+      <span class="csep">·</span>
+      <div class="cu"><span class="cn" id="cd-m">—</span><span class="cl">Минут</span></div>
+      <span class="csep">·</span>
+      <div class="cu"><span class="cn" id="cd-s">—</span><span class="cl">Секунд</span></div>
+    </div>
+    <div class="qs-grid">
+      <div class="qs"><div class="qs-n" id="qs-check">0%</div><div class="qs-d">Жагсаалтын явц</div></div>
+      <div class="qs"><div class="qs-n" id="qs-guests">0</div><div class="qs-d">Баталгаажсан зочин</div></div>
+      <div class="qs"><div class="qs-n" id="qs-budget">0%</div><div class="qs-d">Төсөв ашигласан</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ CALENDAR ══════════ -->
+<div id="calendar" class="sec">
+  <div class="sec-title">2026 Хуанли</div>
+  <p class="sec-sub">Хуримын огноогоо дарж тэмдэглэнэ үү — улаанаар тодрон харагдана</p>
+  <div class="band"></div>
+  <div class="cal-grid" id="calGrid"><div class="mc"><div class="mn">Нэгдүгээр сар</div><div class="wds"><div class="wd">Да</div><div class="wd">Мя</div><div class="wd">Лх</div><div class="wd">Пү</div><div class="wd">Ба</div><div class="wd">Бя</div><div class="wd">Ня</div></div><div class="cdays"><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd" onclick="markDate(&#39;2026-01-01&#39;,this)">1</div><div class="cd" onclick="markDate(&#39;2026-01-02&#39;,this)">2</div><div class="cd we" onclick="markDate(&#39;2026-01-03&#39;,this)">3</div><div class="cd we" onclick="markDate(&#39;2026-01-04&#39;,this)">4</div><div class="cd" onclick="markDate(&#39;2026-01-05&#39;,this)">5</div><div class="cd" onclick="markDate(&#39;2026-01-06&#39;,this)">6</div><div class="cd" onclick="markDate(&#39;2026-01-07&#39;,this)">7</div><div class="cd" onclick="markDate(&#39;2026-01-08&#39;,this)">8</div><div class="cd" onclick="markDate(&#39;2026-01-09&#39;,this)">9</div><div class="cd we" onclick="markDate(&#39;2026-01-10&#39;,this)">10</div><div class="cd we" onclick="markDate(&#39;2026-01-11&#39;,this)">11</div><div class="cd" onclick="markDate(&#39;2026-01-12&#39;,this)">12</div><div class="cd" onclick="markDate(&#39;2026-01-13&#39;,this)">13</div><div class="cd" onclick="markDate(&#39;2026-01-14&#39;,this)">14</div><div class="cd" onclick="markDate(&#39;2026-01-15&#39;,this)">15</div><div class="cd" onclick="markDate(&#39;2026-01-16&#39;,this)">16</div><div class="cd we" onclick="markDate(&#39;2026-01-17&#39;,this)">17</div><div class="cd we" onclick="markDate(&#39;2026-01-18&#39;,this)">18</div><div class="cd" onclick="markDate(&#39;2026-01-19&#39;,this)">19</div><div class="cd" onclick="markDate(&#39;2026-01-20&#39;,this)">20</div><div class="cd" onclick="markDate(&#39;2026-01-21&#39;,this)">21</div><div class="cd" onclick="markDate(&#39;2026-01-22&#39;,this)">22</div><div class="cd" onclick="markDate(&#39;2026-01-23&#39;,this)">23</div><div class="cd we" onclick="markDate(&#39;2026-01-24&#39;,this)">24</div><div class="cd we" onclick="markDate(&#39;2026-01-25&#39;,this)">25</div><div class="cd" onclick="markDate(&#39;2026-01-26&#39;,this)">26</div><div class="cd" onclick="markDate(&#39;2026-01-27&#39;,this)">27</div><div class="cd" onclick="markDate(&#39;2026-01-28&#39;,this)">28</div><div class="cd" onclick="markDate(&#39;2026-01-29&#39;,this)">29</div><div class="cd" onclick="markDate(&#39;2026-01-30&#39;,this)">30</div><div class="cd we" onclick="markDate(&#39;2026-01-31&#39;,this)">31</div></div></div><div class="mc"><div class="mn">Хоёрдугаар сар</div><div class="wds"><div class="wd">Да</div><div class="wd">Мя</div><div class="wd">Лх</div><div class="wd">Пү</div><div class="wd">Ба</div><div class="wd">Бя</div><div class="wd">Ня</div></div><div class="cdays"><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd we" onclick="markDate(&#39;2026-02-01&#39;,this)">1</div><div class="cd" onclick="markDate(&#39;2026-02-02&#39;,this)">2</div><div class="cd" onclick="markDate(&#39;2026-02-03&#39;,this)">3</div><div class="cd" onclick="markDate(&#39;2026-02-04&#39;,this)">4</div><div class="cd" onclick="markDate(&#39;2026-02-05&#39;,this)">5</div><div class="cd" onclick="markDate(&#39;2026-02-06&#39;,this)">6</div><div class="cd we" onclick="markDate(&#39;2026-02-07&#39;,this)">7</div><div class="cd we" onclick="markDate(&#39;2026-02-08&#39;,this)">8</div><div class="cd" onclick="markDate(&#39;2026-02-09&#39;,this)">9</div><div class="cd" onclick="markDate(&#39;2026-02-10&#39;,this)">10</div><div class="cd" onclick="markDate(&#39;2026-02-11&#39;,this)">11</div><div class="cd" onclick="markDate(&#39;2026-02-12&#39;,this)">12</div><div class="cd" onclick="markDate(&#39;2026-02-13&#39;,this)">13</div><div class="cd we" onclick="markDate(&#39;2026-02-14&#39;,this)">14</div><div class="cd we" onclick="markDate(&#39;2026-02-15&#39;,this)">15</div><div class="cd" onclick="markDate(&#39;2026-02-16&#39;,this)">16</div><div class="cd" onclick="markDate(&#39;2026-02-17&#39;,this)">17</div><div class="cd" onclick="markDate(&#39;2026-02-18&#39;,this)">18</div><div class="cd" onclick="markDate(&#39;2026-02-19&#39;,this)">19</div><div class="cd" onclick="markDate(&#39;2026-02-20&#39;,this)">20</div><div class="cd we" onclick="markDate(&#39;2026-02-21&#39;,this)">21</div><div class="cd we" onclick="markDate(&#39;2026-02-22&#39;,this)">22</div><div class="cd" onclick="markDate(&#39;2026-02-23&#39;,this)">23</div><div class="cd" onclick="markDate(&#39;2026-02-24&#39;,this)">24</div><div class="cd" onclick="markDate(&#39;2026-02-25&#39;,this)">25</div><div class="cd" onclick="markDate(&#39;2026-02-26&#39;,this)">26</div><div class="cd" onclick="markDate(&#39;2026-02-27&#39;,this)">27</div><div class="cd we" onclick="markDate(&#39;2026-02-28&#39;,this)">28</div></div></div><div class="mc"><div class="mn">Гуравдугаар сар</div><div class="wds"><div class="wd">Да</div><div class="wd">Мя</div><div class="wd">Лх</div><div class="wd">Пү</div><div class="wd">Ба</div><div class="wd">Бя</div><div class="wd">Ня</div></div><div class="cdays"><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd we" onclick="markDate(&#39;2026-03-01&#39;,this)">1</div><div class="cd" onclick="markDate(&#39;2026-03-02&#39;,this)">2</div><div class="cd" onclick="markDate(&#39;2026-03-03&#39;,this)">3</div><div class="cd" onclick="markDate(&#39;2026-03-04&#39;,this)">4</div><div class="cd" onclick="markDate(&#39;2026-03-05&#39;,this)">5</div><div class="cd" onclick="markDate(&#39;2026-03-06&#39;,this)">6</div><div class="cd we" onclick="markDate(&#39;2026-03-07&#39;,this)">7</div><div class="cd we" onclick="markDate(&#39;2026-03-08&#39;,this)">8</div><div class="cd" onclick="markDate(&#39;2026-03-09&#39;,this)">9</div><div class="cd" onclick="markDate(&#39;2026-03-10&#39;,this)">10</div><div class="cd" onclick="markDate(&#39;2026-03-11&#39;,this)">11</div><div class="cd" onclick="markDate(&#39;2026-03-12&#39;,this)">12</div><div class="cd" onclick="markDate(&#39;2026-03-13&#39;,this)">13</div><div class="cd we" onclick="markDate(&#39;2026-03-14&#39;,this)">14</div><div class="cd we" onclick="markDate(&#39;2026-03-15&#39;,this)">15</div><div class="cd" onclick="markDate(&#39;2026-03-16&#39;,this)">16</div><div class="cd" onclick="markDate(&#39;2026-03-17&#39;,this)">17</div><div class="cd" onclick="markDate(&#39;2026-03-18&#39;,this)">18</div><div class="cd" onclick="markDate(&#39;2026-03-19&#39;,this)">19</div><div class="cd" onclick="markDate(&#39;2026-03-20&#39;,this)">20</div><div class="cd we" onclick="markDate(&#39;2026-03-21&#39;,this)">21</div><div class="cd we" onclick="markDate(&#39;2026-03-22&#39;,this)">22</div><div class="cd" onclick="markDate(&#39;2026-03-23&#39;,this)">23</div><div class="cd" onclick="markDate(&#39;2026-03-24&#39;,this)">24</div><div class="cd" onclick="markDate(&#39;2026-03-25&#39;,this)">25</div><div class="cd" onclick="markDate(&#39;2026-03-26&#39;,this)">26</div><div class="cd" onclick="markDate(&#39;2026-03-27&#39;,this)">27</div><div class="cd we" onclick="markDate(&#39;2026-03-28&#39;,this)">28</div><div class="cd we" onclick="markDate(&#39;2026-03-29&#39;,this)">29</div><div class="cd" onclick="markDate(&#39;2026-03-30&#39;,this)">30</div><div class="cd" onclick="markDate(&#39;2026-03-31&#39;,this)">31</div></div></div><div class="mc"><div class="mn">Дөрөвдүгээр сар</div><div class="wds"><div class="wd">Да</div><div class="wd">Мя</div><div class="wd">Лх</div><div class="wd">Пү</div><div class="wd">Ба</div><div class="wd">Бя</div><div class="wd">Ня</div></div><div class="cdays"><div class="cd emp"></div><div class="cd emp"></div><div class="cd" onclick="markDate(&#39;2026-04-01&#39;,this)">1</div><div class="cd" onclick="markDate(&#39;2026-04-02&#39;,this)">2</div><div class="cd" onclick="markDate(&#39;2026-04-03&#39;,this)">3</div><div class="cd we" onclick="markDate(&#39;2026-04-04&#39;,this)">4</div><div class="cd we" onclick="markDate(&#39;2026-04-05&#39;,this)">5</div><div class="cd" onclick="markDate(&#39;2026-04-06&#39;,this)">6</div><div class="cd" onclick="markDate(&#39;2026-04-07&#39;,this)">7</div><div class="cd" onclick="markDate(&#39;2026-04-08&#39;,this)">8</div><div class="cd" onclick="markDate(&#39;2026-04-09&#39;,this)">9</div><div class="cd" onclick="markDate(&#39;2026-04-10&#39;,this)">10</div><div class="cd we" onclick="markDate(&#39;2026-04-11&#39;,this)">11</div><div class="cd we" onclick="markDate(&#39;2026-04-12&#39;,this)">12</div><div class="cd" onclick="markDate(&#39;2026-04-13&#39;,this)">13</div><div class="cd" onclick="markDate(&#39;2026-04-14&#39;,this)">14</div><div class="cd" onclick="markDate(&#39;2026-04-15&#39;,this)">15</div><div class="cd" onclick="markDate(&#39;2026-04-16&#39;,this)">16</div><div class="cd" onclick="markDate(&#39;2026-04-17&#39;,this)">17</div><div class="cd we" onclick="markDate(&#39;2026-04-18&#39;,this)">18</div><div class="cd we" onclick="markDate(&#39;2026-04-19&#39;,this)">19</div><div class="cd" onclick="markDate(&#39;2026-04-20&#39;,this)">20</div><div class="cd" onclick="markDate(&#39;2026-04-21&#39;,this)">21</div><div class="cd" onclick="markDate(&#39;2026-04-22&#39;,this)">22</div><div class="cd" onclick="markDate(&#39;2026-04-23&#39;,this)">23</div><div class="cd" onclick="markDate(&#39;2026-04-24&#39;,this)">24</div><div class="cd we" onclick="markDate(&#39;2026-04-25&#39;,this)">25</div><div class="cd we" onclick="markDate(&#39;2026-04-26&#39;,this)">26</div><div class="cd" onclick="markDate(&#39;2026-04-27&#39;,this)">27</div><div class="cd" onclick="markDate(&#39;2026-04-28&#39;,this)">28</div><div class="cd" onclick="markDate(&#39;2026-04-29&#39;,this)">29</div><div class="cd" onclick="markDate(&#39;2026-04-30&#39;,this)">30</div></div></div><div class="mc"><div class="mn">Тавдугаар сар</div><div class="wds"><div class="wd">Да</div><div class="wd">Мя</div><div class="wd">Лх</div><div class="wd">Пү</div><div class="wd">Ба</div><div class="wd">Бя</div><div class="wd">Ня</div></div><div class="cdays"><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd" onclick="markDate(&#39;2026-05-01&#39;,this)">1</div><div class="cd we" onclick="markDate(&#39;2026-05-02&#39;,this)">2</div><div class="cd we" onclick="markDate(&#39;2026-05-03&#39;,this)">3</div><div class="cd" onclick="markDate(&#39;2026-05-04&#39;,this)">4</div><div class="cd" onclick="markDate(&#39;2026-05-05&#39;,this)">5</div><div class="cd" onclick="markDate(&#39;2026-05-06&#39;,this)">6</div><div class="cd today" onclick="markDate(&#39;2026-05-07&#39;,this)">7</div><div class="cd" onclick="markDate(&#39;2026-05-08&#39;,this)">8</div><div class="cd we" onclick="markDate(&#39;2026-05-09&#39;,this)">9</div><div class="cd we" onclick="markDate(&#39;2026-05-10&#39;,this)">10</div><div class="cd" onclick="markDate(&#39;2026-05-11&#39;,this)">11</div><div class="cd" onclick="markDate(&#39;2026-05-12&#39;,this)">12</div><div class="cd" onclick="markDate(&#39;2026-05-13&#39;,this)">13</div><div class="cd" onclick="markDate(&#39;2026-05-14&#39;,this)">14</div><div class="cd" onclick="markDate(&#39;2026-05-15&#39;,this)">15</div><div class="cd we" onclick="markDate(&#39;2026-05-16&#39;,this)">16</div><div class="cd we" onclick="markDate(&#39;2026-05-17&#39;,this)">17</div><div class="cd" onclick="markDate(&#39;2026-05-18&#39;,this)">18</div><div class="cd" onclick="markDate(&#39;2026-05-19&#39;,this)">19</div><div class="cd" onclick="markDate(&#39;2026-05-20&#39;,this)">20</div><div class="cd" onclick="markDate(&#39;2026-05-21&#39;,this)">21</div><div class="cd" onclick="markDate(&#39;2026-05-22&#39;,this)">22</div><div class="cd we" onclick="markDate(&#39;2026-05-23&#39;,this)">23</div><div class="cd we" onclick="markDate(&#39;2026-05-24&#39;,this)">24</div><div class="cd" onclick="markDate(&#39;2026-05-25&#39;,this)">25</div><div class="cd" onclick="markDate(&#39;2026-05-26&#39;,this)">26</div><div class="cd" onclick="markDate(&#39;2026-05-27&#39;,this)">27</div><div class="cd" onclick="markDate(&#39;2026-05-28&#39;,this)">28</div><div class="cd" onclick="markDate(&#39;2026-05-29&#39;,this)">29</div><div class="cd we" onclick="markDate(&#39;2026-05-30&#39;,this)">30</div><div class="cd we" onclick="markDate(&#39;2026-05-31&#39;,this)">31</div></div></div><div class="mc"><div class="mn">Зургадугаар сар</div><div class="wds"><div class="wd">Да</div><div class="wd">Мя</div><div class="wd">Лх</div><div class="wd">Пү</div><div class="wd">Ба</div><div class="wd">Бя</div><div class="wd">Ня</div></div><div class="cdays"><div class="cd" onclick="markDate(&#39;2026-06-01&#39;,this)">1</div><div class="cd" onclick="markDate(&#39;2026-06-02&#39;,this)">2</div><div class="cd" onclick="markDate(&#39;2026-06-03&#39;,this)">3</div><div class="cd" onclick="markDate(&#39;2026-06-04&#39;,this)">4</div><div class="cd" onclick="markDate(&#39;2026-06-05&#39;,this)">5</div><div class="cd we" onclick="markDate(&#39;2026-06-06&#39;,this)">6</div><div class="cd we" onclick="markDate(&#39;2026-06-07&#39;,this)">7</div><div class="cd" onclick="markDate(&#39;2026-06-08&#39;,this)">8</div><div class="cd" onclick="markDate(&#39;2026-06-09&#39;,this)">9</div><div class="cd" onclick="markDate(&#39;2026-06-10&#39;,this)">10</div><div class="cd" onclick="markDate(&#39;2026-06-11&#39;,this)">11</div><div class="cd" onclick="markDate(&#39;2026-06-12&#39;,this)">12</div><div class="cd we" onclick="markDate(&#39;2026-06-13&#39;,this)">13</div><div class="cd we" onclick="markDate(&#39;2026-06-14&#39;,this)">14</div><div class="cd" onclick="markDate(&#39;2026-06-15&#39;,this)">15</div><div class="cd" onclick="markDate(&#39;2026-06-16&#39;,this)">16</div><div class="cd" onclick="markDate(&#39;2026-06-17&#39;,this)">17</div><div class="cd" onclick="markDate(&#39;2026-06-18&#39;,this)">18</div><div class="cd" onclick="markDate(&#39;2026-06-19&#39;,this)">19</div><div class="cd we" onclick="markDate(&#39;2026-06-20&#39;,this)">20</div><div class="cd we" onclick="markDate(&#39;2026-06-21&#39;,this)">21</div><div class="cd" onclick="markDate(&#39;2026-06-22&#39;,this)">22</div><div class="cd" onclick="markDate(&#39;2026-06-23&#39;,this)">23</div><div class="cd" onclick="markDate(&#39;2026-06-24&#39;,this)">24</div><div class="cd" onclick="markDate(&#39;2026-06-25&#39;,this)">25</div><div class="cd" onclick="markDate(&#39;2026-06-26&#39;,this)">26</div><div class="cd we" onclick="markDate(&#39;2026-06-27&#39;,this)">27</div><div class="cd we" onclick="markDate(&#39;2026-06-28&#39;,this)">28</div><div class="cd" onclick="markDate(&#39;2026-06-29&#39;,this)">29</div><div class="cd" onclick="markDate(&#39;2026-06-30&#39;,this)">30</div></div></div><div class="mc"><div class="mn">Долдугаар сар</div><div class="wds"><div class="wd">Да</div><div class="wd">Мя</div><div class="wd">Лх</div><div class="wd">Пү</div><div class="wd">Ба</div><div class="wd">Бя</div><div class="wd">Ня</div></div><div class="cdays"><div class="cd emp"></div><div class="cd emp"></div><div class="cd" onclick="markDate(&#39;2026-07-01&#39;,this)">1</div><div class="cd" onclick="markDate(&#39;2026-07-02&#39;,this)">2</div><div class="cd" onclick="markDate(&#39;2026-07-03&#39;,this)">3</div><div class="cd we" onclick="markDate(&#39;2026-07-04&#39;,this)">4</div><div class="cd we" onclick="markDate(&#39;2026-07-05&#39;,this)">5</div><div class="cd" onclick="markDate(&#39;2026-07-06&#39;,this)">6</div><div class="cd" onclick="markDate(&#39;2026-07-07&#39;,this)">7</div><div class="cd" onclick="markDate(&#39;2026-07-08&#39;,this)">8</div><div class="cd" onclick="markDate(&#39;2026-07-09&#39;,this)">9</div><div class="cd" onclick="markDate(&#39;2026-07-10&#39;,this)">10</div><div class="cd we" onclick="markDate(&#39;2026-07-11&#39;,this)">11</div><div class="cd we" onclick="markDate(&#39;2026-07-12&#39;,this)">12</div><div class="cd" onclick="markDate(&#39;2026-07-13&#39;,this)">13</div><div class="cd" onclick="markDate(&#39;2026-07-14&#39;,this)">14</div><div class="cd" onclick="markDate(&#39;2026-07-15&#39;,this)">15</div><div class="cd" onclick="markDate(&#39;2026-07-16&#39;,this)">16</div><div class="cd" onclick="markDate(&#39;2026-07-17&#39;,this)">17</div><div class="cd we" onclick="markDate(&#39;2026-07-18&#39;,this)">18</div><div class="cd we" onclick="markDate(&#39;2026-07-19&#39;,this)">19</div><div class="cd" onclick="markDate(&#39;2026-07-20&#39;,this)">20</div><div class="cd" onclick="markDate(&#39;2026-07-21&#39;,this)">21</div><div class="cd" onclick="markDate(&#39;2026-07-22&#39;,this)">22</div><div class="cd" onclick="markDate(&#39;2026-07-23&#39;,this)">23</div><div class="cd" onclick="markDate(&#39;2026-07-24&#39;,this)">24</div><div class="cd we" onclick="markDate(&#39;2026-07-25&#39;,this)">25</div><div class="cd we" onclick="markDate(&#39;2026-07-26&#39;,this)">26</div><div class="cd" onclick="markDate(&#39;2026-07-27&#39;,this)">27</div><div class="cd" onclick="markDate(&#39;2026-07-28&#39;,this)">28</div><div class="cd" onclick="markDate(&#39;2026-07-29&#39;,this)">29</div><div class="cd" onclick="markDate(&#39;2026-07-30&#39;,this)">30</div><div class="cd" onclick="markDate(&#39;2026-07-31&#39;,this)">31</div></div></div><div class="mc"><div class="mn">Наймдугаар сар</div><div class="wds"><div class="wd">Да</div><div class="wd">Мя</div><div class="wd">Лх</div><div class="wd">Пү</div><div class="wd">Ба</div><div class="wd">Бя</div><div class="wd">Ня</div></div><div class="cdays"><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd we" onclick="markDate(&#39;2026-08-01&#39;,this)">1</div><div class="cd we" onclick="markDate(&#39;2026-08-02&#39;,this)">2</div><div class="cd" onclick="markDate(&#39;2026-08-03&#39;,this)">3</div><div class="cd" onclick="markDate(&#39;2026-08-04&#39;,this)">4</div><div class="cd" onclick="markDate(&#39;2026-08-05&#39;,this)">5</div><div class="cd" onclick="markDate(&#39;2026-08-06&#39;,this)">6</div><div class="cd" onclick="markDate(&#39;2026-08-07&#39;,this)">7</div><div class="cd we" onclick="markDate(&#39;2026-08-08&#39;,this)">8</div><div class="cd we" onclick="markDate(&#39;2026-08-09&#39;,this)">9</div><div class="cd" onclick="markDate(&#39;2026-08-10&#39;,this)">10</div><div class="cd" onclick="markDate(&#39;2026-08-11&#39;,this)">11</div><div class="cd" onclick="markDate(&#39;2026-08-12&#39;,this)">12</div><div class="cd" onclick="markDate(&#39;2026-08-13&#39;,this)">13</div><div class="cd" onclick="markDate(&#39;2026-08-14&#39;,this)">14</div><div class="cd we" onclick="markDate(&#39;2026-08-15&#39;,this)">15</div><div class="cd we" onclick="markDate(&#39;2026-08-16&#39;,this)">16</div><div class="cd" onclick="markDate(&#39;2026-08-17&#39;,this)">17</div><div class="cd" onclick="markDate(&#39;2026-08-18&#39;,this)">18</div><div class="cd" onclick="markDate(&#39;2026-08-19&#39;,this)">19</div><div class="cd" onclick="markDate(&#39;2026-08-20&#39;,this)">20</div><div class="cd" onclick="markDate(&#39;2026-08-21&#39;,this)">21</div><div class="cd we" onclick="markDate(&#39;2026-08-22&#39;,this)">22</div><div class="cd we" onclick="markDate(&#39;2026-08-23&#39;,this)">23</div><div class="cd" onclick="markDate(&#39;2026-08-24&#39;,this)">24</div><div class="cd" onclick="markDate(&#39;2026-08-25&#39;,this)">25</div><div class="cd" onclick="markDate(&#39;2026-08-26&#39;,this)">26</div><div class="cd" onclick="markDate(&#39;2026-08-27&#39;,this)">27</div><div class="cd" onclick="markDate(&#39;2026-08-28&#39;,this)">28</div><div class="cd we" onclick="markDate(&#39;2026-08-29&#39;,this)">29</div><div class="cd we" onclick="markDate(&#39;2026-08-30&#39;,this)">30</div><div class="cd" onclick="markDate(&#39;2026-08-31&#39;,this)">31</div></div></div><div class="mc"><div class="mn">Есдүгээр сар</div><div class="wds"><div class="wd">Да</div><div class="wd">Мя</div><div class="wd">Лх</div><div class="wd">Пү</div><div class="wd">Ба</div><div class="wd">Бя</div><div class="wd">Ня</div></div><div class="cdays"><div class="cd emp"></div><div class="cd" onclick="markDate(&#39;2026-09-01&#39;,this)">1</div><div class="cd" onclick="markDate(&#39;2026-09-02&#39;,this)">2</div><div class="cd" onclick="markDate(&#39;2026-09-03&#39;,this)">3</div><div class="cd" onclick="markDate(&#39;2026-09-04&#39;,this)">4</div><div class="cd we" onclick="markDate(&#39;2026-09-05&#39;,this)">5</div><div class="cd we" onclick="markDate(&#39;2026-09-06&#39;,this)">6</div><div class="cd" onclick="markDate(&#39;2026-09-07&#39;,this)">7</div><div class="cd" onclick="markDate(&#39;2026-09-08&#39;,this)">8</div><div class="cd" onclick="markDate(&#39;2026-09-09&#39;,this)">9</div><div class="cd" onclick="markDate(&#39;2026-09-10&#39;,this)">10</div><div class="cd" onclick="markDate(&#39;2026-09-11&#39;,this)">11</div><div class="cd we" onclick="markDate(&#39;2026-09-12&#39;,this)">12</div><div class="cd we" onclick="markDate(&#39;2026-09-13&#39;,this)">13</div><div class="cd" onclick="markDate(&#39;2026-09-14&#39;,this)">14</div><div class="cd" onclick="markDate(&#39;2026-09-15&#39;,this)">15</div><div class="cd" onclick="markDate(&#39;2026-09-16&#39;,this)">16</div><div class="cd" onclick="markDate(&#39;2026-09-17&#39;,this)">17</div><div class="cd" onclick="markDate(&#39;2026-09-18&#39;,this)">18</div><div class="cd we" onclick="markDate(&#39;2026-09-19&#39;,this)">19</div><div class="cd we" onclick="markDate(&#39;2026-09-20&#39;,this)">20</div><div class="cd" onclick="markDate(&#39;2026-09-21&#39;,this)">21</div><div class="cd" onclick="markDate(&#39;2026-09-22&#39;,this)">22</div><div class="cd" onclick="markDate(&#39;2026-09-23&#39;,this)">23</div><div class="cd" onclick="markDate(&#39;2026-09-24&#39;,this)">24</div><div class="cd" onclick="markDate(&#39;2026-09-25&#39;,this)">25</div><div class="cd we" onclick="markDate(&#39;2026-09-26&#39;,this)">26</div><div class="cd we" onclick="markDate(&#39;2026-09-27&#39;,this)">27</div><div class="cd" onclick="markDate(&#39;2026-09-28&#39;,this)">28</div><div class="cd" onclick="markDate(&#39;2026-09-29&#39;,this)">29</div><div class="cd" onclick="markDate(&#39;2026-09-30&#39;,this)">30</div></div></div><div class="mc"><div class="mn">Аравдугаар сар</div><div class="wds"><div class="wd">Да</div><div class="wd">Мя</div><div class="wd">Лх</div><div class="wd">Пү</div><div class="wd">Ба</div><div class="wd">Бя</div><div class="wd">Ня</div></div><div class="cdays"><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd" onclick="markDate(&#39;2026-10-01&#39;,this)">1</div><div class="cd" onclick="markDate(&#39;2026-10-02&#39;,this)">2</div><div class="cd we" onclick="markDate(&#39;2026-10-03&#39;,this)">3</div><div class="cd we" onclick="markDate(&#39;2026-10-04&#39;,this)">4</div><div class="cd" onclick="markDate(&#39;2026-10-05&#39;,this)">5</div><div class="cd" onclick="markDate(&#39;2026-10-06&#39;,this)">6</div><div class="cd" onclick="markDate(&#39;2026-10-07&#39;,this)">7</div><div class="cd" onclick="markDate(&#39;2026-10-08&#39;,this)">8</div><div class="cd" onclick="markDate(&#39;2026-10-09&#39;,this)">9</div><div class="cd we" onclick="markDate(&#39;2026-10-10&#39;,this)">10</div><div class="cd we" onclick="markDate(&#39;2026-10-11&#39;,this)">11</div><div class="cd" onclick="markDate(&#39;2026-10-12&#39;,this)">12</div><div class="cd" onclick="markDate(&#39;2026-10-13&#39;,this)">13</div><div class="cd" onclick="markDate(&#39;2026-10-14&#39;,this)">14</div><div class="cd" onclick="markDate(&#39;2026-10-15&#39;,this)">15</div><div class="cd" onclick="markDate(&#39;2026-10-16&#39;,this)">16</div><div class="cd we" onclick="markDate(&#39;2026-10-17&#39;,this)">17</div><div class="cd we" onclick="markDate(&#39;2026-10-18&#39;,this)">18</div><div class="cd" onclick="markDate(&#39;2026-10-19&#39;,this)">19</div><div class="cd" onclick="markDate(&#39;2026-10-20&#39;,this)">20</div><div class="cd" onclick="markDate(&#39;2026-10-21&#39;,this)">21</div><div class="cd" onclick="markDate(&#39;2026-10-22&#39;,this)">22</div><div class="cd" onclick="markDate(&#39;2026-10-23&#39;,this)">23</div><div class="cd we" onclick="markDate(&#39;2026-10-24&#39;,this)">24</div><div class="cd we" onclick="markDate(&#39;2026-10-25&#39;,this)">25</div><div class="cd" onclick="markDate(&#39;2026-10-26&#39;,this)">26</div><div class="cd" onclick="markDate(&#39;2026-10-27&#39;,this)">27</div><div class="cd" onclick="markDate(&#39;2026-10-28&#39;,this)">28</div><div class="cd" onclick="markDate(&#39;2026-10-29&#39;,this)">29</div><div class="cd" onclick="markDate(&#39;2026-10-30&#39;,this)">30</div><div class="cd we" onclick="markDate(&#39;2026-10-31&#39;,this)">31</div></div></div><div class="mc"><div class="mn">Арван нэгдүгээр сар</div><div class="wds"><div class="wd">Да</div><div class="wd">Мя</div><div class="wd">Лх</div><div class="wd">Пү</div><div class="wd">Ба</div><div class="wd">Бя</div><div class="wd">Ня</div></div><div class="cdays"><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd emp"></div><div class="cd we" onclick="markDate(&#39;2026-11-01&#39;,this)">1</div><div class="cd" onclick="markDate(&#39;2026-11-02&#39;,this)">2</div><div class="cd" onclick="markDate(&#39;2026-11-03&#39;,this)">3</div><div class="cd" onclick="markDate(&#39;2026-11-04&#39;,this)">4</div><div class="cd" onclick="markDate(&#39;2026-11-05&#39;,this)">5</div><div class="cd" onclick="markDate(&#39;2026-11-06&#39;,this)">6</div><div class="cd we" onclick="markDate(&#39;2026-11-07&#39;,this)">7</div><div class="cd we" onclick="markDate(&#39;2026-11-08&#39;,this)">8</div><div class="cd" onclick="markDate(&#39;2026-11-09&#39;,this)">9</div><div class="cd" onclick="markDate(&#39;2026-11-10&#39;,this)">10</div><div class="cd" onclick="markDate(&#39;2026-11-11&#39;,this)">11</div><div class="cd" onclick="markDate(&#39;2026-11-12&#39;,this)">12</div><div class="cd" onclick="markDate(&#39;2026-11-13&#39;,this)">13</div><div class="cd we" onclick="markDate(&#39;2026-11-14&#39;,this)">14</div><div class="cd we" onclick="markDate(&#39;2026-11-15&#39;,this)">15</div><div class="cd" onclick="markDate(&#39;2026-11-16&#39;,this)">16</div><div class="cd" onclick="markDate(&#39;2026-11-17&#39;,this)">17</div><div class="cd" onclick="markDate(&#39;2026-11-18&#39;,this)">18</div><div class="cd" onclick="markDate(&#39;2026-11-19&#39;,this)">19</div><div class="cd" onclick="markDate(&#39;2026-11-20&#39;,this)">20</div><div class="cd we" onclick="markDate(&#39;2026-11-21&#39;,this)">21</div><div class="cd we" onclick="markDate(&#39;2026-11-22&#39;,this)">22</div><div class="cd" onclick="markDate(&#39;2026-11-23&#39;,this)">23</div><div class="cd" onclick="markDate(&#39;2026-11-24&#39;,this)">24</div><div class="cd" onclick="markDate(&#39;2026-11-25&#39;,this)">25</div><div class="cd" onclick="markDate(&#39;2026-11-26&#39;,this)">26</div><div class="cd" onclick="markDate(&#39;2026-11-27&#39;,this)">27</div><div class="cd we" onclick="markDate(&#39;2026-11-28&#39;,this)">28</div><div class="cd we" onclick="markDate(&#39;2026-11-29&#39;,this)">29</div><div class="cd" onclick="markDate(&#39;2026-11-30&#39;,this)">30</div></div></div><div class="mc"><div class="mn">Арван хоёрдугаар сар</div><div class="wds"><div class="wd">Да</div><div class="wd">Мя</div><div class="wd">Лх</div><div class="wd">Пү</div><div class="wd">Ба</div><div class="wd">Бя</div><div class="wd">Ня</div></div><div class="cdays"><div class="cd emp"></div><div class="cd" onclick="markDate(&#39;2026-12-01&#39;,this)">1</div><div class="cd" onclick="markDate(&#39;2026-12-02&#39;,this)">2</div><div class="cd" onclick="markDate(&#39;2026-12-03&#39;,this)">3</div><div class="cd" onclick="markDate(&#39;2026-12-04&#39;,this)">4</div><div class="cd we" onclick="markDate(&#39;2026-12-05&#39;,this)">5</div><div class="cd we" onclick="markDate(&#39;2026-12-06&#39;,this)">6</div><div class="cd" onclick="markDate(&#39;2026-12-07&#39;,this)">7</div><div class="cd" onclick="markDate(&#39;2026-12-08&#39;,this)">8</div><div class="cd" onclick="markDate(&#39;2026-12-09&#39;,this)">9</div><div class="cd" onclick="markDate(&#39;2026-12-10&#39;,this)">10</div><div class="cd" onclick="markDate(&#39;2026-12-11&#39;,this)">11</div><div class="cd we" onclick="markDate(&#39;2026-12-12&#39;,this)">12</div><div class="cd we" onclick="markDate(&#39;2026-12-13&#39;,this)">13</div><div class="cd" onclick="markDate(&#39;2026-12-14&#39;,this)">14</div><div class="cd" onclick="markDate(&#39;2026-12-15&#39;,this)">15</div><div class="cd" onclick="markDate(&#39;2026-12-16&#39;,this)">16</div><div class="cd" onclick="markDate(&#39;2026-12-17&#39;,this)">17</div><div class="cd" onclick="markDate(&#39;2026-12-18&#39;,this)">18</div><div class="cd we" onclick="markDate(&#39;2026-12-19&#39;,this)">19</div><div class="cd we" onclick="markDate(&#39;2026-12-20&#39;,this)">20</div><div class="cd" onclick="markDate(&#39;2026-12-21&#39;,this)">21</div><div class="cd" onclick="markDate(&#39;2026-12-22&#39;,this)">22</div><div class="cd" onclick="markDate(&#39;2026-12-23&#39;,this)">23</div><div class="cd" onclick="markDate(&#39;2026-12-24&#39;,this)">24</div><div class="cd" onclick="markDate(&#39;2026-12-25&#39;,this)">25</div><div class="cd we" onclick="markDate(&#39;2026-12-26&#39;,this)">26</div><div class="cd we" onclick="markDate(&#39;2026-12-27&#39;,this)">27</div><div class="cd" onclick="markDate(&#39;2026-12-28&#39;,this)">28</div><div class="cd" onclick="markDate(&#39;2026-12-29&#39;,this)">29</div><div class="cd" onclick="markDate(&#39;2026-12-30&#39;,this)">30</div><div class="cd" onclick="markDate(&#39;2026-12-31&#39;,this)">31</div></div></div></div>
+</div>
+
+<!-- ══════════ CHECKLIST ══════════ -->
+<div id="checklist" class="sec">
+  <div class="sec-title">Бэлтгэлийн Жагсаалт</div>
+  <p class="sec-sub">Үе шат бүрийг дарж тэмдэглэн явцаа хяна</p>
+  <div class="band"></div>
+  <div class="prog-wrap"><div class="prog-bar" id="progBar" style="width:0%"></div></div>
+  <div class="prog-txt" id="progTxt">0 / 35 даалгавар дуусгасан · 0%</div>
+  <div class="tl" id="checklistEl"><div class="tl-item"><div class="tl-dot"></div><div class="tl-phase">12 сарын өмнө<span class="ph-badge">12 САРЫН ӨМНӨ</span></div><div class="ci " onclick="toggleCheck(&#39;12 сарын өмнө0&#39;,this)"><div class="cb"></div><div class="ct">Хуримын огноог ламаас зөвшөөрүүлэн тохируулах</div></div><div class="ci " onclick="toggleCheck(&#39;12 сарын өмнө1&#39;,this)"><div class="cb"></div><div class="ct">Хосоороо ерөнхий төсвөө тооцоолох</div></div><div class="ci " onclick="toggleCheck(&#39;12 сарын өмнө2&#39;,this)"><div class="cb"></div><div class="ct">Хуримын газар хайж эхлэх</div></div><div class="ci " onclick="toggleCheck(&#39;12 сарын өмнө3&#39;,this)"><div class="cb"></div><div class="ct">Урьдчилсан зочдын жагсаалт гаргах</div></div><div class="ci " onclick="toggleCheck(&#39;12 сарын өмнө4&#39;,this)"><div class="cb"></div><div class="ct">Хуримын зохион байгуулагч хайх</div></div></div><div class="tl-item"><div class="tl-dot"></div><div class="tl-phase">9 сарын өмнө<span class="ph-badge">9 САРЫН ӨМНӨ</span></div><div class="ci " onclick="toggleCheck(&#39;9 сарын өмнө0&#39;,this)"><div class="cb"></div><div class="ct">Хуримын газрыг баталгаажуулж захиалах</div></div><div class="ci " onclick="toggleCheck(&#39;9 сарын өмнө1&#39;,this)"><div class="cb"></div><div class="ct">Гэрэл зурагчин, бичлэгч захиалах</div></div><div class="ci " onclick="toggleCheck(&#39;9 сарын өмнө2&#39;,this)"><div class="cb"></div><div class="ct">Хуримын хувцас хайж эхлэх</div></div><div class="ci " onclick="toggleCheck(&#39;9 сарын өмнө3&#39;,this)"><div class="cb"></div><div class="ct">Хоол хийх баг, тогооч сонгох</div></div><div class="ci " onclick="toggleCheck(&#39;9 сарын өмнө4&#39;,this)"><div class="cb"></div><div class="ct">Хадаг барих ёслолын огноо тохируулах</div></div></div><div class="tl-item"><div class="tl-dot"></div><div class="tl-phase">6 сарын өмнө<span class="ph-badge">6 САРЫН ӨМНӨ</span></div><div class="ci " onclick="toggleCheck(&#39;6 сарын өмнө0&#39;,this)"><div class="cb"></div><div class="ct">Урилгын загвар хийлгэх</div></div><div class="ci " onclick="toggleCheck(&#39;6 сарын өмнө1&#39;,this)"><div class="cb"></div><div class="ct">Зочдын жагсаалтыг эцэслэх</div></div><div class="ci " onclick="toggleCheck(&#39;6 сарын өмнө2&#39;,this)"><div class="cb"></div><div class="ct">Хөгжмийн бүлэг, DJ захиалах</div></div><div class="ci " onclick="toggleCheck(&#39;6 сарын өмнө3&#39;,this)"><div class="cb"></div><div class="ct">Хуримын чимэглэлийн сэдэв сонгох</div></div><div class="ci " onclick="toggleCheck(&#39;6 сарын өмнө4&#39;,this)"><div class="cb"></div><div class="ct">Иргэний бүртгэлийн баримт бичиг бэлдэх</div></div></div><div class="tl-item"><div class="tl-dot"></div><div class="tl-phase">3 сарын өмнө<span class="ph-badge">3 САРЫН ӨМНӨ</span></div><div class="ci " onclick="toggleCheck(&#39;3 сарын өмнө0&#39;,this)"><div class="cb"></div><div class="ct">Урилга илгээж эхлэх</div></div><div class="ci " onclick="toggleCheck(&#39;3 сарын өмнө1&#39;,this)"><div class="cb"></div><div class="ct">Хуримын бялуу захиалах</div></div><div class="ci " onclick="toggleCheck(&#39;3 сарын өмнө2&#39;,this)"><div class="cb"></div><div class="ct">Гоо сайхны мэргэжилтэн захиалах</div></div><div class="ci " onclick="toggleCheck(&#39;3 сарын өмнө3&#39;,this)"><div class="cb"></div><div class="ct">Инэг авах ёслол бэлдэх</div></div><div class="ci " onclick="toggleCheck(&#39;3 сарын өмнө4&#39;,this)"><div class="cb"></div><div class="ct">Зочдын суудлын байршил төлөвлөх</div></div></div><div class="tl-item"><div class="tl-dot"></div><div class="tl-phase">1 сарын өмнө<span class="ph-badge">1 САРЫН ӨМНӨ</span></div><div class="ci " onclick="toggleCheck(&#39;1 сарын өмнө0&#39;,this)"><div class="cb"></div><div class="ct">Зочдын тоог баталгаажуулах</div></div><div class="ci " onclick="toggleCheck(&#39;1 сарын өмнө1&#39;,this)"><div class="cb"></div><div class="ct">Эцсийн төсвийн тооцоо гаргах</div></div><div class="ci " onclick="toggleCheck(&#39;1 сарын өмнө2&#39;,this)"><div class="cb"></div><div class="ct">Хуримын хөтөлбөр бичих</div></div><div class="ci " onclick="toggleCheck(&#39;1 сарын өмнө3&#39;,this)"><div class="cb"></div><div class="ct">Зочид буудал захиалах</div></div><div class="ci " onclick="toggleCheck(&#39;1 сарын өмнө4&#39;,this)"><div class="cb"></div><div class="ct">Бүх захиалгыг дахин шалгах</div></div></div><div class="tl-item"><div class="tl-dot"></div><div class="tl-phase">1 долоо хоногийн өмнө<span class="ph-badge">7 ХОНОГИЙН ӨМНӨ</span></div><div class="ci " onclick="toggleCheck(&#39;1 долоо хоногийн өмнө0&#39;,this)"><div class="cb"></div><div class="ct">Бүх нийлүүлэгчидтэй эцэслэн холбогдох</div></div><div class="ci " onclick="toggleCheck(&#39;1 долоо хоногийн өмнө1&#39;,this)"><div class="cb"></div><div class="ct">Хувцасны эцсийн туршилт хийх</div></div><div class="ci " onclick="toggleCheck(&#39;1 долоо хоногийн өмнө2&#39;,this)"><div class="cb"></div><div class="ct">Хуримын газрыг шалгаж үзэх</div></div><div class="ci " onclick="toggleCheck(&#39;1 долоо хоногийн өмнө3&#39;,this)"><div class="cb"></div><div class="ct">Гэрэл зурагчинтай хуваарь баталгаажуулах</div></div><div class="ci " onclick="toggleCheck(&#39;1 долоо хоногийн өмнө4&#39;,this)"><div class="cb"></div><div class="ct">Сайн унтаж, тайван амрах</div></div></div><div class="tl-item"><div class="tl-dot"></div><div class="tl-phase">Хуримын өдөр<span class="ph-badge">ХУРИМЫН ӨДӨР</span></div><div class="ci " onclick="toggleCheck(&#39;Хуримын өдөр0&#39;,this)"><div class="cb"></div><div class="ct">Өглөө эрт бэлтгэл эхлэх</div></div><div class="ci " onclick="toggleCheck(&#39;Хуримын өдөр1&#39;,this)"><div class="cb"></div><div class="ct">Гоо сайхны бэлтгэл хийх</div></div><div class="ci " onclick="toggleCheck(&#39;Хуримын өдөр2&#39;,this)"><div class="cb"></div><div class="ct">Цэцгийн чимэглэл хүлээн авах</div></div><div class="ci " onclick="toggleCheck(&#39;Хуримын өдөр3&#39;,this)"><div class="cb"></div><div class="ct">Баглаатай гэрэл зурагчинтай уулзах</div></div><div class="ci " onclick="toggleCheck(&#39;Хуримын өдөр4&#39;,this)"><div class="cb"></div><div class="ct">Хуримаа бүрэн эрхтэй тэмдэглэн баясах! 🎉</div></div></div></div>
+</div>
+
+<!-- ══════════ BUDGET ══════════ -->
+<div id="budget" class="sec">
+  <div class="sec-title">Зардлын Тооцоо</div>
+  <p class="sec-sub">Ангилал бүрт төсөвлөсөн дүнгээ оруулна уу</p>
+  <div class="band"></div>
+  <div class="bud-top">
+    <div class="bud-label-group">
+      <span class="label">Нийт төсөв (₮)</span>
+      <input class="big-input" id="totalBudget" type="number" placeholder="0" oninput="updateBudget()">
+      <span class="bud-hint">Хуримын нийт төсвийг оруулна уу</span>
+    </div>
+  </div>
+  <div class="bud-cats" id="budgetCats"><div class="bcat"><div class="bcat-name">🏛  Хуримын газар, тайз</div><div class="bbar"><div class="bfill" id="bf0" style="width:0%;background:#C49010"></div></div><input class="bamount" type="number" placeholder="₮0" value="" oninput="setCat(&#39;🏛  Хуримын газар, тайз&#39;,0,this.value)"></div><div class="bcat"><div class="bcat-name">🍽  Хоол, ундаа</div><div class="bbar"><div class="bfill" id="bf1" style="width:0%;background:#C8486A"></div></div><input class="bamount" type="number" placeholder="₮0" value="" oninput="setCat(&#39;🍽  Хоол, ундаа&#39;,1,this.value)"></div><div class="bcat"><div class="bcat-name">📸  Гэрэл зураг, бичлэг</div><div class="bbar"><div class="bfill" id="bf2" style="width:0%;background:#3E8058"></div></div><input class="bamount" type="number" placeholder="₮0" value="" oninput="setCat(&#39;📸  Гэрэл зураг, бичлэг&#39;,2,this.value)"></div><div class="bcat"><div class="bcat-name">👗  Гоёлол, хувцас</div><div class="bbar"><div class="bfill" id="bf3" style="width:0%;background:#7848C0"></div></div><input class="bamount" type="number" placeholder="₮0" value="" oninput="setCat(&#39;👗  Гоёлол, хувцас&#39;,3,this.value)"></div><div class="bcat"><div class="bcat-name">🌸  Тавилга, чимэглэл</div><div class="bbar"><div class="bfill" id="bf4" style="width:0%;background:#C84828"></div></div><input class="bamount" type="number" placeholder="₮0" value="" oninput="setCat(&#39;🌸  Тавилга, чимэглэл&#39;,4,this.value)"></div><div class="bcat"><div class="bcat-name">🎵  Хөгжмийн бүлэг</div><div class="bbar"><div class="bfill" id="bf5" style="width:0%;background:#2878C0"></div></div><input class="bamount" type="number" placeholder="₮0" value="" oninput="setCat(&#39;🎵  Хөгжмийн бүлэг&#39;,5,this.value)"></div><div class="bcat"><div class="bcat-name">💌  Урилга, хэвлэмэл</div><div class="bbar"><div class="bfill" id="bf6" style="width:0%;background:#C86010"></div></div><input class="bamount" type="number" placeholder="₮0" value="" oninput="setCat(&#39;💌  Урилга, хэвлэмэл&#39;,6,this.value)"></div><div class="bcat"><div class="bcat-name">💄  Гоо сайхан, үс засалт</div><div class="bbar"><div class="bfill" id="bf7" style="width:0%;background:#C84880"></div></div><input class="bamount" type="number" placeholder="₮0" value="" oninput="setCat(&#39;💄  Гоо сайхан, үс засалт&#39;,7,this.value)"></div><div class="bcat"><div class="bcat-name">🚗  Тээвэр, авто машин</div><div class="bbar"><div class="bfill" id="bf8" style="width:0%;background:#287850"></div></div><input class="bamount" type="number" placeholder="₮0" value="" oninput="setCat(&#39;🚗  Тээвэр, авто машин&#39;,8,this.value)"></div><div class="bcat"><div class="bcat-name">📦  Бусад зардал</div><div class="bbar"><div class="bfill" id="bf9" style="width:0%;background:#808080"></div></div><input class="bamount" type="number" placeholder="₮0" value="" oninput="setCat(&#39;📦  Бусад зардал&#39;,9,this.value)"></div></div>
+  <div class="bud-sum">
+    <div class="bs"><div class="bs-n" id="bs-total">₮0</div><div class="bs-l">Нийт төсөв</div></div>
+    <div class="bs" id="bs-used-card"><div class="bs-n" id="bs-used">₮0</div><div class="bs-l">Ашигласан</div></div>
+    <div class="bs" id="bs-left-card"><div class="bs-n" id="bs-left">₮0</div><div class="bs-l">Үлдсэн</div></div>
+  </div>
+</div>
+
+<!-- ══════════ GUESTS ══════════ -->
+<div id="guests" class="sec">
+  <div class="sec-title">Зочдын Жагсаалт</div>
+  <p class="sec-sub">Зочдоо нэмж, урилгын явцыг хянаарай</p>
+  <div class="band"></div>
+  <div class="card mb24" style="margin-bottom:24px">
+    <div class="label" style="margin-bottom:16px">Шинэ зочин нэмэх</div>
+    <div class="gf">
+      <input class="ifield" id="gName" type="text" placeholder="Нэр, овог">
+      <input class="ifield" id="gPhone" type="text" placeholder="Утасны дугаар">
+      <select class="isel" id="gStatus">
+        <option value="pending">Хүлээгдэж байна</option>
+        <option value="coming">Ирнэ ✓</option>
+        <option value="declined">Ирэхгүй ✗</option>
+      </select>
+      <button class="btn btn-p" onclick="addGuest()">+ Нэмэх</button>
+    </div>
+  </div>
+  <div class="gstats" id="gstats">
+    <span class="gstat"><span class="gdot" style="background:var(--mid)"></span>Нийт: <strong>0</strong></span>
+    <span class="gstat"><span class="gdot" style="background:var(--sage)"></span>Ирнэ: <strong>0</strong></span>
+    <span class="gstat"><span class="gdot" style="background:var(--gold)"></span>Хүлээгдэж байна: <strong>0</strong></span>
+    <span class="gstat"><span class="gdot" style="background:var(--rose)"></span>Ирэхгүй: <strong>0</strong></span></div>
+  <div class="gfilters">
+    <button class="flt on" onclick="filterGuests(&#39;all&#39;,this)">Бүгд</button>
+    <button class="flt" onclick="filterGuests(&#39;coming&#39;,this)">Ирнэ</button>
+    <button class="flt" onclick="filterGuests(&#39;pending&#39;,this)">Хүлээгдэж байна</button>
+    <button class="flt" onclick="filterGuests(&#39;declined&#39;,this)">Ирэхгүй</button>
+  </div>
+  <table class="gtable">
+    <thead><tr><th>#</th><th>Нэр</th><th>Утас</th><th>Төлөв</th><th></th></tr></thead>
+    <tbody id="guestBody"></tbody>
+  </table>
+  <div id="guestEmpty" class="empty-state" style="display: block;">
+    <span class="empty-icon">👥</span>Зочдын жагсаалт хоосон байна
+  </div>
+</div>
+
+<!-- ══════════ TRADITIONS ══════════ -->
+<div id="traditions" class="sec">
+  <div class="sec-title">Хуримын Уламжлал</div>
+  <p class="sec-sub">Монгол болон Барууны уламжлалт ёс заншлуудыг судлаарай</p>
+  <div class="band"></div>
+  <div class="trad-tabs">
+    <button class="trad-tab on" onclick="showTrad(&#39;mn&#39;,this)">🌸 Монгол уламжлал</button>
+    <button class="trad-tab" onclick="showTrad(&#39;west&#39;,this)">🤍 Европ · АНУ</button>
+  </div>
+  <div id="trad-mn" class="tgrid"><div class="tcard"><div class="tcard-bg">🌟</div>
+    <span class="tico">🌟</span>
+    <div class="ttitle">Дэлгэр өдөр тодруулах</div><div class="tsub">Ламтай зөвлөлдөх</div>
+    <div class="ttext">Монголчуд хуримын огноог санамсаргүй сонгодоггүй. Ламаас зурхайн дагуу тааламжтай өдрийг тодруулуулдаг. Он, сар, өдрийн хослол нь хосын аз жаргалд нөлөөлдөг гэж үздэг уламжлалт итгэл.</div></div><div class="tcard"><div class="tcard-bg">🔵</div>
+    <span class="tico">🔵</span>
+    <div class="ttitle">Хадаг барих</div><div class="tsub">Хоёр гэрийн нэгдэл</div>
+    <div class="ttext">Хүргэний гэрийн ахмадууд охины гэрт очиж хөх хадаг барьж, гэрлэлтийг зарладаг. Хадаг нь цэвэр санаа, хүндэтгэлийн бэлгэдэл. Хоёр гэр бүлийн нэгдлийг батлах чухал ёслол.</div></div><div class="tcard"><div class="tcard-bg">🎁</div>
+    <span class="tico">🎁</span>
+    <div class="ttitle">Инэг авах</div><div class="tsub">Бэлэг барих ёслол</div>
+    <div class="ttext">Хүргэний тал охины гэрт очиж бэлэг барьдаг. Уламжлалт бэлэгт идэш тавиа, айраг, хадаг орно. Хоёр талын ахмадууд уулзаж хуримын нарийн ширийнийг тохирдог.</div></div><div class="tcard"><div class="tcard-bg">🥛</div>
+    <span class="tico">🥛</span>
+    <div class="ttitle">Цагаан идээ барих</div><div class="tsub">Дэлгэр элбэгийн бэлгэдэл</div>
+    <div class="ttext">Хуримын ёслолд айраг, тараг, ааруул, бяслаг зэрэг цагаан идээ заавал тавина. Цагаан идээ нь аз жаргал, дэлгэр элбэг, цэвэр санааны бэлгэдэл. Зочдод дамжуулан ерөөл дэлгэрүүлдэг.</div></div><div class="tcard"><div class="tcard-bg">🏹</div>
+    <span class="tico">🏹</span>
+    <div class="ttitle">Нум харваах ёс</div><div class="tsub">Эрийн зориг, чадвар</div>
+    <div class="ttext">Зарим нутагт хүргэн хуримаасаа өмнө нум харвадаг. Монгол эрийн гурван наадмын нэг болох нум харваалт хуримт ёсонд онцгой байр суурь эзэлдэг. Хүргэний чадвар, эрийн зориг харуулах ёс.</div></div><div class="tcard"><div class="tcard-bg">🙏</div>
+    <span class="tico">🙏</span>
+    <div class="ttitle">Ерөөлийн үг</div><div class="tsub">Ахмадуудын адислал</div>
+    <div class="ttext">Овоо насны хүмүүс гал, уул, тэнгэрт залбирч, шинэ гэр бүлд аз жаргал, удаан наслах, дэлгэр элбэгийг ерөөдөг. Монголын уран зохиолын нэг хэлбэр болох ерөөл — гүн гүнзгий утга санааг агуулдаг.</div></div><div class="tcard"><div class="tcard-bg">🔥</div>
+    <span class="tico">🔥</span>
+    <div class="ttitle">Гал мэхлэх ёс</div><div class="tsub">Шинэ гэрийн галт ёслол</div>
+    <div class="ttext">Шинэ бэрийг гэрт оруулахдаа гал тойрч, гурвантаа мөргүүлдэг. Монголчуудын хувьд гал бол гэрийн сахиус, эхийн бэлгэдэл. Энэ ёслолоор бэр шинэ гэрийн галыг хүлээн авч, гэр бүлд нийлдэг.</div></div><div class="tcard"><div class="tcard-bg">🎵</div>
+    <span class="tico">🎵</span>
+    <div class="ttitle">Хуримын дуу</div><div class="tsub">Уламжлалт хөгжим, бүжиг</div>
+    <div class="ttext">Монгол хурим дуугүй болдоггүй. Уртын дуу, ёохор бүжиг, морин хуурын аялгуу хуримын орчинг тусгай болгодог. 'Үүрийн цагаан одон' зэрэг уламжлалт дуунууд хуримт ёсны салшгүй хэсэг.</div></div><div class="tcard"><div class="tcard-bg">🎪</div>
+    <span class="tico">🎪</span>
+    <div class="ttitle">Хуримын наадам</div><div class="tsub">Тоглоом, баяр баясгалан</div>
+    <div class="ttext">Хуримд шагай наадам, бөх барилдаан, дуу бүжиг зохиодог. Зочид бие биетэйгээ тоглодог. Хурим зугаатай, хуруу хүрэм дурсамжтай болоход тусалдаг уламжлалт ёс.</div></div><div class="tcard"><div class="tcard-bg">🏡</div>
+    <span class="tico">🏡</span>
+    <div class="ttitle">Шинэ гэр бүлийн орон байр</div><div class="tsub">Шинэ амьдралын эхлэл</div>
+    <div class="ttext">Хуримаас өмнө хосын шинэ орон байрыг бэлдэж тохижуулна. Гэр бараа, ор дэр, гал тогооны хэрэгслийг хоёр талын гэр бүл хамтран бэлдэх нь уламжлалт зуршил.</div></div></div>
+  <div id="trad-west" class="tgrid" style="display:none">
+    <div class="tcard" style="--accent:#4870B8">
+      <div class="tcard-bg" style="color:#4870B8">🤍</div>
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:#4870B8;border-radius:3px 3px 0 0"></div>
+      <span class="tico">🤍</span>
+      <div class="ttitle">Хуучин, шинэ, зээлсэн, хөх</div>
+      <div class="tsub" style="color:#4870B8">Британий дөрвөн бэлгэдэл</div>
+      <div class="ttext">Бэр хуримдаа дөрвөн зүйл агуулдаг: хуучин зүйл (өнгөрсөн амьдрал), шинэ зүйл (ирээдүй), зээлсэн зүйл (аз жаргалыг зээлдэх), хөх зүйл (үнэнч шударга байдал). 'Something old, new, borrowed, blue' — Британийн хамгийн алдартай уламжлал.</div>
+    </div>
+    <div class="tcard" style="--accent:#A060C0">
+      <div class="tcard-bg" style="color:#A060C0">🚶‍♀️</div>
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:#A060C0;border-radius:3px 3px 0 0"></div>
+      <span class="tico">🚶‍♀️</span>
+      <div class="ttitle">Аавтайгаа алхах</div>
+      <div class="tsub" style="color:#A060C0">Нэгжих ёслол</div>
+      <div class="ttext">Баруун соёлд аав нь бэрийг хуримын танхимаар дагуулан алхдаг. 'Гэр бүлдээ бэрийг шилжүүлж өгөх' утгатай уламжлалт бэлгэдэл. Өнөө үед эх, дүүс, найз нар ч дагалдах болсон.</div>
+    </div>
+    <div class="tcard" style="--accent:#C07840">
+      <div class="tcard-bg" style="color:#C07840">💍</div>
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:#C07840;border-radius:3px 3px 0 0"></div>
+      <span class="tico">💍</span>
+      <div class="ttitle">Гэрлэлтийн бөгж солилцох</div>
+      <div class="tsub" style="color:#C07840">Амлалтын бэлгэдэл</div>
+      <div class="ttext">Хос хоёр гэрлэлтийн бөгж солилцдог. Зүүн гарын дөрөвдүгээр хуруу — 'хайрын судас' зүрхтэй шууд холбогдсон гэдэг Ромын эртний итгэлд суурилдаг уламжлал.</div>
+    </div>
+    <div class="tcard" style="--accent:#C84878">
+      <div class="tcard-bg" style="color:#C84878">💐</div>
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:#C84878;border-radius:3px 3px 0 0"></div>
+      <span class="tico">💐</span>
+      <div class="ttitle">Цэцгийн баглаа хаях</div>
+      <div class="tsub" style="color:#C84878">Bouquet toss</div>
+      <div class="ttext">Хурим дуусмагц бэр нуруугаа харуулан цэцгийн баглааг зочдод хаядаг. Барьж авсан ганц бүсгүй дараагийн гэрлэнэ гэж итгэдэг. АНУ болон Европт өргөн тархсан хөгжилтэй уламжлал.</div>
+    </div>
+    <div class="tcard" style="--accent:#C8A030">
+      <div class="tcard-bg" style="color:#C8A030">🎂</div>
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:#C8A030;border-radius:3px 3px 0 0"></div>
+      <span class="tico">🎂</span>
+      <div class="ttitle">Хуримын торт хамтдаа огтлох</div>
+      <div class="tsub" style="color:#C8A030">First slice together</div>
+      <div class="ttext">Хос хамтдаа хуримын тортыг огтолж, нэг нэгний амнаас хооллодог. Тортны давхарга бүр — баяр жаргал, баялаг, нэгдлийн бэлгэдэл. Уламжлалт хуримын тортонд цагаан жинжүүр голдуу хэрэглэдэг.</div>
+    </div>
+    <div class="tcard" style="--accent:#3E8868">
+      <div class="tcard-bg" style="color:#3E8868">💃</div>
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:#3E8868;border-radius:3px 3px 0 0"></div>
+      <span class="tico">💃</span>
+      <div class="ttitle">Анхны бүжиг</div>
+      <div class="tsub" style="color:#3E8868">First dance</div>
+      <div class="ttext">Хурим болсны дараах анхны бүжиг нь зочдын өмнө хос хоёрыг онцолдог эгшин. Сонгосон дуу нь хосын түүхтэй холбоотой байдаг. Гэрэл зурагчдын хамгийн хүсдэг мөч.</div>
+    </div>
+    <div class="tcard" style="--accent:#C8A868">
+      <div class="tcard-bg" style="color:#C8A868">🥂</div>
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:#C8A868;border-radius:3px 3px 0 0"></div>
+      <span class="tico">🥂</span>
+      <div class="ttitle">Шампань ундаалах</div>
+      <div class="tsub" style="color:#C8A868">Toast &amp; champagne</div>
+      <div class="ttext">Ойрын хүн хосын нэрийн өмнөөс ерөөлийн үг хэлж, бүгд шампань ундаалдаг. 'Toast' уламжлал 17-р зуунаас гаралтай. Хамгийн сайн тост — урт биш, зүрхнээс гарсан байдаг.</div>
+    </div>
+    <div class="tcard" style="--accent:#5878C8">
+      <div class="tcard-bg" style="color:#5878C8">🎊</div>
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:#5878C8;border-radius:3px 3px 0 0"></div>
+      <span class="tico">🎊</span>
+      <div class="ttitle">Конфетти болон цэцгийн дэлбээ</div>
+      <div class="tsub" style="color:#5878C8">Confetti throw</div>
+      <div class="ttext">Хос танхимаас гарахад зочид конфетти эсвэл цэцгийн дэлбээ шидэдэг. Цагаан будаа шидэх нь үр хүүхэд, элбэг дэлгэрийн бэлгэдэл. Өнөө үед цаасан конфетти, тугалга зулзаганы дэлбээ өргөн хэрэглэгдэнэ.</div>
+    </div>
+    <div class="tcard" style="--accent:#4890A8">
+      <div class="tcard-bg" style="color:#4890A8">👀</div>
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:#4890A8;border-radius:3px 3px 0 0"></div>
+      <span class="tico">👀</span>
+      <div class="ttitle">Хурим эхлэхийн өмнө уулзахгүй байх</div>
+      <div class="tsub" style="color:#4890A8">'No first look' уламжлал</div>
+      <div class="ttext">Уламжлалаар хүргэн хурим болохоос өмнө бэрийг хуримын хувцастай харахгүй байдаг. Хурим дээр анх харахад нь сэтгэл хөдлөлтэй мөч болж, гэрэл зурагт бодитой дүрслэгддэг.</div>
+    </div>
+    <div class="tcard" style="--accent:#9850B8">
+      <div class="tcard-bg" style="color:#9850B8">🎉</div>
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:#9850B8;border-radius:3px 3px 0 0"></div>
+      <span class="tico">🎉</span>
+      <div class="ttitle">Баалгавар баяр</div>
+      <div class="tsub" style="color:#9850B8">Bachelor &amp; Bachelorette party</div>
+      <div class="ttext">Хурим болохоос өмнөх долоо хоногт хүргэн болон бэр тус тусдаа ойрын найз нарынхаа хамт 'сүүлийн чөлөөт шөнө'-гөо тэмдэглэдэг. Баруун соёлд өргөн тархсан; одоо Монголд ч дэлгэрч байна.</div>
+    </div></div>
+</div>
+
+<!-- ══════════ QUOTES ══════════ -->
+<div id="quotes" class="sec">
+  <div class="sec-title">Өдөр Бүрийн Ерөөл</div>
+  <p class="sec-sub">31 өдрийн урам зоригийн үг — өнөөдрийнх онцлон харагдана</p>
+  <div class="band"></div>
+  <div class="qhero">
+    <div class="qday-lbl" id="qDayLbl">7-р өдрийн ерөөл</div>
+    <div class="qtext" id="qMain">Нэг нэгнээ ойлгох нь хамгийн гүн хайрын хэлбэр.</div>
+    <div class="qnav">
+      <button class="qbtn" onclick="prevQ()">‹</button>
+      <button class="qbtn" onclick="nextQ()">›</button>
+    </div>
+  </div>
+  <div class="qgrid" id="qGrid">
+    <div class="qcard" onclick="showQuote(0)">
+      <div class="qdn">1-р өдөр</div>
+      <div class="qprev">Жинхэнэ хайр бол нэг нөгөөгөө өөрчлөхийг биш, хамт өсөн хөгжихийг хүсэх явдал.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(1)">
+      <div class="qdn">2-р өдөр</div>
+      <div class="qprev">Гэр бүл бол хайрын уулзвар биш — хайрыг хамтдаа бүтээх аялал.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(2)">
+      <div class="qdn">3-р өдөр</div>
+      <div class="qprev">Аз жаргал хайж яваад биш, хайрлаж яваад олддог.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(3)">
+      <div class="qdn">4-р өдөр</div>
+      <div class="qprev">Хамтдаа зогсоход салхи ч биднийг дийлдэггүй.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(4)">
+      <div class="qdn">5-р өдөр</div>
+      <div class="qprev">Хуримын цаана жинхэнэ амьдрал эхэлдэг — хамт мөрөөдөж, хамт бүтээдэг.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(5)">
+      <div class="qdn">6-р өдөр</div>
+      <div class="qprev">Сайн хамтрагч тусгай эрэлхийлэх шаардлагагүй, харин тусгай хайрлах ёстой хүн.</div>
+    </div>
+    <div class="qcard today" onclick="showQuote(6)">
+      <div class="qdn">7-р өдөр · ӨНӨӨДӨР</div>
+      <div class="qprev">Нэг нэгнээ ойлгох нь хамгийн гүн хайрын хэлбэр.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(7)">
+      <div class="qdn">8-р өдөр</div>
+      <div class="qprev">Амьдрал богино, хайр мөнхийн — аль ч өдрийг дуусгахдаа хайраа илэрхийл.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(8)">
+      <div class="qdn">9-р өдөр</div>
+      <div class="qprev">Хосоор хийсэн ажил хагасхан ачааг мэдрүүлдэг.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(9)">
+      <div class="qdn">10-р өдөр</div>
+      <div class="qprev">Уулзаж ирсэн хүн тохиолдлоор биш, амьдралын утгаар тохиолддог.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(10)">
+      <div class="qdn">11-р өдөр</div>
+      <div class="qprev">Хайрт хүнийхээ хажууд байхдаа дэлхийн бусад зүйл хоёрдугаарт орно.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(11)">
+      <div class="qdn">12-р өдөр</div>
+      <div class="qprev">Гэрлэлт бол ирээдүйн хамгийн сайхан мөрөөдлийг хамтдаа биелүүлэх тохиролцоо.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(12)">
+      <div class="qdn">13-р өдөр</div>
+      <div class="qprev">Нэг нэгнийхээ давуу талыг харж дадаарай, дутагдлыг хамтдаа засах хүчийг ол.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(13)">
+      <div class="qdn">14-р өдөр</div>
+      <div class="qprev">Хамтдаа инээхэд амьдрал хөнгөн, хамтдаа уйлахад зовлон хагасардаг.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(14)">
+      <div class="qdn">15-р өдөр</div>
+      <div class="qprev">Хайрын гэрэл нарнаас хамаагүй тод гэрэлтдэг.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(15)">
+      <div class="qdn">16-р өдөр</div>
+      <div class="qprev">Хурим бол нэг хуудас биш — шинэ дэвтрийн эхлэл.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(16)">
+      <div class="qdn">17-р өдөр</div>
+      <div class="qprev">Бие биедээ хэзээ ч ядрахгүй байгаарай — тийм хайрыг эрэлхийл.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(17)">
+      <div class="qdn">18-р өдөр</div>
+      <div class="qprev">Буруутгахаас өмнө ойлгохыг хичээ, ойлгохоос өмнө сонсохыг дадлага бол.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(18)">
+      <div class="qdn">19-р өдөр</div>
+      <div class="qprev">Гэр бүлийн аз жаргал жижиг агшинуудад нуугдаж байдаг.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(19)">
+      <div class="qdn">20-р өдөр</div>
+      <div class="qprev">Хамтдаа байгаагаараа аз жаргалтай байх — энэ бол хамгийн гүн утга.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(20)">
+      <div class="qdn">21-р өдөр</div>
+      <div class="qprev">Хайрын хамгийн чухал ажил хэзээ ч дуусаагүй байх.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(21)">
+      <div class="qdn">22-р өдөр</div>
+      <div class="qprev">Хамтрагчаа шийтгэх биш, ойлгохыг зорилго болго.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(22)">
+      <div class="qdn">23-р өдөр</div>
+      <div class="qprev">Хэцүү өдрүүдэд хайр нь гэрлийн үүрэг гүйцэтгэдэг.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(23)">
+      <div class="qdn">24-р өдөр</div>
+      <div class="qprev">Жижиг эелдэг зуршлууд гэр бүлийг бататгадаг.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(24)">
+      <div class="qdn">25-р өдөр</div>
+      <div class="qprev">'Хайрлаж байна' гэсэн үгс хийсэн үйлдлийн дотор амьддаг.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(25)">
+      <div class="qdn">26-р өдөр</div>
+      <div class="qprev">Амьдралын аялал хамтдаа бол хамгийн дурсамж баялаг.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(26)">
+      <div class="qdn">27-р өдөр</div>
+      <div class="qprev">Нэгнийгээ дэмждэг хос хамгийн хүчтэй.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(27)">
+      <div class="qdn">28-р өдөр</div>
+      <div class="qprev">Өдөр бүр нэгнийхээ сайн сайхныг хүс — энэ л жинхэнэ хайр.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(28)">
+      <div class="qdn">29-р өдөр</div>
+      <div class="qprev">Хамтдаа туулсан бэрхшээл хамгийн гүн ойлголцлыг авчирдаг.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(29)">
+      <div class="qdn">30-р өдөр</div>
+      <div class="qprev">Хайр бол хэзээ ч 'дуусав' гэж хэлдэггүй.</div>
+    </div>
+    <div class="qcard" onclick="showQuote(30)">
+      <div class="qdn">31-р өдөр</div>
+      <div class="qprev">Таны хуримын аялал хайр, эв найрамдал, аз жаргалаар дүүрэн байх болтугай! ✦</div>
+    </div></div>
+</div>
+
+<script>
+// ══════════ DATA ══════════
+const CHECKLIST = [
+  {phase:"12 сарын өмнө",badge:"12 САРЫН ӨМНӨ",items:[
+    "Хуримын огноог ламаас зөвшөөрүүлэн тохируулах",
+    "Хосоороо ерөнхий төсвөө тооцоолох",
+    "Хуримын газар хайж эхлэх",
+    "Урьдчилсан зочдын жагсаалт гаргах",
+    "Хуримын зохион байгуулагч хайх"
+  ]},
+  {phase:"9 сарын өмнө",badge:"9 САРЫН ӨМНӨ",items:[
+    "Хуримын газрыг баталгаажуулж захиалах",
+    "Гэрэл зурагчин, бичлэгч захиалах",
+    "Хуримын хувцас хайж эхлэх",
+    "Хоол хийх баг, тогооч сонгох",
+    "Хадаг барих ёслолын огноо тохируулах"
+  ]},
+  {phase:"6 сарын өмнө",badge:"6 САРЫН ӨМНӨ",items:[
+    "Урилгын загвар хийлгэх",
+    "Зочдын жагсаалтыг эцэслэх",
+    "Хөгжмийн бүлэг, DJ захиалах",
+    "Хуримын чимэглэлийн сэдэв сонгох",
+    "Иргэний бүртгэлийн баримт бичиг бэлдэх"
+  ]},
+  {phase:"3 сарын өмнө",badge:"3 САРЫН ӨМНӨ",items:[
+    "Урилга илгээж эхлэх",
+    "Хуримын бялуу захиалах",
+    "Гоо сайхны мэргэжилтэн захиалах",
+    "Инэг авах ёслол бэлдэх",
+    "Зочдын суудлын байршил төлөвлөх"
+  ]},
+  {phase:"1 сарын өмнө",badge:"1 САРЫН ӨМНӨ",items:[
+    "Зочдын тоог баталгаажуулах",
+    "Эцсийн төсвийн тооцоо гаргах",
+    "Хуримын хөтөлбөр бичих",
+    "Зочид буудал захиалах",
+    "Бүх захиалгыг дахин шалгах"
+  ]},
+  {phase:"1 долоо хоногийн өмнө",badge:"7 ХОНОГИЙН ӨМНӨ",items:[
+    "Бүх нийлүүлэгчидтэй эцэслэн холбогдох",
+    "Хувцасны эцсийн туршилт хийх",
+    "Хуримын газрыг шалгаж үзэх",
+    "Гэрэл зурагчинтай хуваарь баталгаажуулах",
+    "Сайн унтаж, тайван амрах"
+  ]},
+  {phase:"Хуримын өдөр",badge:"ХУРИМЫН ӨДӨР",items:[
+    "Өглөө эрт бэлтгэл эхлэх",
+    "Гоо сайхны бэлтгэл хийх",
+    "Цэцгийн чимэглэл хүлээн авах",
+    "Баглаатай гэрэл зурагчинтай уулзах",
+    "Хуримаа бүрэн эрхтэй тэмдэглэн баясах! 🎉"
+  ]}
+];
+
+const BUDGET_CATS = [
+  {n:"🏛  Хуримын газар, тайз",c:"#C49010"},
+  {n:"🍽  Хоол, ундаа",c:"#C8486A"},
+  {n:"📸  Гэрэл зураг, бичлэг",c:"#3E8058"},
+  {n:"👗  Гоёлол, хувцас",c:"#7848C0"},
+  {n:"🌸  Тавилга, чимэглэл",c:"#C84828"},
+  {n:"🎵  Хөгжмийн бүлэг",c:"#2878C0"},
+  {n:"💌  Урилга, хэвлэмэл",c:"#C86010"},
+  {n:"💄  Гоо сайхан, үс засалт",c:"#C84880"},
+  {n:"🚗  Тээвэр, авто машин",c:"#287850"},
+  {n:"📦  Бусад зардал",c:"#808080"}
+];
+
+const MN_TRADITIONS = [
+  {ico:"🌟",title:"Дэлгэр өдөр тодруулах",sub:"Ламтай зөвлөлдөх",txt:"Монголчуд хуримын огноог санамсаргүй сонгодоггүй. Ламаас зурхайн дагуу тааламжтай өдрийг тодруулуулдаг. Он, сар, өдрийн хослол нь хосын аз жаргалд нөлөөлдөг гэж үздэг уламжлалт итгэл."},
+  {ico:"🔵",title:"Хадаг барих",sub:"Хоёр гэрийн нэгдэл",txt:"Хүргэний гэрийн ахмадууд охины гэрт очиж хөх хадаг барьж, гэрлэлтийг зарладаг. Хадаг нь цэвэр санаа, хүндэтгэлийн бэлгэдэл. Хоёр гэр бүлийн нэгдлийг батлах чухал ёслол."},
+  {ico:"🎁",title:"Инэг авах",sub:"Бэлэг барих ёслол",txt:"Хүргэний тал охины гэрт очиж бэлэг барьдаг. Уламжлалт бэлэгт идэш тавиа, айраг, хадаг орно. Хоёр талын ахмадууд уулзаж хуримын нарийн ширийнийг тохирдог."},
+  {ico:"🥛",title:"Цагаан идээ барих",sub:"Дэлгэр элбэгийн бэлгэдэл",txt:"Хуримын ёслолд айраг, тараг, ааруул, бяслаг зэрэг цагаан идээ заавал тавина. Цагаан идээ нь аз жаргал, дэлгэр элбэг, цэвэр санааны бэлгэдэл. Зочдод дамжуулан ерөөл дэлгэрүүлдэг."},
+  {ico:"🏹",title:"Нум харваах ёс",sub:"Эрийн зориг, чадвар",txt:"Зарим нутагт хүргэн хуримаасаа өмнө нум харвадаг. Монгол эрийн гурван наадмын нэг болох нум харваалт хуримт ёсонд онцгой байр суурь эзэлдэг. Хүргэний чадвар, эрийн зориг харуулах ёс."},
+  {ico:"🙏",title:"Ерөөлийн үг",sub:"Ахмадуудын адислал",txt:"Овоо насны хүмүүс гал, уул, тэнгэрт залбирч, шинэ гэр бүлд аз жаргал, удаан наслах, дэлгэр элбэгийг ерөөдөг. Монголын уран зохиолын нэг хэлбэр болох ерөөл — гүн гүнзгий утга санааг агуулдаг."},
+  {ico:"🔥",title:"Гал мэхлэх ёс",sub:"Шинэ гэрийн галт ёслол",txt:"Шинэ бэрийг гэрт оруулахдаа гал тойрч, гурвантаа мөргүүлдэг. Монголчуудын хувьд гал бол гэрийн сахиус, эхийн бэлгэдэл. Энэ ёслолоор бэр шинэ гэрийн галыг хүлээн авч, гэр бүлд нийлдэг."},
+  {ico:"🎵",title:"Хуримын дуу",sub:"Уламжлалт хөгжим, бүжиг",txt:"Монгол хурим дуугүй болдоггүй. Уртын дуу, ёохор бүжиг, морин хуурын аялгуу хуримын орчинг тусгай болгодог. 'Үүрийн цагаан одон' зэрэг уламжлалт дуунууд хуримт ёсны салшгүй хэсэг."},
+  {ico:"🎪",title:"Хуримын наадам",sub:"Тоглоом, баяр баясгалан",txt:"Хуримд шагай наадам, бөх барилдаан, дуу бүжиг зохиодог. Зочид бие биетэйгээ тоглодог. Хурим зугаатай, хуруу хүрэм дурсамжтай болоход тусалдаг уламжлалт ёс."},
+  {ico:"🏡",title:"Шинэ гэр бүлийн орон байр",sub:"Шинэ амьдралын эхлэл",txt:"Хуримаас өмнө хосын шинэ орон байрыг бэлдэж тохижуулна. Гэр бараа, ор дэр, гал тогооны хэрэгслийг хоёр талын гэр бүл хамтран бэлдэх нь уламжлалт зуршил."}
+];
+
+const WEST_TRADITIONS = [
+  {ico:"🤍",title:"Хуучин, шинэ, зээлсэн, хөх",sub:"Британий дөрвөн бэлгэдэл",txt:"Бэр хуримдаа дөрвөн зүйл агуулдаг: хуучин зүйл (өнгөрсөн амьдрал), шинэ зүйл (ирээдүй), зээлсэн зүйл (аз жаргалыг зээлдэх), хөх зүйл (үнэнч шударга байдал). 'Something old, new, borrowed, blue' — Британийн хамгийн алдартай уламжлал.",c:"#4870B8"},
+  {ico:"🚶‍♀️",title:"Аавтайгаа алхах",sub:"Нэгжих ёслол",txt:"Баруун соёлд аав нь бэрийг хуримын танхимаар дагуулан алхдаг. 'Гэр бүлдээ бэрийг шилжүүлж өгөх' утгатай уламжлалт бэлгэдэл. Өнөө үед эх, дүүс, найз нар ч дагалдах болсон.",c:"#A060C0"},
+  {ico:"💍",title:"Гэрлэлтийн бөгж солилцох",sub:"Амлалтын бэлгэдэл",txt:"Хос хоёр гэрлэлтийн бөгж солилцдог. Зүүн гарын дөрөвдүгээр хуруу — 'хайрын судас' зүрхтэй шууд холбогдсон гэдэг Ромын эртний итгэлд суурилдаг уламжлал.",c:"#C07840"},
+  {ico:"💐",title:"Цэцгийн баглаа хаях",sub:"Bouquet toss",txt:"Хурим дуусмагц бэр нуруугаа харуулан цэцгийн баглааг зочдод хаядаг. Барьж авсан ганц бүсгүй дараагийн гэрлэнэ гэж итгэдэг. АНУ болон Европт өргөн тархсан хөгжилтэй уламжлал.",c:"#C84878"},
+  {ico:"🎂",title:"Хуримын торт хамтдаа огтлох",sub:"First slice together",txt:"Хос хамтдаа хуримын тортыг огтолж, нэг нэгний амнаас хооллодог. Тортны давхарга бүр — баяр жаргал, баялаг, нэгдлийн бэлгэдэл. Уламжлалт хуримын тортонд цагаан жинжүүр голдуу хэрэглэдэг.",c:"#C8A030"},
+  {ico:"💃",title:"Анхны бүжиг",sub:"First dance",txt:"Хурим болсны дараах анхны бүжиг нь зочдын өмнө хос хоёрыг онцолдог эгшин. Сонгосон дуу нь хосын түүхтэй холбоотой байдаг. Гэрэл зурагчдын хамгийн хүсдэг мөч.",c:"#3E8868"},
+  {ico:"🥂",title:"Шампань ундаалах",sub:"Toast & champagne",txt:"Ойрын хүн хосын нэрийн өмнөөс ерөөлийн үг хэлж, бүгд шампань ундаалдаг. 'Toast' уламжлал 17-р зуунаас гаралтай. Хамгийн сайн тост — урт биш, зүрхнээс гарсан байдаг.",c:"#C8A868"},
+  {ico:"🎊",title:"Конфетти болон цэцгийн дэлбээ",sub:"Confetti throw",txt:"Хос танхимаас гарахад зочид конфетти эсвэл цэцгийн дэлбээ шидэдэг. Цагаан будаа шидэх нь үр хүүхэд, элбэг дэлгэрийн бэлгэдэл. Өнөө үед цаасан конфетти, тугалга зулзаганы дэлбээ өргөн хэрэглэгдэнэ.",c:"#5878C8"},
+  {ico:"👀",title:"Хурим эхлэхийн өмнө уулзахгүй байх",sub:"'No first look' уламжлал",txt:"Уламжлалаар хүргэн хурим болохоос өмнө бэрийг хуримын хувцастай харахгүй байдаг. Хурим дээр анх харахад нь сэтгэл хөдлөлтэй мөч болж, гэрэл зурагт бодитой дүрслэгддэг.",c:"#4890A8"},
+  {ico:"🎉",title:"Баалгавар баяр",sub:"Bachelor & Bachelorette party",txt:"Хурим болохоос өмнөх долоо хоногт хүргэн болон бэр тус тусдаа ойрын найз нарынхаа хамт 'сүүлийн чөлөөт шөнө'-гөо тэмдэглэдэг. Баруун соёлд өргөн тархсан; одоо Монголд ч дэлгэрч байна.",c:"#9850B8"}
+];
+
+const QUOTES = [
+  "Жинхэнэ хайр бол нэг нөгөөгөө өөрчлөхийг биш, хамт өсөн хөгжихийг хүсэх явдал.",
+  "Гэр бүл бол хайрын уулзвар биш — хайрыг хамтдаа бүтээх аялал.",
+  "Аз жаргал хайж яваад биш, хайрлаж яваад олддог.",
+  "Хамтдаа зогсоход салхи ч биднийг дийлдэггүй.",
+  "Хуримын цаана жинхэнэ амьдрал эхэлдэг — хамт мөрөөдөж, хамт бүтээдэг.",
+  "Сайн хамтрагч тусгай эрэлхийлэх шаардлагагүй, харин тусгай хайрлах ёстой хүн.",
+  "Нэг нэгнээ ойлгох нь хамгийн гүн хайрын хэлбэр.",
+  "Амьдрал богино, хайр мөнхийн — аль ч өдрийг дуусгахдаа хайраа илэрхийл.",
+  "Хосоор хийсэн ажил хагасхан ачааг мэдрүүлдэг.",
+  "Уулзаж ирсэн хүн тохиолдлоор биш, амьдралын утгаар тохиолддог.",
+  "Хайрт хүнийхээ хажууд байхдаа дэлхийн бусад зүйл хоёрдугаарт орно.",
+  "Гэрлэлт бол ирээдүйн хамгийн сайхан мөрөөдлийг хамтдаа биелүүлэх тохиролцоо.",
+  "Нэг нэгнийхээ давуу талыг харж дадаарай, дутагдлыг хамтдаа засах хүчийг ол.",
+  "Хамтдаа инээхэд амьдрал хөнгөн, хамтдаа уйлахад зовлон хагасардаг.",
+  "Хайрын гэрэл нарнаас хамаагүй тод гэрэлтдэг.",
+  "Хурим бол нэг хуудас биш — шинэ дэвтрийн эхлэл.",
+  "Бие биедээ хэзээ ч ядрахгүй байгаарай — тийм хайрыг эрэлхийл.",
+  "Буруутгахаас өмнө ойлгохыг хичээ, ойлгохоос өмнө сонсохыг дадлага бол.",
+  "Гэр бүлийн аз жаргал жижиг агшинуудад нуугдаж байдаг.",
+  "Хамтдаа байгаагаараа аз жаргалтай байх — энэ бол хамгийн гүн утга.",
+  "Хайрын хамгийн чухал ажил хэзээ ч дуусаагүй байх.",
+  "Хамтрагчаа шийтгэх биш, ойлгохыг зорилго болго.",
+  "Хэцүү өдрүүдэд хайр нь гэрлийн үүрэг гүйцэтгэдэг.",
+  "Жижиг эелдэг зуршлууд гэр бүлийг бататгадаг.",
+  "'Хайрлаж байна' гэсэн үгс хийсэн үйлдлийн дотор амьддаг.",
+  "Амьдралын аялал хамтдаа бол хамгийн дурсамж баялаг.",
+  "Нэгнийгээ дэмждэг хос хамгийн хүчтэй.",
+  "Өдөр бүр нэгнийхээ сайн сайхныг хүс — энэ л жинхэнэ хайр.",
+  "Хамтдаа туулсан бэрхшээл хамгийн гүн ойлголцлыг авчирдаг.",
+  "Хайр бол хэзээ ч 'дуусав' гэж хэлдэггүй.",
+  "Таны хуримын аялал хайр, эв найрамдал, аз жаргалаар дүүрэн байх болтугай! ✦"
+];
+
+// ══ STATE ══
+let guests=JSON.parse(localStorage.getItem('wg')||'[]');
+let checks=JSON.parse(localStorage.getItem('wc')||'{}');
+let budgetVals=JSON.parse(localStorage.getItem('wb')||'{}');
+let markedDates=JSON.parse(localStorage.getItem('wmd')||'[]');
+let currentQ=(new Date().getDate()-1);
+let gFilter='all';
+let cTimer=null;
+let activeWorld=0;
+
+// ══ NAV ══
+function show(id,btn){
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('on'));
+  document.querySelectorAll('.nb').forEach(b=>b.classList.remove('on'));
+  document.getElementById(id).classList.add('on');
+  if(btn)btn.classList.add('on');
+}
+
+// ══ HOME ══
+function saveNames(){
+  localStorage.setItem('wn1',document.getElementById('name1').value);
+  localStorage.setItem('wn2',document.getElementById('name2').value);
+}
+function startCountdown(){
+  const v=document.getElementById('weddingDate').value;
+  if(!v)return;
+  localStorage.setItem('wd',v);
+  if(cTimer)clearInterval(cTimer);
+  tick();cTimer=setInterval(tick,1000);
+  function tick(){
+    const diff=new Date(v+'T00:00:00')-new Date();
+    if(diff<=0){['d','h','m','s'].forEach(u=>document.getElementById('cd-'+u).textContent='0');return;}
+    const d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),
+          m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);
+    document.getElementById('cd-d').textContent=String(d).padStart(2,'0');
+    document.getElementById('cd-h').textContent=String(h).padStart(2,'0');
+    document.getElementById('cd-m').textContent=String(m).padStart(2,'0');
+    document.getElementById('cd-s').textContent=String(s).padStart(2,'0');
+  }
+}
+function updateHomeStats(){
+  let t=0,d=0;
+  CHECKLIST.forEach(p=>p.items.forEach((_,i)=>{t++;if(checks[p.phase+i])d++;}));
+  document.getElementById('qs-check').textContent=t?Math.round(d/t*100)+'%':'0%';
+  document.getElementById('qs-guests').textContent=guests.filter(g=>g.status==='coming').length;
+  const tb=parseFloat(localStorage.getItem('wtb')||0);
+  const used=BUDGET_CATS.reduce((s,c)=>s+(parseFloat(budgetVals[c.n]||0)),0);
+  document.getElementById('qs-budget').textContent=tb?Math.round(used/tb*100)+'%':'0%';
+}
+
+// ══ CALENDAR ══
+function buildCalendar(){
+  const mns=['Нэгдүгээр сар','Хоёрдугаар сар','Гуравдугаар сар','Дөрөвдүгээр сар','Тавдугаар сар','Зургадугаар сар','Долдугаар сар','Наймдугаар сар','Есдүгээр сар','Аравдугаар сар','Арван нэгдүгээр сар','Арван хоёрдугаар сар'];
+  const dim=[31,28,31,30,31,30,31,31,30,31,30,31];
+  const st=[3,6,6,2,4,0,2,5,1,3,6,1];
+  const wd=['Да','Мя','Лх','Пү','Ба','Бя','Ня'];
+  const now=new Date(),tY=now.getFullYear(),tM=now.getMonth(),tD=now.getDate();
+  const g=document.getElementById('calGrid');g.innerHTML='';
+  mns.forEach((mn,mi)=>{
+    const mc=document.createElement('div');mc.className='mc';
+    let h=`<div class="mn">${mn}</div><div class="wds">${wd.map(w=>`<div class="wd">${w}</div>`).join('')}</div><div class="cdays">`;
+    for(let i=0;i<st[mi];i++)h+='<div class="cd emp"></div>';
+    for(let day=1;day<=dim[mi];day++){
+      const dow=(st[mi]+day-1)%7;
+      const isWe=dow>=5;
+      const isT=(tY===2026&&tM===mi&&tD===day);
+      const key=`2026-${String(mi+1).padStart(2,'0')}-${String(day).padStart(2,'0')}`;
+      const isMk=markedDates.includes(key);
+      h+=`<div class="cd${isWe?' we':''}${isT?' today':''}${isMk?' marked':''}" onclick="markDate('${key}',this)">${day}</div>`;
+    }
+    h+='</div>';mc.innerHTML=h;g.appendChild(mc);
+  });
+}
+function markDate(k,el){
+  const i=markedDates.indexOf(k);
+  if(i>-1){markedDates.splice(i,1);el.classList.remove('marked');}
+  else{markedDates.push(k);el.classList.add('marked');}
+  localStorage.setItem('wmd',JSON.stringify(markedDates));
+}
+
+// ══ CHECKLIST ══
+function buildChecklist(){
+  let h='';
+  CHECKLIST.forEach(p=>{
+    h+=`<div class="tl-item"><div class="tl-dot"></div><div class="tl-phase">${p.phase}<span class="ph-badge">${p.badge}</span></div>`;
+    p.items.forEach((item,i)=>{
+      const k=p.phase+i,done=checks[k]?'done':'';
+      h+=`<div class="ci ${done}" onclick="toggleCheck('${k}',this)"><div class="cb">${done?'✓':''}</div><div class="ct">${item}</div></div>`;
+    });
+    h+='</div>';
+  });
+  document.getElementById('checklistEl').innerHTML=h;updateProgress();
+}
+function toggleCheck(k,el){
+  checks[k]=!checks[k];
+  el.classList.toggle('done',checks[k]);
+  el.querySelector('.cb').textContent=checks[k]?'✓':'';
+  localStorage.setItem('wc',JSON.stringify(checks));
+  updateProgress();updateHomeStats();
+}
+function updateProgress(){
+  let t=0,d=0;
+  CHECKLIST.forEach(p=>p.items.forEach((_,i)=>{t++;if(checks[p.phase+i])d++;}));
+  const pct=t?Math.round(d/t*100):0;
+  document.getElementById('progBar').style.width=pct+'%';
+  document.getElementById('progTxt').textContent=`${d} / ${t} даалгавар дуусгасан · ${pct}%`;
+}
+
+// ══ BUDGET ══
+function buildBudgetCats(){
+  const el=document.getElementById('budgetCats');el.innerHTML='';
+  BUDGET_CATS.forEach((c,i)=>{
+    const v=budgetVals[c.n]||0;
+    const d=document.createElement('div');d.className='bcat';
+    d.innerHTML=`<div class="bcat-name">${c.n}</div><div class="bbar"><div class="bfill" id="bf${i}" style="width:0%;background:${c.c}"></div></div><input class="bamount" type="number" placeholder="₮0" value="${v||''}" oninput="setCat('${c.n}',${i},this.value)">`;
+    el.appendChild(d);
+  });updateBudget();
+}
+function setCat(n,i,v){budgetVals[n]=parseFloat(v)||0;localStorage.setItem('wb',JSON.stringify(budgetVals));updateBudget();}
+function updateBudget(){
+  const el=document.getElementById('totalBudget');
+  const tb=el?parseFloat(el.value||0)||parseFloat(localStorage.getItem('wtb')||0):parseFloat(localStorage.getItem('wtb')||0);
+  if(el)localStorage.setItem('wtb',tb);
+  const used=BUDGET_CATS.reduce((s,c)=>s+(parseFloat(budgetVals[c.n]||0)),0);
+  const left=tb-used;
+  BUDGET_CATS.forEach((c,i)=>{const bf=document.getElementById('bf'+i);if(bf)bf.style.width=tb?(Math.min(100,budgetVals[c.n]/tb*100))+'%':'0%';});
+  const fmt=n=>'₮'+(Math.round(Math.abs(n))).toLocaleString();
+  const st=document.getElementById('bs-total'),su=document.getElementById('bs-used'),sl=document.getElementById('bs-left');
+  if(st)st.textContent=fmt(tb);
+  if(su)su.textContent=fmt(used);
+  if(sl)sl.textContent=(left<0?'-':'')+fmt(left);
+  const uc=document.getElementById('bs-used-card'),lc=document.getElementById('bs-left-card');
+  if(uc){uc.classList.toggle('over',used>tb&&tb>0);uc.classList.toggle('ok',used<=tb&&tb>0);}
+  if(lc){lc.classList.toggle('ok',left>=0&&tb>0);lc.classList.toggle('over',left<0);}
+  updateHomeStats();
+}
+
+// ══ GUESTS ══
+function addGuest(){
+  const n=document.getElementById('gName').value.trim();
+  if(!n){alert('Нэрийг оруулна уу.');return;}
+  guests.push({id:Date.now(),name:n,phone:document.getElementById('gPhone').value.trim(),status:document.getElementById('gStatus').value});
+  localStorage.setItem('wg',JSON.stringify(guests));
+  document.getElementById('gName').value='';document.getElementById('gPhone').value='';
+  renderGuests();updateHomeStats();
+}
+function removeGuest(id){guests=guests.filter(g=>g.id!==id);localStorage.setItem('wg',JSON.stringify(guests));renderGuests();updateHomeStats();}
+function filterGuests(f,btn){gFilter=f;document.querySelectorAll('.flt').forEach(b=>b.classList.remove('on'));btn.classList.add('on');renderGuests();}
+function renderGuests(){
+  const tbody=document.getElementById('guestBody'),empty=document.getElementById('guestEmpty');
+  const list=gFilter==='all'?guests:guests.filter(g=>g.status===gFilter);
+  tbody.innerHTML='';empty.style.display=list.length?'none':'block';
+  list.forEach((g,i)=>{
+    const cls=g.status==='coming'?'sc':g.status==='declined'?'sd':'sp';
+    const lbl=g.status==='coming'?'Ирнэ ✓':g.status==='declined'?'Ирэхгүй ✗':'Хүлээгдэж байна';
+    const tr=document.createElement('tr');tr.className='gr';
+    tr.innerHTML=`<td style="color:var(--light);font-size:12px">${i+1}</td><td><strong>${g.name}</strong></td><td style="color:var(--mid)">${g.phone||'—'}</td><td><span class="sbadge ${cls}">${lbl}</span></td><td><button class="btn btn-sm" onclick="removeGuest(${g.id})">Устгах</button></td>`;
+    tbody.appendChild(tr);
+  });
+  const c=guests.filter(g=>g.status==='coming').length,p=guests.filter(g=>g.status==='pending').length,d=guests.filter(g=>g.status==='declined').length;
+  document.getElementById('gstats').innerHTML=`
+    <span class="gstat"><span class="gdot" style="background:var(--mid)"></span>Нийт: <strong>${guests.length}</strong></span>
+    <span class="gstat"><span class="gdot" style="background:var(--sage)"></span>Ирнэ: <strong>${c}</strong></span>
+    <span class="gstat"><span class="gdot" style="background:var(--gold)"></span>Хүлээгдэж байна: <strong>${p}</strong></span>
+    <span class="gstat"><span class="gdot" style="background:var(--rose)"></span>Ирэхгүй: <strong>${d}</strong></span>`;
+}
+
+// ══ TRADITIONS ══
+function buildTraditions(){
+  const tmpl=t=>`<div class="tcard"><div class="tcard-bg">${t.ico}</div>
+    <span class="tico">${t.ico}</span>
+    <div class="ttitle">${t.title}</div><div class="tsub">${t.sub}</div>
+    <div class="ttext">${t.txt}</div></div>`;
+  document.getElementById('trad-mn').innerHTML=MN_TRADITIONS.map(tmpl).join('');
+  document.getElementById('trad-west').innerHTML=WEST_TRADITIONS.map(t=>`
+    <div class="tcard" style="--accent:${t.c}">
+      <div class="tcard-bg" style="color:${t.c}">${t.ico}</div>
+      <div style="position:absolute;top:0;left:0;right:0;height:3px;background:${t.c};border-radius:3px 3px 0 0"></div>
+      <span class="tico">${t.ico}</span>
+      <div class="ttitle">${t.title}</div>
+      <div class="tsub" style="color:${t.c}">${t.sub}</div>
+      <div class="ttext">${t.txt}</div>
+    </div>`).join('');
+}
+function showTrad(type,btn){
+  document.querySelectorAll('.trad-tab').forEach(b=>b.classList.remove('on'));
+  btn.classList.add('on');
+  document.getElementById('trad-mn').style.display=type==='mn'?'grid':'none';
+  document.getElementById('trad-west').style.display=type==='west'?'grid':'none';
+}
+
+// ══ PHOTO UPLOAD ══
+const PHOTO_LABELS=['Хос зураг','Цэцгийн чимэглэл','Хуримын хувцас'];
+let currentPhotoIdx=0;
+
+function uploadPhoto(idx){
+  currentPhotoIdx=idx;
+  document.getElementById('photoFileInput').click();
+}
+
+function handlePhotoFile(){
+  const file=document.getElementById('photoFileInput').files[0];
+  if(!file)return;
+  const reader=new FileReader();
+  reader.onload=e=>{
+    const img=new Image();
+    img.onload=()=>{
+      const canvas=document.createElement('canvas');
+      const maxW=900,maxH=700;
+      let w=img.width,h=img.height;
+      if(w>maxW){h=Math.round(h*maxW/w);w=maxW;}
+      if(h>maxH){w=Math.round(w*maxH/h);h=maxH;}
+      canvas.width=w;canvas.height=h;
+      canvas.getContext('2d').drawImage(img,0,0,w,h);
+      const data=canvas.toDataURL('image/jpeg',.78);
+      try{localStorage.setItem('wphoto_'+currentPhotoIdx,data);}catch(e){console.warn('Storage full');}
+      showPhoto(currentPhotoIdx,data);
+    };
+    img.src=e.target.result;
+  };
+  reader.readAsDataURL(file);
+  document.getElementById('photoFileInput').value='';
+}
+
+function showPhoto(idx,src){
+  const el=document.getElementById('photo-'+idx);
+  el.style.backgroundImage=`url(${src})`;
+  el.style.backgroundSize='cover';
+  el.style.backgroundPosition='center';
+  document.getElementById('pico-'+idx).style.display='none';
+  document.getElementById('ptxt-'+idx).textContent='✎ Зураг солих';
+  document.getElementById('phint-'+idx).style.display='none';
+}
+
+function deletePhoto(e,idx){
+  e.stopPropagation();
+  localStorage.removeItem('wphoto_'+idx);
+  const el=document.getElementById('photo-'+idx);
+  el.style.backgroundImage='';
+  document.getElementById('pico-'+idx).style.display='';
+  document.getElementById('ptxt-'+idx).textContent=PHOTO_LABELS[idx];
+  document.getElementById('phint-'+idx).style.display='';
+}
+
+function loadPhotos(){
+  for(let i=0;i<3;i++){
+    const s=localStorage.getItem('wphoto_'+i);
+    if(s)showPhoto(i,s);
+  }
+}
+
+// ══ QUOTES ══
+function buildQuotes(){
+  const today=new Date().getDate()-1;
+  showQuote(currentQ);
+  document.getElementById('qGrid').innerHTML=QUOTES.map((q,i)=>`
+    <div class="qcard${i===today?' today':''}" onclick="showQuote(${i})">
+      <div class="qdn">${i+1}-р өдөр${i===today?' · ӨНӨӨДӨР':''}</div>
+      <div class="qprev">${q}</div>
+    </div>`).join('');
+}
+function showQuote(i){
+  currentQ=((i%31)+31)%31;
+  document.getElementById('qMain').textContent=QUOTES[currentQ];
+  document.getElementById('qDayLbl').textContent=`${currentQ+1}-р өдрийн ерөөл`;
+}
+function prevQ(){showQuote(currentQ-1);}
+function nextQ(){showQuote(currentQ+1);}
+
+// ══ INIT ══
+function init(){
+  const n1=localStorage.getItem('wn1'),n2=localStorage.getItem('wn2'),wd=localStorage.getItem('wd'),tb=localStorage.getItem('wtb');
+  if(n1)document.getElementById('name1').value=n1;
+  if(n2)document.getElementById('name2').value=n2;
+  if(wd){document.getElementById('weddingDate').value=wd;startCountdown();}
+  if(tb&&document.getElementById('totalBudget'))document.getElementById('totalBudget').value=tb;
+  buildCalendar();buildChecklist();buildBudgetCats();buildTraditions();buildQuotes();renderGuests();loadPhotos();updateHomeStats();
+}
+document.addEventListener('DOMContentLoaded',init);
+</script>
+
+
+</body></html>

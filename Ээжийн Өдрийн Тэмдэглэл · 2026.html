@@ -1,0 +1,1646 @@
+<!DOCTYPE html>
+<!-- saved from url=(0088)file:///C:/Users/User/Desktop/TuduKidsacademy/digitalmom-site/eejiin-temdeglel-2026.html -->
+<html lang="mn"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ээжийн Өдрийн Тэмдэглэл · 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link href="./Ээжийн Өдрийн Тэмдэглэл · 2026_files/css2" rel="stylesheet">
+<style>
+:root {
+  --cream: #FDF8F0;
+  --blush: #F4D5DA;
+  --rose: #D07A90;
+  --terra: #B05B4A;
+  --sage: #6A9A70;
+  --sage-light: #D8ECD9;
+  --gold: #A8862A;
+  --gold-light: #F2E4B0;
+  --brown: #3A2512;
+  --brown-mid: #6B4226;
+  --brown-light: #9A7058;
+  --warm-white: #FFFEF9;
+  --border: rgba(58,37,18,0.09);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body {
+  font-family:'Nunito',sans-serif;
+  background:var(--cream);
+  color:var(--brown);
+  min-height:100vh;
+}
+
+/* ── HEADER ── */
+.app-header {
+  background:var(--warm-white);
+  border-bottom:1px solid var(--border);
+  position:relative;
+  overflow:hidden;
+}
+
+.header-inner {
+  max-width:960px;
+  margin:0 auto;
+  padding:2rem 2.5rem 1.5rem;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  position:relative;
+  z-index:2;
+}
+
+.brand-tag {
+  font-family:'Dancing Script',cursive;
+  font-size:13px;
+  color:var(--rose);
+  letter-spacing:1.5px;
+  margin-bottom:6px;
+}
+
+.brand-title {
+  font-family:'Playfair Display',serif;
+  font-size:2.6rem;
+  font-weight:700;
+  color:var(--brown);
+  line-height:1.1;
+}
+
+.brand-title em {
+  font-style:italic;
+  color:var(--terra);
+}
+
+.brand-year {
+  font-family:'Nunito',sans-serif;
+  font-size:11px;
+  color:var(--gold);
+  font-weight:700;
+  letter-spacing:6px;
+  margin-top:6px;
+  text-transform:uppercase;
+}
+
+.header-floral {
+  position:absolute;
+  right:0;top:0;bottom:0;
+  width:320px;
+  opacity:0.18;
+  pointer-events:none;
+}
+
+.today-badge {
+  text-align:right;
+  position:relative;
+  z-index:3;
+}
+
+.today-badge .day-name {
+  font-size:11px;
+  color:var(--brown-light);
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-weight:700;
+}
+
+.today-badge .day-num {
+  font-family:'Playfair Display',serif;
+  font-size:3.2rem;
+  font-weight:700;
+  color:var(--terra);
+  line-height:1;
+}
+
+.today-badge .month-yr {
+  font-size:13px;
+  color:var(--brown-mid);
+  font-weight:600;
+}
+
+/* ── TABS ── */
+.nav-tabs {
+  background:var(--warm-white);
+  border-bottom:1px solid var(--border);
+  display:flex;
+  justify-content:center;
+  position:sticky;
+  top:0;
+  z-index:100;
+  box-shadow:0 2px 16px rgba(58,37,18,0.05);
+}
+
+.nav-tab {
+  padding:1rem 1.6rem;
+  font-family:'Nunito',sans-serif;
+  font-size:13.5px;
+  font-weight:700;
+  color:var(--brown-light);
+  cursor:pointer;
+  border-bottom:2.5px solid transparent;
+  transition:all 0.22s ease;
+  display:flex;
+  align-items:center;
+  gap:7px;
+  white-space:nowrap;
+  user-select:none;
+}
+
+.nav-tab:hover { color:var(--brown-mid); background:rgba(58,37,18,0.025); }
+.nav-tab.active { color:var(--terra); border-bottom-color:var(--terra); }
+
+/* ── MAIN ── */
+.main-content {
+  max-width:960px;
+  margin:0 auto;
+  padding:2.5rem 2.5rem;
+}
+
+.section { display:none; }
+.section.active { display:block; animation:fadeUp 0.32s ease; }
+
+@keyframes fadeUp {
+  from { opacity:0; transform:translateY(10px); }
+  to   { opacity:1; transform:translateY(0); }
+}
+
+/* ── CARDS ── */
+.card {
+  background:var(--warm-white);
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:2rem;
+  margin-bottom:1.25rem;
+}
+
+.card-sm {
+  background:var(--warm-white);
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:1.25rem 1.5rem;
+  margin-bottom:0.85rem;
+}
+
+/* ── SECTION HEADER ── */
+.sec-label {
+  font-family:'Dancing Script',cursive;
+  font-size:15px;
+  color:var(--rose);
+  margin-bottom:4px;
+}
+
+.sec-title {
+  font-family:'Playfair Display',serif;
+  font-size:2rem;
+  font-weight:700;
+  color:var(--brown);
+  margin-bottom:0.5rem;
+}
+
+.sec-sub {
+  font-size:14px;
+  color:var(--brown-light);
+  line-height:1.65;
+  margin-bottom:2rem;
+}
+
+/* ── DIVIDER ── */
+.divider {
+  display:flex;
+  align-items:center;
+  gap:1rem;
+  margin:1.75rem 0;
+}
+
+.divider::before,.divider::after {
+  content:'';
+  flex:1;
+  height:1px;
+  background:var(--gold-light);
+}
+
+/* ── FORM ELEMENTS ── */
+.field-label {
+  font-family:'Dancing Script',cursive;
+  font-size:15px;
+  color:var(--brown-mid);
+  display:block;
+  margin-bottom:9px;
+}
+
+.journal-input {
+  width:100%;
+  padding:0.7rem 1rem;
+  border:1px solid var(--border);
+  border-radius:10px;
+  font-family:'Nunito',sans-serif;
+  font-size:15px;
+  color:var(--brown);
+  background:var(--cream);
+  outline:none;
+  transition:border-color 0.2s, background 0.2s;
+}
+
+.journal-input:focus { border-color:var(--rose); background:#fff; }
+
+.journal-textarea {
+  width:100%;
+  padding:1rem;
+  border:1px solid var(--border);
+  border-radius:12px;
+  font-family:'Nunito',sans-serif;
+  font-size:15px;
+  color:var(--brown);
+  background:var(--cream);
+  outline:none;
+  resize:vertical;
+  min-height:110px;
+  transition:border-color 0.2s, background 0.2s;
+  line-height:2;
+}
+
+.journal-textarea:focus { border-color:var(--rose); background:#fff; }
+
+.paper-ruled {
+  background-image:repeating-linear-gradient(
+    transparent, transparent 31px,
+    rgba(58,37,18,0.05) 31px, rgba(58,37,18,0.05) 32px
+  );
+  background-attachment:local;
+}
+
+/* ── MOOD ── */
+.mood-grid {
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+}
+
+.mood-btn {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:4px;
+  padding:10px 14px;
+  border:1.5px solid var(--border);
+  border-radius:14px;
+  cursor:pointer;
+  background:var(--warm-white);
+  transition:all 0.18s;
+  font-size:12px;
+  color:var(--brown-light);
+  font-weight:600;
+  min-width:68px;
+}
+
+.mood-btn:hover { border-color:var(--rose); background:var(--blush); transform:translateY(-2px); }
+.mood-btn.sel { border-color:var(--terra); background:#FFF0EE; color:var(--terra); }
+.mood-emoji { font-size:22px; }
+
+/* ── WEATHER ── */
+.weather-row { display:flex; flex-wrap:wrap; gap:8px; }
+
+.wx-btn {
+  padding:7px 14px;
+  border:1.5px solid var(--border);
+  border-radius:20px;
+  cursor:pointer;
+  font-size:13px;
+  background:var(--warm-white);
+  color:var(--brown-light);
+  font-weight:600;
+  transition:all 0.18s;
+}
+
+.wx-btn:hover,.wx-btn.sel {
+  border-color:var(--sage);
+  background:var(--sage-light);
+  color:#3D6B40;
+}
+
+/* ── GRATITUDE ── */
+.grat-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+}
+
+.grat-box {
+  background:var(--gold-light);
+  border:1px solid rgba(168,134,42,0.18);
+  border-radius:14px;
+  padding:1rem;
+}
+
+.grat-num {
+  font-family:'Playfair Display',serif;
+  font-size:2.2rem;
+  color:rgba(168,134,42,0.25);
+  font-style:italic;
+  line-height:1;
+  margin-bottom:6px;
+}
+
+.grat-box textarea {
+  width:100%;
+  border:none;
+  background:transparent;
+  font-family:'Nunito',sans-serif;
+  font-size:14px;
+  color:var(--brown);
+  resize:none;
+  outline:none;
+  min-height:65px;
+  line-height:1.7;
+}
+
+/* ── GOALS ── */
+.goals-list { list-style:none; display:flex; flex-direction:column; gap:10px; }
+
+.goal-row { display:flex; align-items:center; gap:10px; }
+
+.goal-check {
+  width:22px;
+  height:22px;
+  border:1.5px solid var(--rose);
+  border-radius:50%;
+  cursor:pointer;
+  flex-shrink:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transition:all 0.18s;
+  font-size:12px;
+  color:white;
+}
+
+.goal-check.done { background:var(--terra); border-color:var(--terra); }
+
+.goal-input {
+  flex:1;
+  border:none;
+  border-bottom:1px solid var(--border);
+  background:transparent;
+  font-family:'Nunito',sans-serif;
+  font-size:15px;
+  color:var(--brown);
+  padding:4px 0;
+  outline:none;
+}
+
+.goal-input.done-line { text-decoration:line-through; color:var(--brown-light); }
+
+/* ── STARS ── */
+.star-row { display:flex; gap:6px; justify-content:center; }
+
+.star {
+  font-size:30px;
+  cursor:pointer;
+  color:#DDD2C0;
+  transition:all 0.14s;
+  user-select:none;
+}
+
+.star.lit { color:var(--gold); }
+.star:hover { transform:scale(1.15); }
+
+/* ── CALENDAR ── */
+.cal-nav {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:1.5rem;
+}
+
+.cal-btn {
+  width:38px;
+  height:38px;
+  border:1px solid var(--border);
+  border-radius:50%;
+  background:var(--cream);
+  cursor:pointer;
+  font-size:16px;
+  color:var(--brown-mid);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transition:all 0.18s;
+}
+
+.cal-btn:hover { background:var(--blush); border-color:var(--rose); }
+
+.cal-month-title {
+  font-family:'Playfair Display',serif;
+  font-size:1.6rem;
+  font-weight:700;
+  color:var(--brown);
+  text-align:center;
+}
+
+.cal-year-txt {
+  font-size:13px;
+  color:var(--brown-light);
+  text-align:center;
+  font-weight:600;
+}
+
+.cal-headers {
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  margin-bottom:6px;
+}
+
+.cal-hdr {
+  text-align:center;
+  font-size:11px;
+  font-weight:700;
+  color:var(--brown-light);
+  padding:5px 0;
+  letter-spacing:0.5px;
+}
+
+.cal-hdr.wknd { color:var(--terra); }
+
+.cal-days { display:grid; grid-template-columns:repeat(7,1fr); gap:3px; }
+
+.cal-day {
+  aspect-ratio:1;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:14px;
+  font-weight:600;
+  color:var(--brown-mid);
+  transition:all 0.14s;
+  position:relative;
+}
+
+.cal-day:hover { background:var(--blush); color:var(--terra); }
+.cal-day.today { background:var(--terra); color:white; border-radius:12px; }
+.cal-day.wknd-day { color:var(--terra); }
+.cal-day.empty { cursor:default; pointer-events:none; }
+
+.cal-day.has-entry::after {
+  content:'';
+  width:5px;
+  height:5px;
+  background:var(--sage);
+  border-radius:50%;
+  position:absolute;
+  bottom:3px;
+}
+
+.cal-day.today.has-entry::after { background:rgba(255,255,255,0.8); }
+
+/* ── EMOTIONS ── */
+.emotion-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:10px;
+}
+
+.emo-btn {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:6px;
+  padding:14px 8px;
+  border:1.5px solid var(--border);
+  border-radius:14px;
+  cursor:pointer;
+  background:var(--warm-white);
+  transition:all 0.18s;
+  font-size:12.5px;
+  color:var(--brown-light);
+  font-weight:700;
+  text-align:center;
+}
+
+.emo-btn:hover {
+  transform:translateY(-3px);
+  box-shadow:0 5px 15px rgba(58,37,18,0.1);
+  border-color:var(--rose);
+}
+
+.emo-btn.sel { border-color:var(--terra); background:#FFF0EE; color:var(--terra); }
+.emo-icon { font-size:26px; }
+
+/* ── PROMPT CARDS ── */
+.prompt-block {
+  border-radius:16px;
+  padding:1.4rem;
+  margin-bottom:1rem;
+}
+
+.prompt-q {
+  font-family:'Playfair Display',serif;
+  font-size:16px;
+  font-style:italic;
+  color:var(--brown);
+  margin-bottom:10px;
+  line-height:1.55;
+}
+
+.prompt-area {
+  width:100%;
+  border:none;
+  border-radius:10px;
+  padding:12px;
+  font-family:'Nunito',sans-serif;
+  font-size:14px;
+  color:var(--brown);
+  outline:none;
+  resize:vertical;
+  min-height:80px;
+  line-height:1.7;
+  background:rgba(255,255,255,0.65);
+}
+
+/* ── TIMER ── */
+.timer-face {
+  font-family:'Playfair Display',serif;
+  font-size:4rem;
+  font-weight:700;
+  color:var(--brown);
+  text-align:center;
+  letter-spacing:2px;
+}
+
+.timer-presets { display:flex; gap:8px; justify-content:center; margin:0.75rem 0 1rem; }
+
+.t-preset {
+  padding:6px 18px;
+  border:1.5px solid var(--border);
+  border-radius:20px;
+  cursor:pointer;
+  font-size:13px;
+  font-family:'Nunito',sans-serif;
+  color:var(--brown-light);
+  font-weight:700;
+  background:var(--warm-white);
+  transition:all 0.18s;
+}
+
+.t-preset.sel { background:var(--terra); border-color:var(--terra); color:white; }
+
+/* ── QUOTE CARD ── */
+.quote-hero {
+  background:linear-gradient(135deg, #3A2512 0%, #6B4226 60%, #8B5A3C 100%);
+  border-radius:22px;
+  padding:3rem 3.5rem;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+  margin-bottom:1.5rem;
+}
+
+.quote-bg-mark {
+  font-family:'Playfair Display',serif;
+  font-size:10rem;
+  color:rgba(255,255,255,0.04);
+  position:absolute;
+  top:-2rem;
+  left:2rem;
+  line-height:1;
+  user-select:none;
+  pointer-events:none;
+}
+
+.quote-petals {
+  position:absolute;
+  right:-20px;
+  bottom:-20px;
+  opacity:0.08;
+  pointer-events:none;
+}
+
+.quote-main {
+  font-family:'Playfair Display',serif;
+  font-size:1.45rem;
+  font-style:italic;
+  color:rgba(255,255,255,0.94);
+  line-height:1.75;
+  margin-bottom:1.5rem;
+  position:relative;
+  z-index:1;
+}
+
+.quote-author {
+  font-family:'Dancing Script',cursive;
+  font-size:16px;
+  color:var(--gold-light);
+  position:relative;
+  z-index:1;
+}
+
+/* ── AFFIRMATIONS ── */
+.affirm-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin-bottom:1.5rem;
+}
+
+.affirm-card {
+  background:var(--warm-white);
+  border:1px solid var(--border);
+  border-left:4px solid var(--rose);
+  border-radius:0 12px 12px 0;
+  padding:1.1rem 1.25rem;
+}
+
+.affirm-text {
+  font-family:'Playfair Display',serif;
+  font-size:14.5px;
+  font-style:italic;
+  color:var(--brown);
+  line-height:1.65;
+}
+
+/* ── HOME ── */
+.home-hero {
+  background:linear-gradient(160deg, #FFFEF9 0%, #FFF5F0 50%, #F5FFF5 100%);
+  border:1px solid var(--border);
+  border-radius:24px;
+  padding:3.5rem 3rem;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+  margin-bottom:1.5rem;
+}
+
+.home-badge {
+  display:inline-block;
+  background:var(--gold-light);
+  color:var(--gold);
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:2px;
+  padding:5px 18px;
+  border-radius:20px;
+  margin-bottom:1.5rem;
+  text-transform:uppercase;
+}
+
+.home-title {
+  font-family:'Playfair Display',serif;
+  font-size:3.2rem;
+  font-weight:700;
+  color:var(--brown);
+  line-height:1.15;
+  margin-bottom:1rem;
+}
+
+.home-title em { font-style:italic; color:var(--terra); }
+
+.home-sub {
+  font-size:15.5px;
+  color:var(--brown-light);
+  max-width:440px;
+  margin:0 auto 2rem;
+  line-height:1.75;
+}
+
+.btn-primary {
+  padding:12px 30px;
+  background:var(--terra);
+  color:white;
+  border:none;
+  border-radius:25px;
+  font-family:'Nunito',sans-serif;
+  font-size:14.5px;
+  font-weight:700;
+  cursor:pointer;
+  transition:all 0.2s;
+  margin:0 5px;
+}
+
+.btn-primary:hover { background:#8B3B2A; transform:translateY(-2px); }
+
+.btn-sec {
+  padding:12px 26px;
+  background:transparent;
+  color:var(--brown-mid);
+  border:1.5px solid var(--border);
+  border-radius:25px;
+  font-family:'Nunito',sans-serif;
+  font-size:14.5px;
+  font-weight:600;
+  cursor:pointer;
+  transition:all 0.2s;
+  margin:0 5px;
+}
+
+.btn-sec:hover { border-color:var(--brown-mid); }
+
+.feat-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+  margin-bottom:1.5rem;
+}
+
+.feat-card {
+  background:var(--warm-white);
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:1.4rem;
+  text-align:center;
+  transition:transform 0.2s, box-shadow 0.2s;
+}
+
+.feat-card:hover { transform:translateY(-3px); box-shadow:0 6px 20px rgba(58,37,18,0.08); }
+.feat-icon { font-size:1.8rem; margin-bottom:0.6rem; display:block; }
+
+.feat-title {
+  font-family:'Playfair Display',serif;
+  font-size:15px;
+  font-weight:700;
+  color:var(--brown);
+  margin-bottom:5px;
+}
+
+.feat-desc { font-size:12.5px; color:var(--brown-light); line-height:1.6; }
+
+/* ── SAVE / BUTTONS ── */
+.save-row { display:flex; justify-content:flex-end; align-items:center; gap:12px; margin-top:1.25rem; }
+
+.save-btn {
+  padding:10px 24px;
+  background:var(--sage);
+  color:white;
+  border:none;
+  border-radius:20px;
+  font-family:'Nunito',sans-serif;
+  font-size:14px;
+  font-weight:700;
+  cursor:pointer;
+  transition:all 0.18s;
+  display:flex;
+  align-items:center;
+  gap:6px;
+}
+
+.save-btn:hover { background:#4D7D54; transform:translateY(-1px); }
+
+.saved-ok {
+  font-size:13px;
+  color:var(--sage);
+  font-weight:700;
+  display:none;
+}
+
+/* ── STRENGTHS ── */
+.strength-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+  margin-top:0.75rem;
+}
+
+.strength-item {
+  background:white;
+  border-radius:10px;
+  padding:1rem 1.25rem;
+  font-family:'Playfair Display',serif;
+  font-size:14px;
+  font-style:italic;
+  color:var(--brown);
+  line-height:1.5;
+  border-left:3px solid var(--sage);
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width:720px) {
+  .header-inner { flex-direction:column; gap:1rem; text-align:center; }
+  .today-badge { text-align:center; }
+  .brand-title { font-size:2rem; }
+  .header-floral { display:none; }
+  .nav-tabs { overflow-x:auto; justify-content:flex-start; padding:0 1rem; }
+  .nav-tab { padding:0.8rem 1rem; font-size:12.5px; }
+  .main-content { padding:1.5rem 1rem; }
+  .feat-grid { grid-template-columns:1fr; }
+  .grat-grid { grid-template-columns:1fr; }
+  .emotion-grid { grid-template-columns:repeat(3,1fr); }
+  .affirm-grid { grid-template-columns:1fr; }
+  .home-title { font-size:2.2rem; }
+  .strength-grid { grid-template-columns:1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ HEADER ═══ -->
+<header class="app-header">
+  <div class="header-inner">
+    <div class="header-brand">
+      <p class="brand-tag">✦ ээжүүдэд зориулсан виртуал өдрийн тэмдэглэл ✦</p>
+      <h1 class="brand-title"><em>Ээжийн</em><br>Тэмдэглэл</h1>
+      <p class="brand-year">2 &nbsp; 0 &nbsp; 2 &nbsp; 6</p>
+    </div>
+
+    <!-- Botanical SVG decoration -->
+    <svg class="header-floral" viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg">
+      <!-- Large rose bloom -->
+      <g transform="translate(200,90)">
+        <ellipse rx="52" ry="52" fill="#D07A90"></ellipse>
+        <ellipse rx="38" ry="38" fill="#B05B4A"></ellipse>
+        <ellipse rx="22" ry="22" fill="#8B3B2A"></ellipse>
+        <ellipse cx="0" cy="-48" rx="14" ry="24" fill="#F4D5DA" transform="rotate(0)"></ellipse>
+        <ellipse cx="0" cy="-48" rx="14" ry="24" fill="#F4D5DA" transform="rotate(45)"></ellipse>
+        <ellipse cx="0" cy="-48" rx="14" ry="24" fill="#F4D5DA" transform="rotate(90)"></ellipse>
+        <ellipse cx="0" cy="-48" rx="14" ry="24" fill="#F4D5DA" transform="rotate(135)"></ellipse>
+        <ellipse cx="0" cy="-48" rx="14" ry="24" fill="#F4D5DA" transform="rotate(180)"></ellipse>
+        <ellipse cx="0" cy="-48" rx="14" ry="24" fill="#F4D5DA" transform="rotate(225)"></ellipse>
+        <ellipse cx="0" cy="-48" rx="14" ry="24" fill="#F4D5DA" transform="rotate(270)"></ellipse>
+        <ellipse cx="0" cy="-48" rx="14" ry="24" fill="#F4D5DA" transform="rotate(315)"></ellipse>
+      </g>
+      <!-- Small flower left -->
+      <g transform="translate(95,55)">
+        <circle r="22" fill="#6A9A70"></circle>
+        <circle r="13" fill="#4D7D54"></circle>
+        <ellipse cx="0" cy="-20" rx="8" ry="13" fill="#D8ECD9" transform="rotate(0)"></ellipse>
+        <ellipse cx="0" cy="-20" rx="8" ry="13" fill="#D8ECD9" transform="rotate(60)"></ellipse>
+        <ellipse cx="0" cy="-20" rx="8" ry="13" fill="#D8ECD9" transform="rotate(120)"></ellipse>
+        <ellipse cx="0" cy="-20" rx="8" ry="13" fill="#D8ECD9" transform="rotate(180)"></ellipse>
+        <ellipse cx="0" cy="-20" rx="8" ry="13" fill="#D8ECD9" transform="rotate(240)"></ellipse>
+        <ellipse cx="0" cy="-20" rx="8" ry="13" fill="#D8ECD9" transform="rotate(300)"></ellipse>
+      </g>
+      <!-- Accent flower bottom-right -->
+      <g transform="translate(285,148)">
+        <circle r="26" fill="#F4D5DA"></circle>
+        <circle r="14" fill="#D07A90"></circle>
+        <ellipse cx="0" cy="-23" rx="9" ry="14" fill="#FFEEF2" transform="rotate(0)"></ellipse>
+        <ellipse cx="0" cy="-23" rx="9" ry="14" fill="#FFEEF2" transform="rotate(72)"></ellipse>
+        <ellipse cx="0" cy="-23" rx="9" ry="14" fill="#FFEEF2" transform="rotate(144)"></ellipse>
+        <ellipse cx="0" cy="-23" rx="9" ry="14" fill="#FFEEF2" transform="rotate(216)"></ellipse>
+        <ellipse cx="0" cy="-23" rx="9" ry="14" fill="#FFEEF2" transform="rotate(288)"></ellipse>
+      </g>
+      <!-- Leaves -->
+      <ellipse cx="155" cy="110" rx="9" ry="28" fill="#6A9A70" transform="rotate(-35 155 110)"></ellipse>
+      <ellipse cx="168" cy="104" rx="8" ry="22" fill="#4D7D54" transform="rotate(25 168 104)"></ellipse>
+      <ellipse cx="240" cy="35" rx="7" ry="20" fill="#6A9A70" transform="rotate(18 240 35)"></ellipse>
+      <ellipse cx="125" cy="140" rx="6" ry="18" fill="#6A9A70" transform="rotate(-20 125 140)"></ellipse>
+      <!-- Gold dots -->
+      <circle cx="60" cy="130" r="4" fill="#A8862A"></circle>
+      <circle cx="78" cy="118" r="3" fill="#A8862A"></circle>
+      <circle cx="48" cy="110" r="2.5" fill="#A8862A"></circle>
+      <circle cx="272" cy="55" r="3.5" fill="#A8862A"></circle>
+      <circle cx="288" cy="70" r="2.5" fill="#A8862A"></circle>
+      <circle cx="310" cy="90" r="2" fill="#A8862A"></circle>
+    </svg>
+
+    <div class="today-badge" id="todayBadge">
+    <div class="day-name">Пүрэв</div>
+    <div class="day-num">7</div>
+    <div class="month-yr">Тавдугаар · 2026</div>
+  </div>
+  </div>
+</header>
+
+<!-- ═══ NAVIGATION ═══ -->
+<nav class="nav-tabs">
+  <div class="nav-tab active" data-tab="home">🏡 &nbsp;Нүүр</div>
+  <div class="nav-tab" data-tab="calendar">📅 &nbsp;Хуанли</div>
+  <div class="nav-tab" data-tab="journal">✍️ &nbsp;Тэмдэглэл</div>
+  <div class="nav-tab" data-tab="feelings">💭 &nbsp;Мэдрэмж</div>
+  <div class="nav-tab" data-tab="motivation">✨ &nbsp;Урам зориг</div>
+</nav>
+
+<!-- ═══ MAIN ═══ -->
+<main class="main-content">
+
+  <!-- ─── HOME ─── -->
+  <div class="section active" id="section-home">
+
+    <div class="home-hero">
+      <svg style="position:absolute;top:0;right:0;opacity:0.06;pointer-events:none" width="280" height="280" viewBox="0 0 280 280">
+        <circle cx="200" cy="80" r="90" fill="#B05B4A"></circle>
+        <circle cx="80" cy="200" r="70" fill="#6A9A70"></circle>
+        <circle cx="240" cy="220" r="60" fill="#A8862A"></circle>
+      </svg>
+      <div class="home-badge">✦ зөвхөн таны хувийн орон зай ✦</div>
+      <h2 class="home-title">Өнөөдрийг<br><em>тэмдэглэ</em></h2>
+      <p class="home-sub">
+        Энэ бол зөвхөн чамд зориулагдсан орон зай. Өдөр бүрийн мэдрэмж, талархал, зорилго, мөрөөдлөө эндээ бичээрэй.
+      </p>
+      <div>
+        <button class="btn-primary" onclick="goTab(&#39;journal&#39;)">✍️ &nbsp;Өнөөдрийн тэмдэглэл</button>
+        <button class="btn-sec" onclick="goTab(&#39;calendar&#39;)">📅 &nbsp;Хуанли харах</button>
+      </div>
+    </div>
+
+    <div class="feat-grid">
+      <div class="feat-card">
+        <span class="feat-icon">📅</span>
+        <div class="feat-title">2026 Хуанли</div>
+        <p class="feat-desc">Жилийн бүх өдрүүдийг харж, хичнээн тэмдэглэл хийснээ хянаарай.</p>
+      </div>
+      <div class="feat-card">
+        <span class="feat-icon">💭</span>
+        <div class="feat-title">Мэдрэмжийн нүүр</div>
+        <p class="feat-desc">Өнөөдрийн мэдрэмжээ тодорхойлж, дотоод ертөнцтэйгээ холбогдоорой.</p>
+      </div>
+      <div class="feat-card">
+        <span class="feat-icon">✨</span>
+        <div class="feat-title">Өдөр бүрийн урам</div>
+        <p class="feat-desc">Танд зориулсан урам өгөх үгс болон батламжийн хэллэгүүдийг уншаарай.</p>
+      </div>
+      <div class="feat-card">
+        <span class="feat-icon">🌸</span>
+        <div class="feat-title">Талархлын нүүр</div>
+        <p class="feat-desc">Өнөөдөр талархах гурван зүйлээ бичиж, аз жаргалаа нэмэгдүүлэ.</p>
+      </div>
+      <div class="feat-card">
+        <span class="feat-icon">⏰</span>
+        <div class="feat-title">Ээжийн цаг</div>
+        <p class="feat-desc">Зөвхөн өөртөө зориулсан 5–15 минутын тайван амралтын цаг.</p>
+      </div>
+      <div class="feat-card">
+        <span class="feat-icon">💾</span>
+        <div class="feat-title">Автоматаар хадгална</div>
+        <p class="feat-desc">Бичсэн зүйл чинь хадгалагдаж, дараагийн нэвтрэлтэд ч харагдана.</p>
+      </div>
+    </div>
+
+    <div class="card" style="background:linear-gradient(135deg,#FFF8F0,#FFF0F5);text-align:center;">
+      <p style="font-family:&#39;Dancing Script&#39;,cursive;font-size:14px;color:var(--brown-light);margin-bottom:0.6rem;">✦ Өнөөдрийн урам өгөх үг ✦</p>
+      <p id="homeQuoteTxt" style="font-family:&#39;Playfair Display&#39;,serif;font-size:1.25rem;font-style:italic;color:var(--brown);line-height:1.75;">Хэцүү өдрийн хойно тайван орой ирдэг. Та давна.</p>
+    </div>
+
+  </div>
+
+  <!-- ─── CALENDAR ─── -->
+  <div class="section" id="section-calendar">
+
+    <p class="sec-label">✦ Жилийн бүртгэл ✦</p>
+    <h2 class="sec-title">2026 Хуанли</h2>
+    <p class="sec-sub">Өдөр бүрийг дарж тэмдэглэл хийж эхлэ. Ногоон цэг нь бичигдсэн өдрийг илэрхийлнэ.</p>
+
+    <div class="card">
+      <div class="cal-nav">
+        <button class="cal-btn" id="prevMon">←</button>
+        <div>
+          <div class="cal-month-title" id="calMon">Тавдугаар сар</div>
+          <div class="cal-year-txt" id="calYr">2026 он</div>
+        </div>
+        <button class="cal-btn" id="nextMon">→</button>
+      </div>
+
+      <div class="cal-headers">
+        <div class="cal-hdr">Да</div>
+        <div class="cal-hdr">Мя</div>
+        <div class="cal-hdr">Лх</div>
+        <div class="cal-hdr">Пү</div>
+        <div class="cal-hdr wknd">Ба</div>
+        <div class="cal-hdr wknd">Бя</div>
+        <div class="cal-hdr wknd">Ня</div>
+      </div>
+
+      <div class="cal-days" id="calDayGrid"><div class="cal-day empty"></div><div class="cal-day empty"></div><div class="cal-day empty"></div><div class="cal-day empty"></div><div class="cal-day wknd-day" title="2026-05-01">1</div><div class="cal-day wknd-day" title="2026-05-02">2</div><div class="cal-day wknd-day" title="2026-05-03">3</div><div class="cal-day" title="2026-05-04">4</div><div class="cal-day" title="2026-05-05">5</div><div class="cal-day" title="2026-05-06">6</div><div class="cal-day today" title="2026-05-07">7</div><div class="cal-day wknd-day" title="2026-05-08">8</div><div class="cal-day wknd-day" title="2026-05-09">9</div><div class="cal-day wknd-day" title="2026-05-10">10</div><div class="cal-day" title="2026-05-11">11</div><div class="cal-day" title="2026-05-12">12</div><div class="cal-day" title="2026-05-13">13</div><div class="cal-day" title="2026-05-14">14</div><div class="cal-day wknd-day" title="2026-05-15">15</div><div class="cal-day wknd-day" title="2026-05-16">16</div><div class="cal-day wknd-day" title="2026-05-17">17</div><div class="cal-day" title="2026-05-18">18</div><div class="cal-day" title="2026-05-19">19</div><div class="cal-day" title="2026-05-20">20</div><div class="cal-day" title="2026-05-21">21</div><div class="cal-day wknd-day" title="2026-05-22">22</div><div class="cal-day wknd-day" title="2026-05-23">23</div><div class="cal-day wknd-day" title="2026-05-24">24</div><div class="cal-day" title="2026-05-25">25</div><div class="cal-day" title="2026-05-26">26</div><div class="cal-day" title="2026-05-27">27</div><div class="cal-day" title="2026-05-28">28</div><div class="cal-day wknd-day" title="2026-05-29">29</div><div class="cal-day wknd-day" title="2026-05-30">30</div><div class="cal-day wknd-day" title="2026-05-31">31</div></div>
+    </div>
+
+    <div class="card" style="background:var(--sage-light);border-color:rgba(106,154,112,0.25);">
+      <p style="font-family:&#39;Dancing Script&#39;,cursive;font-size:15px;color:var(--sage);margin-bottom:6px;">🌿 Сарын урам өгөх үг</p>
+      <p id="monthQuoteTxt" style="font-family:&#39;Playfair Display&#39;,serif;font-size:1.05rem;font-style:italic;color:var(--brown);line-height:1.75;">Цэцэглэлтийн сар. Талбай бүр цэцэглэдэг. Чи ч бас цэцэглэнэ — энэ жил.</p>
+    </div>
+
+  </div>
+
+  <!-- ─── JOURNAL ─── -->
+  <div class="section" id="section-journal">
+
+    <p class="sec-label">✦ Өдөр тутмын бичлэг ✦</p>
+    <h2 class="sec-title">Өдрийн тэмдэглэл</h2>
+    <p class="sec-sub" id="journalDateTxt">2026 оны Тавдугаар сар · 7-ний өдөр · Пүрэв</p>
+
+    <!-- Mood + Weather -->
+    <div class="card">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;">
+        <div>
+          <label class="field-label">😊 Өнөөдрийн сэтгэл санаа</label>
+          <div class="mood-grid">
+            <div class="mood-btn" data-mood="маш сайн" onclick="pickMood(this)">
+              <span class="mood-emoji">😄</span><span>Маш сайн</span>
+            </div>
+            <div class="mood-btn" data-mood="сайн" onclick="pickMood(this)">
+              <span class="mood-emoji">😊</span><span>Сайн</span>
+            </div>
+            <div class="mood-btn" data-mood="дундаж" onclick="pickMood(this)">
+              <span class="mood-emoji">😐</span><span>Дундаж</span>
+            </div>
+            <div class="mood-btn" data-mood="муу" onclick="pickMood(this)">
+              <span class="mood-emoji">😔</span><span>Муу</span>
+            </div>
+            <div class="mood-btn" data-mood="маш муу" onclick="pickMood(this)">
+              <span class="mood-emoji">😢</span><span>Маш муу</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <label class="field-label">🌤️ Цаг агаар</label>
+          <div class="weather-row">
+            <div class="wx-btn" onclick="pickWeather(this)">☀️ Нартай</div>
+            <div class="wx-btn" onclick="pickWeather(this)">⛅ Үүлтэй</div>
+            <div class="wx-btn" onclick="pickWeather(this)">🌧️ Бороотой</div>
+            <div class="wx-btn" onclick="pickWeather(this)">❄️ Цастай</div>
+            <div class="wx-btn" onclick="pickWeather(this)">🌬️ Салхитай</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gratitude -->
+    <div class="card">
+      <label class="field-label">🌸 Өнөөдөр талархах 3 зүйл</label>
+      <div class="grat-grid">
+        <div class="grat-box">
+          <div class="grat-num">01</div>
+          <textarea id="grat1" placeholder="Эхний талархал..."></textarea>
+        </div>
+        <div class="grat-box">
+          <div class="grat-num">02</div>
+          <textarea id="grat2" placeholder="Хоёрдугаар талархал..."></textarea>
+        </div>
+        <div class="grat-box">
+          <div class="grat-num">03</div>
+          <textarea id="grat3" placeholder="Гуравдугаар талархал..."></textarea>
+        </div>
+      </div>
+    </div>
+
+    <!-- Goals -->
+    <div class="card">
+      <label class="field-label">🎯 Өнөөдрийн зорилгууд</label>
+      <ul class="goals-list" id="goalsList">
+        <li class="goal-row">
+          <div class="goal-check" onclick="toggleGoal(this)"></div>
+          <input class="goal-input" type="text" placeholder="Нэгдүгээр зорилго...">
+        </li>
+        <li class="goal-row">
+          <div class="goal-check" onclick="toggleGoal(this)"></div>
+          <input class="goal-input" type="text" placeholder="Хоёрдугаар зорилго...">
+        </li>
+        <li class="goal-row">
+          <div class="goal-check" onclick="toggleGoal(this)"></div>
+          <input class="goal-input" type="text" placeholder="Гуравдугаар зорилго...">
+        </li>
+      </ul>
+    </div>
+
+    <!-- Kids notes -->
+    <div class="card">
+      <label class="field-label">👨‍👩‍👧‍👦 Хүүхдүүдийн тухай тэмдэглэл</label>
+      <textarea class="journal-textarea paper-ruled" id="kidsNotes" placeholder="Өнөөдөр хүүхдүүд маань юу хийв? Ямар хэлсэн яриа сонирхолтой байв? Ямар дурсамж үлдэв?
+
+..." style="min-height:130px;"></textarea>
+    </div>
+
+    <!-- Free writing -->
+    <div class="card">
+      <label class="field-label">📖 Чөлөөт бичлэг — зүрх сэтгэлийнхээ гүнд юу байна?</label>
+      <textarea class="journal-textarea paper-ruled" id="freeWrite" placeholder="Өнөөдөр юу бодож, мэдэрч, туулав? Энд бүх зүйлийг бичиж болно — хэн ч уншихгүй, зөвхөн чи...
+
+" style="min-height:200px;"></textarea>
+    </div>
+
+    <!-- Tomorrow -->
+    <div class="card">
+      <label class="field-label">🌅 Маргааш юу хийх вэ?</label>
+      <textarea class="journal-textarea" id="tomorrow" placeholder="Маргаашийн нэг хамгийн чухал зорилго..." style="min-height:80px;"></textarea>
+    </div>
+
+    <!-- Day rating -->
+    <div class="card" style="text-align:center;padding:1.75rem;">
+      <p style="font-family:&#39;Dancing Script&#39;,cursive;font-size:16px;color:var(--brown-light);margin-bottom:1rem;">Өнөөдрийн өдрийг үнэлэх</p>
+      <div class="star-row" id="starRow">
+        <span class="star" data-v="1" onclick="rateStar(1)">★</span>
+        <span class="star" data-v="2" onclick="rateStar(2)">★</span>
+        <span class="star" data-v="3" onclick="rateStar(3)">★</span>
+        <span class="star" data-v="4" onclick="rateStar(4)">★</span>
+        <span class="star" data-v="5" onclick="rateStar(5)">★</span>
+      </div>
+    </div>
+
+    <div class="save-row">
+      <span class="saved-ok" id="savedOk">✓ &nbsp;Хадгалагдлаа</span>
+      <button class="save-btn" onclick="saveJournal()">💾 &nbsp;Хадгалах</button>
+    </div>
+
+  </div>
+
+  <!-- ─── FEELINGS ─── -->
+  <div class="section" id="section-feelings">
+
+    <p class="sec-label">✦ Дотоод ертөнц ✦</p>
+    <h2 class="sec-title">Миний мэдрэмж</h2>
+    <p class="sec-sub">Одоо ямар мэдрэмж дотор чинь байна? Нэрлэж, тэмдэглэж, хүлээж авах нь эдгэрэлийн эхлэл.</p>
+
+    <!-- Emotion selector -->
+    <div class="card">
+      <label class="field-label" style="margin-bottom:1rem;">Одоо би... мэдэрч байна</label>
+      <div class="emotion-grid">
+        <div class="emo-btn" onclick="pickEmo(this)"><span class="emo-icon">😄</span><span>Баяртай</span></div>
+        <div class="emo-btn" onclick="pickEmo(this)"><span class="emo-icon">😌</span><span>Тайван</span></div>
+        <div class="emo-btn" onclick="pickEmo(this)"><span class="emo-icon">💕</span><span>Хайртай</span></div>
+        <div class="emo-btn" onclick="pickEmo(this)"><span class="emo-icon">🙏</span><span>Талархалтай</span></div>
+        <div class="emo-btn" onclick="pickEmo(this)"><span class="emo-icon">😔</span><span>Гунигтай</span></div>
+        <div class="emo-btn" onclick="pickEmo(this)"><span class="emo-icon">😰</span><span>Санаа зовсон</span></div>
+        <div class="emo-btn" onclick="pickEmo(this)"><span class="emo-icon">😤</span><span>Уурласан</span></div>
+        <div class="emo-btn" onclick="pickEmo(this)"><span class="emo-icon">😩</span><span>Ядарсан</span></div>
+        <div class="emo-btn" onclick="pickEmo(this)"><span class="emo-icon">🌪️</span><span>Дарамттай</span></div>
+        <div class="emo-btn" onclick="pickEmo(this)"><span class="emo-icon">🌟</span><span>Урамтай</span></div>
+        <div class="emo-btn" onclick="pickEmo(this)"><span class="emo-icon">😕</span><span>Төөрдсөн</span></div>
+        <div class="emo-btn" onclick="pickEmo(this)"><span class="emo-icon">💪</span><span>Итгэлтэй</span></div>
+      </div>
+    </div>
+
+    <!-- Prompts -->
+    <div class="prompt-block" style="background:var(--blush);">
+      <p class="prompt-q">💬 "Өнөөдөр надад хамгийн хэцүү юу байв?"</p>
+      <textarea class="prompt-area" id="feelQ1" placeholder="Чөлөөтэй бичээрэй..."></textarea>
+    </div>
+
+    <div class="prompt-block" style="background:var(--sage-light);">
+      <p class="prompt-q">💛 "Өнөөдөр надад хамгийн их баяр хөөр авчирсан зүйл нь..."</p>
+      <textarea class="prompt-area" id="feelQ2" placeholder="Чөлөөтэй бичээрэй..." style="background:rgba(255,255,255,0.7);"></textarea>
+    </div>
+
+    <div class="prompt-block" style="background:var(--gold-light);">
+      <p class="prompt-q">🌸 "Би өөртөө юу хэлмээр байна?"</p>
+      <textarea class="prompt-area" id="feelQ3" placeholder="Чөлөөтэй бичээрэй..." style="background:rgba(255,255,255,0.7);"></textarea>
+    </div>
+
+    <!-- Letter to self -->
+    <div class="card">
+      <label class="field-label">💌 Өөртөө бичих захидал</label>
+      <textarea class="journal-textarea paper-ruled" id="letterSelf" placeholder="Эрхэм өөртөө,
+
+Өнөөдөр би чамд хэлмээр байна...
+
+" style="min-height:200px;"></textarea>
+      <div class="save-row">
+        <button class="save-btn" onclick="saveFeelings()">💾 &nbsp;Хадгалах</button>
+      </div>
+    </div>
+
+    <!-- Me-time timer -->
+    <div class="card" style="text-align:center;background:linear-gradient(135deg,#FFF8F0,#FFF0F5);">
+      <label class="field-label" style="display:block;text-align:center;font-size:16px;">⏰ Ээжийн цаг — зөвхөн өөртөө</label>
+      <div class="timer-face" id="timerFace">05:00</div>
+      <div class="timer-presets">
+        <button class="t-preset sel" onclick="setTimerMins(5,this)">5 мин</button>
+        <button class="t-preset" onclick="setTimerMins(10,this)">10 мин</button>
+        <button class="t-preset" onclick="setTimerMins(15,this)">15 мин</button>
+      </div>
+      <button class="btn-primary" id="timerToggle" onclick="toggleTimer()">▶ &nbsp;Эхлэх</button>
+      <p style="font-size:13px;color:var(--brown-light);margin-top:1rem;line-height:1.7;">
+        Нүдээ аниад, амьсгалаад,<br>зөвхөн өөрийнхөө дотоод ертөнцтэй холбогдоорой.
+      </p>
+    </div>
+
+  </div>
+
+  <!-- ─── MOTIVATION ─── -->
+  <div class="section" id="section-motivation">
+
+    <p class="sec-label">✦ Өдөр бүрийн хүч ✦</p>
+    <h2 class="sec-title">Урам зориг</h2>
+    <p class="sec-sub">Чи дэндүү үнэтэй. Дэндүү хүчтэй. Өнөөдрийн урам зориг чинь энд байна.</p>
+
+    <!-- Big quote -->
+    <div class="quote-hero">
+      <div class="quote-bg-mark">"</div>
+      <svg class="quote-petals" width="180" height="180" viewBox="0 0 180 180">
+        <circle cx="90" cy="90" r="65" fill="#D07A90"></circle>
+        <circle cx="90" cy="90" r="42" fill="#B05B4A"></circle>
+        <circle cx="90" cy="90" r="24" fill="#8B3B2A"></circle>
+        <ellipse cx="90" cy="22" rx="14" ry="28" fill="#F4D5DA" transform="rotate(0 90 90)"></ellipse>
+        <ellipse cx="90" cy="22" rx="14" ry="28" fill="#F4D5DA" transform="rotate(45 90 90)"></ellipse>
+        <ellipse cx="90" cy="22" rx="14" ry="28" fill="#F4D5DA" transform="rotate(90 90 90)"></ellipse>
+        <ellipse cx="90" cy="22" rx="14" ry="28" fill="#F4D5DA" transform="rotate(135 90 90)"></ellipse>
+        <ellipse cx="90" cy="22" rx="14" ry="28" fill="#F4D5DA" transform="rotate(180 90 90)"></ellipse>
+        <ellipse cx="90" cy="22" rx="14" ry="28" fill="#F4D5DA" transform="rotate(225 90 90)"></ellipse>
+        <ellipse cx="90" cy="22" rx="14" ry="28" fill="#F4D5DA" transform="rotate(270 90 90)"></ellipse>
+        <ellipse cx="90" cy="22" rx="14" ry="28" fill="#F4D5DA" transform="rotate(315 90 90)"></ellipse>
+      </svg>
+      <p class="quote-main" id="mainQuoteTxt">Хэцүү өдрийн хойно тайван орой ирдэг. Та давна.</p>
+      <div class="quote-author">— Ээжийн тэмдэглэл · 2026</div>
+    </div>
+
+    <!-- Affirmations -->
+    <p class="sec-label" style="margin-bottom:0.75rem;">Долоо хоногийн батламжийн хэллэгүүд</p>
+    <div class="affirm-grid">
+      <div class="affirm-card">
+        <p class="affirm-text">"Би өдөр бүр өсч, хөгжиж байна."</p>
+      </div>
+      <div class="affirm-card">
+        <p class="affirm-text">"Миний хайр хүүхдэдээ хамгийн үнэтэй бэлэг."</p>
+      </div>
+      <div class="affirm-card">
+        <p class="affirm-text">"Би хангалттай. Яг л одоо. Яг л энд."</p>
+      </div>
+      <div class="affirm-card">
+        <p class="affirm-text">"Амрах нь сул тал биш — хүч цуглуулах нь."</p>
+      </div>
+      <div class="affirm-card">
+        <p class="affirm-text">"Миний мөрөөдөл хүүхдүүдийнхээ мөрөөдлийн гэрэл болно."</p>
+      </div>
+      <div class="affirm-card">
+        <p class="affirm-text">"Би сайн ээж. Хүүхдүүд маань намайг хайрладаг."</p>
+      </div>
+    </div>
+
+    <div class="divider"><span style="color:var(--gold);font-size:14px;">✦</span></div>
+
+    <!-- All 12 monthly quotes -->
+    <p class="sec-label" style="margin-bottom:0.75rem;">Жилийн 12 сарын урам өгөх үгс</p>
+    <div id="allQuotes">
+    <div class="card-sm" style="border-left:3px solid var(--rose);">
+      <p style="font-size:11px;color:var(--brown-light);font-weight:700;letter-spacing:1px;margin-bottom:5px;">НЭГДҮГЭЭР САР</p>
+      <p style="font-family:&#39;Playfair Display&#39;,serif;font-style:italic;font-size:15px;color:var(--brown);line-height:1.7;">"Шинэ жил — шинэ нүүр. Ирж байгаа бүхэн сайн байх болно."</p>
+    </div>
+  
+    <div class="card-sm" style="border-left:3px solid var(--rose);">
+      <p style="font-size:11px;color:var(--brown-light);font-weight:700;letter-spacing:1px;margin-bottom:5px;">ХОЁРДУГААР САР</p>
+      <p style="font-family:&#39;Playfair Display&#39;,serif;font-style:italic;font-size:15px;color:var(--brown);line-height:1.7;">"Хайрын сар. Өөрийгөө хамгийн түрүүнд хайрла — тэрхүү хайрыг бусдад өгч чадна."</p>
+    </div>
+  
+    <div class="card-sm" style="border-left:3px solid var(--rose);">
+      <p style="font-size:11px;color:var(--brown-light);font-weight:700;letter-spacing:1px;margin-bottom:5px;">ГУРАВДУГААР САР</p>
+      <p style="font-family:&#39;Playfair Display&#39;,serif;font-style:italic;font-size:15px;color:var(--brown);line-height:1.7;">"Хавар эхэлж байна. Чи ч бас шинэ эхлэлтэй болж байна — урагш ал."</p>
+    </div>
+  
+    <div class="card-sm" style="border-left:3px solid var(--rose);">
+      <p style="font-size:11px;color:var(--brown-light);font-weight:700;letter-spacing:1px;margin-bottom:5px;">ДӨРӨВДҮГЭЭР САР</p>
+      <p style="font-family:&#39;Playfair Display&#39;,serif;font-style:italic;font-size:15px;color:var(--brown);line-height:1.7;">"Дулаан салхи мэт — зөөлөн, гэхдээ бүх зүйлийг хөдөлгөдөг. Тийм л хүч чамд бий."</p>
+    </div>
+  
+    <div class="card-sm" style="border-left:3px solid var(--rose);">
+      <p style="font-size:11px;color:var(--brown-light);font-weight:700;letter-spacing:1px;margin-bottom:5px;">ТАВДУГААР САР</p>
+      <p style="font-family:&#39;Playfair Display&#39;,serif;font-style:italic;font-size:15px;color:var(--brown);line-height:1.7;">"Цэцэглэлтийн сар. Талбай бүр цэцэглэдэг. Чи ч бас цэцэглэнэ — энэ жил."</p>
+    </div>
+  
+    <div class="card-sm" style="border-left:3px solid var(--rose);">
+      <p style="font-size:11px;color:var(--brown-light);font-weight:700;letter-spacing:1px;margin-bottom:5px;">ЗУРГАДУГААР САР</p>
+      <p style="font-family:&#39;Playfair Display&#39;,serif;font-style:italic;font-size:15px;color:var(--brown);line-height:1.7;">"Нарлаг зун. Амьдрал бүрэн дүүрэн байг. Дотор нь байгаа гэрэлтэй хамт яв."</p>
+    </div>
+  
+    <div class="card-sm" style="border-left:3px solid var(--rose);">
+      <p style="font-size:11px;color:var(--brown-light);font-weight:700;letter-spacing:1px;margin-bottom:5px;">ДОЛДУГААР САР</p>
+      <p style="font-family:&#39;Playfair Display&#39;,serif;font-style:italic;font-size:15px;color:var(--brown);line-height:1.7;">"Зун дунд — амьдрал хамгийн дүүрэн. Энэ мөчийг бүрэн амьдраарай."</p>
+    </div>
+  
+    <div class="card-sm" style="border-left:3px solid var(--rose);">
+      <p style="font-size:11px;color:var(--brown-light);font-weight:700;letter-spacing:1px;margin-bottom:5px;">НАЙМДУГААР САР</p>
+      <p style="font-family:&#39;Playfair Display&#39;,serif;font-style:italic;font-size:15px;color:var(--brown);line-height:1.7;">"Зуны эцэст ч хамгийн гоё мөчүүд хүлээж байна. Яараад байхгүй."</p>
+    </div>
+  
+    <div class="card-sm" style="border-left:3px solid var(--rose);">
+      <p style="font-size:11px;color:var(--brown-light);font-weight:700;letter-spacing:1px;margin-bottom:5px;">ЕСДҮГЭЭР САР</p>
+      <p style="font-family:&#39;Playfair Display&#39;,serif;font-style:italic;font-size:15px;color:var(--brown);line-height:1.7;">"Намрын алтан өнгө мэт — гоо сайхан нь өөрчлөлтийн дотор байдаг."</p>
+    </div>
+  
+    <div class="card-sm" style="border-left:3px solid var(--rose);">
+      <p style="font-size:11px;color:var(--brown-light);font-weight:700;letter-spacing:1px;margin-bottom:5px;">АРАВДУГААР САР</p>
+      <p style="font-family:&#39;Playfair Display&#39;,serif;font-style:italic;font-size:15px;color:var(--brown);line-height:1.7;">"Алтан намар. Амьдралын хамгийн гоё үе яг одоо байж болно."</p>
+    </div>
+  
+    <div class="card-sm" style="border-left:3px solid var(--rose);">
+      <p style="font-size:11px;color:var(--brown-light);font-weight:700;letter-spacing:1px;margin-bottom:5px;">АРВАН НЭГДҮГЭЭР САР</p>
+      <p style="font-family:&#39;Playfair Display&#39;,serif;font-style:italic;font-size:15px;color:var(--brown);line-height:1.7;">"Хүйтэн боловч дотор нь дулаан байг. Гэрийн дулаан — чи бүтээдэг."</p>
+    </div>
+  
+    <div class="card-sm" style="border-left:3px solid var(--rose);">
+      <p style="font-size:11px;color:var(--brown-light);font-weight:700;letter-spacing:1px;margin-bottom:5px;">АРВАН ХОЁРДУГААР САР</p>
+      <p style="font-family:&#39;Playfair Display&#39;,serif;font-style:italic;font-size:15px;color:var(--brown);line-height:1.7;">"Жилийн эцэст — чи дэндүү их зүйл хийсэн байна. Өөртөө баяр хүргэ."</p>
+    </div>
+  </div>
+
+    <div class="divider"><span style="color:var(--gold);font-size:14px;">✦</span></div>
+
+    <!-- My strengths -->
+    <div class="card" style="background:linear-gradient(135deg,var(--sage-light),#EEF8EE);">
+      <label class="field-label">💪 Миний хүч чадал — Өнөөдөр энэ хэллэгийг өөртөө хэлэ</label>
+      <div class="strength-grid">
+        <div class="strength-item">"Би хүчтэй ээж."</div>
+        <div class="strength-item">"Би өөрийгөө хайрладаг."</div>
+        <div class="strength-item">"Би чадна — үргэлж чадаж байсан."</div>
+        <div class="strength-item">"Миний хайр хамгийн хүчтэй хамгаалалт."</div>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+
+<script>
+// ── DATA ──────────────────────────────────
+const MN_MONTHS = [
+  'Нэгдүгээр сар','Хоёрдугаар сар','Гуравдугаар сар',
+  'Дөрөвдүгээр сар','Тавдугаар сар','Зургадугаар сар',
+  'Долдугаар сар','Наймдугаар сар','Есдүгээр сар',
+  'Аравдугаар сар','Арван нэгдүгээр сар','Арван хоёрдугаар сар'
+];
+
+const MN_DAYS = ['Даваа','Мягмар','Лхагва','Пүрэв','Баасан','Бямба','Ням'];
+
+// Quotes indexed Mon(0)..Sun(6)
+const DAY_QUOTES = [
+  'Шинэ долоо хоног — шинэ боломж. Өнөөдрийг гэрэлтэй эхлүүлэ.',
+  'Чи маргаашийн хүлцлийг гуйх шаардлагагүй — өнөөдөр зөв зүйл хий.',
+  'Долоо хоногийн дунд — та аль хэдийн маш их юм хийсэн байна.',
+  'Хэцүү өдрийн хойно тайван орой ирдэг. Та давна.',
+  'Долоо хоногийн хамгийн гоё өдөр ирлээ. Өөртөө шагнал өг.',
+  'Амралтын өдөр — сэргэх, хайрлах, хамт байх өдөр.',
+  'Амгалан ням гараг. Ирэх долоо хоногт бэлтгэх хамгийн тохиромжтой цаг.'
+];
+
+const MONTH_QUOTES = [
+  'Шинэ жил — шинэ нүүр. Ирж байгаа бүхэн сайн байх болно.',
+  'Хайрын сар. Өөрийгөө хамгийн түрүүнд хайрла — тэрхүү хайрыг бусдад өгч чадна.',
+  'Хавар эхэлж байна. Чи ч бас шинэ эхлэлтэй болж байна — урагш ал.',
+  'Дулаан салхи мэт — зөөлөн, гэхдээ бүх зүйлийг хөдөлгөдөг. Тийм л хүч чамд бий.',
+  'Цэцэглэлтийн сар. Талбай бүр цэцэглэдэг. Чи ч бас цэцэглэнэ — энэ жил.',
+  'Нарлаг зун. Амьдрал бүрэн дүүрэн байг. Дотор нь байгаа гэрэлтэй хамт яв.',
+  'Зун дунд — амьдрал хамгийн дүүрэн. Энэ мөчийг бүрэн амьдраарай.',
+  'Зуны эцэст ч хамгийн гоё мөчүүд хүлээж байна. Яараад байхгүй.',
+  'Намрын алтан өнгө мэт — гоо сайхан нь өөрчлөлтийн дотор байдаг.',
+  'Алтан намар. Амьдралын хамгийн гоё үе яг одоо байж болно.',
+  'Хүйтэн боловч дотор нь дулаан байг. Гэрийн дулаан — чи бүтээдэг.',
+  'Жилийн эцэст — чи дэндүү их зүйл хийсэн байна. Өөртөө баяр хүргэ.'
+];
+
+// ── STATE ─────────────────────────────────
+const now   = new Date();
+let   calYr = 2026;
+let   calMo = now.getFullYear() < 2026 ? 0 : now.getMonth();
+let   starVal = 0;
+let   timerSec = 300, timerTotal = 300, timerRunning = false, timerIv = null;
+
+// ── HELPERS ───────────────────────────────
+function jsDayToMn(d) { return d === 0 ? 6 : d - 1; } // Sun=0 → 6, Mon=1 → 0
+
+function todayKey() {
+  return `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+}
+
+function pad(n) { return String(n).padStart(2,'0'); }
+
+function fmt(s) {
+  return `${pad(Math.floor(s/60))}:${pad(s%60)}`;
+}
+
+// ── HEADER TODAY ──────────────────────────
+function renderTodayBadge() {
+  const mnDay = jsDayToMn(now.getDay());
+  document.getElementById('todayBadge').innerHTML = `
+    <div class="day-name">${MN_DAYS[mnDay]}</div>
+    <div class="day-num">${now.getDate()}</div>
+    <div class="month-yr">${MN_MONTHS[now.getMonth()].replace(' сар','')} · ${now.getFullYear()}</div>
+  `;
+}
+
+// ── JOURNAL DATE ─────────────────────────
+function renderJournalDate() {
+  const mnDay = jsDayToMn(now.getDay());
+  document.getElementById('journalDateTxt').textContent =
+    `${now.getFullYear()} оны ${MN_MONTHS[now.getMonth()]} · ${now.getDate()}-ний өдөр · ${MN_DAYS[mnDay]}`;
+}
+
+// ── QUOTES ───────────────────────────────
+function renderQuotes() {
+  const mnDay = jsDayToMn(now.getDay());
+  const q = DAY_QUOTES[mnDay];
+  document.getElementById('homeQuoteTxt').textContent = q;
+  document.getElementById('mainQuoteTxt').textContent = q;
+  document.getElementById('monthQuoteTxt').textContent = MONTH_QUOTES[calMo];
+
+  const cont = document.getElementById('allQuotes');
+  cont.innerHTML = MONTH_QUOTES.map((txt, i) => `
+    <div class="card-sm" style="border-left:3px solid var(--rose);">
+      <p style="font-size:11px;color:var(--brown-light);font-weight:700;letter-spacing:1px;margin-bottom:5px;">${MN_MONTHS[i].toUpperCase()}</p>
+      <p style="font-family:'Playfair Display',serif;font-style:italic;font-size:15px;color:var(--brown);line-height:1.7;">"${txt}"</p>
+    </div>
+  `).join('');
+}
+
+// ── CALENDAR ─────────────────────────────
+function renderCalendar() {
+  document.getElementById('calMon').textContent = MN_MONTHS[calMo];
+  document.getElementById('calYr').textContent  = `${calYr} он`;
+  document.getElementById('monthQuoteTxt').textContent = MONTH_QUOTES[calMo];
+
+  const first    = new Date(calYr, calMo, 1).getDay();
+  const offset   = jsDayToMn(first);
+  const total    = new Date(calYr, calMo+1, 0).getDate();
+  const todayD   = now.getDate(), todayM = now.getMonth(), todayY = now.getFullYear();
+  const entries  = JSON.parse(localStorage.getItem('mj_entries') || '{}');
+
+  const grid = document.getElementById('calDayGrid');
+  grid.innerHTML = '';
+
+  // Empty cells before 1st
+  for (let i = 0; i < offset; i++) {
+    const el = document.createElement('div');
+    el.className = 'cal-day empty';
+    grid.appendChild(el);
+  }
+
+  for (let d = 1; d <= total; d++) {
+    const colIdx   = (offset + d - 1) % 7;
+    const isWknd   = colIdx >= 4;
+    const isToday  = d===todayD && calMo===todayM && calYr===todayY;
+    const dateKey  = `${calYr}-${pad(calMo+1)}-${pad(d)}`;
+    const hasEntry = !!entries[dateKey];
+
+    const el = document.createElement('div');
+    let cls  = 'cal-day';
+    if (isWknd)   cls += ' wknd-day';
+    if (isToday)  cls += ' today';
+    if (hasEntry) cls += ' has-entry';
+    el.className = cls;
+    el.textContent = d;
+    el.title = dateKey;
+    el.onclick = () => goTab('journal');
+    grid.appendChild(el);
+  }
+}
+
+document.getElementById('prevMon').onclick = () => {
+  calMo--; if (calMo < 0) { calMo = 11; calYr--; }
+  renderCalendar();
+};
+
+document.getElementById('nextMon').onclick = () => {
+  calMo++; if (calMo > 11) { calMo = 0; calYr++; }
+  renderCalendar();
+};
+
+// ── TABS ─────────────────────────────────
+function goTab(name) {
+  document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelector(`[data-tab="${name}"]`).classList.add('active');
+  document.getElementById(`section-${name}`).classList.add('active');
+}
+
+document.querySelectorAll('.nav-tab').forEach(tab => {
+  tab.addEventListener('click', () => goTab(tab.dataset.tab));
+});
+
+// ── SELECTORS ────────────────────────────
+function pickMood(el) {
+  document.querySelectorAll('.mood-btn').forEach(b => b.classList.remove('sel'));
+  el.classList.add('sel');
+}
+
+function pickWeather(el) {
+  document.querySelectorAll('.wx-btn').forEach(b => b.classList.remove('sel'));
+  el.classList.add('sel');
+}
+
+function pickEmo(el) { el.classList.toggle('sel'); }
+
+function toggleGoal(el) {
+  el.classList.toggle('done');
+  el.textContent = el.classList.contains('done') ? '✓' : '';
+  const inp = el.nextElementSibling;
+  inp.classList.toggle('done-line');
+}
+
+// ── STARS ────────────────────────────────
+function rateStar(v) {
+  starVal = v;
+  document.querySelectorAll('.star').forEach(s => {
+    s.classList.toggle('lit', +s.dataset.v <= v);
+  });
+}
+
+// ── SAVE JOURNAL ─────────────────────────
+function saveJournal() {
+  const key = todayKey();
+  const goals = [...document.querySelectorAll('#goalsList .goal-input')].map(i => i.value);
+  const data = {
+    mood:      document.querySelector('.mood-btn.sel')?.dataset.mood || '',
+    weather:   document.querySelector('.wx-btn.sel')?.textContent.trim() || '',
+    grat1:     document.getElementById('grat1').value,
+    grat2:     document.getElementById('grat2').value,
+    grat3:     document.getElementById('grat3').value,
+    goals,
+    kidsNotes: document.getElementById('kidsNotes').value,
+    freeWrite: document.getElementById('freeWrite').value,
+    tomorrow:  document.getElementById('tomorrow').value,
+    rating:    starVal,
+    at:        new Date().toISOString()
+  };
+
+  const entries = JSON.parse(localStorage.getItem('mj_entries') || '{}');
+  entries[key] = data;
+  localStorage.setItem('mj_entries', JSON.stringify(entries));
+
+  const ok = document.getElementById('savedOk');
+  ok.style.display = 'inline-block';
+  setTimeout(() => { ok.style.display = 'none'; }, 3000);
+
+  renderCalendar();
+}
+
+// ── SAVE FEELINGS ────────────────────────
+function saveFeelings() {
+  const key = todayKey();
+  const eList = [...document.querySelectorAll('.emo-btn.sel')].map(e => e.querySelector('span:last-child').textContent);
+  const data = {
+    emotions: eList,
+    q1:       document.getElementById('feelQ1').value,
+    q2:       document.getElementById('feelQ2').value,
+    q3:       document.getElementById('feelQ3').value,
+    letter:   document.getElementById('letterSelf').value,
+    at:       new Date().toISOString()
+  };
+  const f = JSON.parse(localStorage.getItem('mj_feelings') || '{}');
+  f[key] = data;
+  localStorage.setItem('mj_feelings', JSON.stringify(f));
+  alert('✓  Мэдрэмж хадгалагдлаа');
+}
+
+// ── LOAD SAVED ───────────────────────────
+function loadSaved() {
+  const key = todayKey();
+  const entries = JSON.parse(localStorage.getItem('mj_entries') || '{}');
+  const d = entries[key];
+  if (d) {
+    if (d.grat1)     document.getElementById('grat1').value = d.grat1;
+    if (d.grat2)     document.getElementById('grat2').value = d.grat2;
+    if (d.grat3)     document.getElementById('grat3').value = d.grat3;
+    if (d.kidsNotes) document.getElementById('kidsNotes').value = d.kidsNotes;
+    if (d.freeWrite) document.getElementById('freeWrite').value = d.freeWrite;
+    if (d.tomorrow)  document.getElementById('tomorrow').value = d.tomorrow;
+    if (d.rating)    rateStar(d.rating);
+    if (d.mood) {
+      const b = document.querySelector(`[data-mood="${d.mood}"]`);
+      if (b) b.classList.add('sel');
+    }
+    if (d.goals) {
+      const inputs = document.querySelectorAll('#goalsList .goal-input');
+      d.goals.forEach((v, i) => { if (inputs[i]) inputs[i].value = v; });
+    }
+  }
+
+  const feelings = JSON.parse(localStorage.getItem('mj_feelings') || '{}');
+  const f = feelings[key];
+  if (f) {
+    if (f.q1)     document.getElementById('feelQ1').value = f.q1;
+    if (f.q2)     document.getElementById('feelQ2').value = f.q2;
+    if (f.q3)     document.getElementById('feelQ3').value = f.q3;
+    if (f.letter) document.getElementById('letterSelf').value = f.letter;
+  }
+}
+
+// ── TIMER ────────────────────────────────
+function setTimerMins(mins, btn) {
+  clearInterval(timerIv);
+  timerRunning = false;
+  timerSec = timerTotal = mins * 60;
+  document.getElementById('timerFace').textContent = fmt(timerSec);
+  document.getElementById('timerToggle').textContent = '▶  Эхлэх';
+  document.querySelectorAll('.t-preset').forEach(b => b.classList.remove('sel'));
+  btn.classList.add('sel');
+}
+
+function toggleTimer() {
+  const btn = document.getElementById('timerToggle');
+  if (timerRunning) {
+    clearInterval(timerIv);
+    timerRunning = false;
+    btn.textContent = '▶  Үргэлжлүүлэх';
+  } else {
+    if (timerSec <= 0) { timerSec = timerTotal; }
+    timerRunning = true;
+    btn.textContent = '⏸  Зогсоох';
+    timerIv = setInterval(() => {
+      timerSec--;
+      document.getElementById('timerFace').textContent = fmt(timerSec);
+      if (timerSec <= 0) {
+        clearInterval(timerIv);
+        timerRunning = false;
+        btn.textContent = '✓  Дууслаа';
+        document.getElementById('timerFace').textContent = '✦';
+      }
+    }, 1000);
+  }
+}
+
+// ── INIT ─────────────────────────────────
+renderTodayBadge();
+renderJournalDate();
+renderCalendar();
+renderQuotes();
+loadSaved();
+</script>
+
+
+</body></html>
